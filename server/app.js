@@ -16,35 +16,53 @@ const bad = (m) => { throw new Problem(400, m) }
 const text = (v, label, max, min = 1) => {
   if (typeof v !== 'string') bad(`${label} is missing.`)
   const s = v.trim()
+  if (/[\0-\x08\x0b\x0c\x0e-\x1f]/.test(s)) bad(`${label} contains characters that are not allowed.`)
   if (s.length < min) bad(min > 1 ? `${label} needs at least ${min} characters.` : `${label} is missing.`)
   if (s.length > max) bad(`${label} can have at most ${max} characters.`)
   return s
 }
 const oneOf = (v, list, label) => (list.includes(v) ? v : bad(`Choose a valid ${label}.`))
 const username = (v) => { const s = text(v, 'Username', 40, 3); return /^[\w.-]+$/.test(s) ? s : bad('Username can use letters, numbers, dots, dashes and underscores.') }
-const password = (v) => (typeof v === 'string' && v.length >= 8 && v.length <= 200 ? v : bad('Password needs at least 8 characters.'))
+// Passwords are never trimmed: what you type at sign-up is exactly what works at login.
+const secret = (v, label) => (typeof v === 'string' && v && v.length <= 200 ? v : bad(`${label} is missing or too long.`))
+const password = (v) => {
+  if (typeof v !== 'string' || v.length < 8) bad('Password needs at least 8 characters.')
+  if (v.length > 200) bad('Password can have at most 200 characters.')
+  return v.trim() ? v : bad('Password cannot be only spaces.')
+}
+const personName = (v) => { const s = text(v, 'Name', 100, 2); return /\p{L}/u.test(s) ? s : bad('Name needs at least one letter.') }
+const phone = (v) => { const s = text(v ?? '', 'Phone', 40, 0); return !s || (/^\+?[\d\s().-]+$/.test(s) && s.replace(/\D/g, '').length >= 7 && s.replace(/\D/g, '').length <= 15) ? s : bad('Phone needs 7 to 15 digits, such as 98XXXXXXXX or +977 98XXXXXXXX.') }
+const email = (v) => { const s = text(v, 'Email', 200, 0); return !s || /^[^\s@;,]+@[^\s@;,]+\.[^\s@;,]+$/.test(s) ? s : bad('Enter a valid email, such as name@hotel.com.') }
+const hours = (v) => (typeof v === 'number' && v >= 1 && v <= 8 && Number.isInteger(v * 2) ? v : bad('Enter working hours from 1 to 8, in half-hour steps.'))
 const website = (v) => { const s = text(v, 'Website', 300, 0); return !s || /^https?:\/\/\S+$/i.test(s) ? s : bad('Website must start with http:// or https://.') }
 
 export function createApp(db, { fetchLeads, fetchRoad } = {}) {
   const roadFor = createRoads(fetchRoad)
   const auth = createAuth(db)
+  // Pages are read once at start, so a newer page can never run against older server code.
+  const pages = Object.fromEntries(['dist-portal/portal.html', 'dist/index.html'].map((f) => [f, fs.existsSync(path.join(WEB, f)) ? fs.readFileSync(path.join(WEB, f)) : null]))
   const scraper = createScraper(db, fetchLeads)
   const lead = (id) => db.prepare('SELECT * FROM leads WHERE id = ? AND deleted_at IS NULL').get(id) || (() => { throw new Problem(404, 'Lead not found.') })()
-  const rep = (id) => db.prepare("SELECT u.id FROM users u JOIN rep_profiles p ON p.user_id = u.id WHERE u.id = ?").get(id) || (() => { throw new Problem(404, 'Representative not found.') })()
+  const rep = (id) => db.prepare("SELECT u.id FROM users u JOIN rep_profiles p ON p.user_id = u.id WHERE u.id = ? AND u.deleted_at IS NULL").get(id) || (() => { throw new Problem(404, 'Representative not found.') })()
   const addRemark = (leadId, user, body) => db.prepare('INSERT INTO lead_remarks (lead_id, author_id, body, created_at) VALUES (?, ?, ?, ?)').run(leadId, user, text(body, 'Remark', 1000), Date.now())
   const unique = (e) => { if (/UNIQUE.*username/.test(e.message)) throw new Problem(409, 'That username is taken.'); throw e }
 
-  const reps = () => db.prepare(`SELECT u.id, u.name, u.username, u.active, u.last_seen_at, p.phone, p.available, r.start, r.destination, r.status route_status,
+  const reps = () => db.prepare(`SELECT u.id, u.name, u.username, u.active, u.last_seen_at, p.phone, p.available, r.start, r.destination, r.hours, r.status route_status,
       (SELECT COUNT(*) FROM assignments a WHERE a.rep_id = u.id AND a.status = 'active') active_leads,
       (SELECT COUNT(*) FROM assignments a WHERE a.rep_id = u.id AND a.status = 'done') done_leads
-    FROM users u JOIN rep_profiles p ON p.user_id = u.id LEFT JOIN routes r ON r.rep_id = u.id AND r.ended_at IS NULL ORDER BY u.name`).all()
+    FROM users u JOIN rep_profiles p ON p.user_id = u.id LEFT JOIN routes r ON r.rep_id = u.id AND r.ended_at IS NULL WHERE u.deleted_at IS NULL ORDER BY u.name`).all()
 
+  const freeLeads = (id) => { // gives a rep's unfinished leads back
+    const now = Date.now()
+    db.prepare("UPDATE assignments SET status = 'released', slot = NULL, ended_at = ? WHERE rep_id = ? AND status = 'active'").run(now, id)
+    db.prepare('UPDATE routes SET ended_at = ? WHERE rep_id = ? AND ended_at IS NULL').run(now, id)
+  }
   const createRep = async (b) => {
-    const name = text(b.name, 'Name', 100), un = username(b.username), phone = text(b.phone ?? '', 'Phone', 40, 0), hash = await hashPassword(password(b.password))
+    const name = personName(b.name), un = username(b.username), tel = phone(b.phone), hash = await hashPassword(password(b.password))
     try {
       tx(db, () => {
         const id = db.prepare("INSERT INTO users (name, username, password_hash, role, created_at) VALUES (?, ?, ?, 'rep', ?)").run(name, un, hash, Date.now()).lastInsertRowid
-        db.prepare('INSERT INTO rep_profiles (user_id, phone) VALUES (?, ?)').run(id, phone)
+        db.prepare('INSERT INTO rep_profiles (user_id, phone) VALUES (?, ?)').run(id, tel)
       })
     } catch (e) { unique(e) }
     return un
@@ -64,16 +82,16 @@ export function createApp(db, { fetchLeads, fetchRoad } = {}) {
     ['GET', /^\/api\/profile$/, 'any', (c) => profile(c.user)],
     ['PATCH', /^\/api\/profile$/, 'any', (c) => {
       const b = c.body, admin = c.user.role === 'admin'
-      const name = text(b.name, 'Name', 100), phone = text(b.phone ?? '', 'Phone', 40, 0), job = admin ? text(b.job_title ?? '', 'Job title', 100, 0) : ''
+      const name = personName(b.name), tel = phone(b.phone), job = admin ? text(b.job_title ?? '', 'Job title', 100, 0) : ''
       tx(db, () => {
         db.prepare('UPDATE users SET name = ? WHERE id = ?').run(name, c.user.id)
-        if (admin) db.prepare('UPDATE admin_profiles SET phone = ?, job_title = ? WHERE user_id = ?').run(phone, job, c.user.id)
-        else db.prepare('UPDATE rep_profiles SET phone = ? WHERE user_id = ?').run(phone, c.user.id)
+        if (admin) db.prepare('UPDATE admin_profiles SET phone = ?, job_title = ? WHERE user_id = ?').run(tel, job, c.user.id)
+        else db.prepare('UPDATE rep_profiles SET phone = ? WHERE user_id = ?').run(tel, c.user.id)
       })
       return profile(c.user)
     }],
     ['POST', /^\/api\/profile\/password$/, 'any', async (c) => {
-      const r = await auth.changePassword(c.user, c.token, text(c.body.current, 'Current password', 200), password(c.body.next))
+      const r = await auth.changePassword(c.user, c.token, secret(c.body.current, 'Current password'), password(c.body.next))
       if (r.error) throw new Problem(r.status, r.error)
     }],
 
@@ -91,7 +109,7 @@ export function createApp(db, { fetchLeads, fetchRoad } = {}) {
     ['GET', /^\/api\/my\/day$/, 'rep', (c) => repDay(db, c.user.id)],
     ['GET', /^\/api\/my\/road$/, 'rep', (c) => roadFor(repDay(db, c.user.id))],
     ['POST', /^\/api\/my\/route$/, 'rep', (c) => {
-      const r = confirmRoute(db, c.user.id, text(c.body.start, 'Starting point', 100), text(c.body.destination, 'Destination', 100))
+      const r = confirmRoute(db, c.user.id, text(c.body.start, 'Starting point', 100), text(c.body.destination, 'Destination', 100), hours(c.body.hours))
       if (!r.assigned) scraper.forRoute(r.routeId)
       return repDay(db, c.user.id)
     }],
@@ -136,18 +154,17 @@ export function createApp(db, { fetchLeads, fetchRoad } = {}) {
       }
     }],
     ['PATCH', /^\/api\/admin\/leads\/(\d+)$/, 'admin', (c, id) => {
-      lead(id)
-      const b = c.body, now = Date.now(), set = {}
+      const old = lead(id), b = c.body, now = Date.now(), set = {}
       if ('priority' in b) set.priority = oneOf(b.priority, ['High', 'Low'], 'priority')
       const details = {}
-      if ('name' in b) details.name = text(b.name, 'Name', 200)
-      if ('location' in b) details.location = oneOf(b.location, locations(db).map((l) => l.name), 'location')
-      if ('phone' in b) details.phone = text(b.phone, 'Phone', 100, 0)
-      if ('email' in b) details.email = text(b.email, 'Email', 200, 0)
-      if ('website' in b) details.website = website(b.website)
+      if ('name' in b && b.name !== old.name) details.name = text(b.name, 'Name', 200)
+      if ('location' in b && b.location !== old.location) details.location = oneOf(b.location, locations(db).map((l) => l.name), 'location')
+      if ('phone' in b && b.phone !== old.phone) details.phone = phone(b.phone)
+      if ('email' in b && b.email !== old.email) details.email = email(b.email)
+      if ('website' in b && b.website !== old.website) details.website = website(b.website)
       if (Object.keys(details).length) Object.assign(set, details, { edited: 1 })
       const keys = Object.keys(set) // fixed names from above, never user input
-      if (!keys.length) bad('Nothing to change.')
+      if (!keys.length) return Object.keys(b).length ? undefined : bad('Nothing to change.')
       db.prepare(`UPDATE leads SET ${keys.map((k) => `${k} = ?`).join(', ')}, updated_at = ? WHERE id = ?`).run(...Object.values(set), now, id)
     }],
     ['DELETE', /^\/api\/admin\/leads\/(\d+)$/, 'admin', (c, id) => tx(db, () => { lead(id); releaseLead(db, id); db.prepare('UPDATE leads SET deleted_at = ? WHERE id = ?').run(Date.now(), id) })],
@@ -165,22 +182,26 @@ export function createApp(db, { fetchLeads, fetchRoad } = {}) {
     ['PATCH', /^\/api\/admin\/reps\/(\d+)$/, 'admin', async (c, id) => {
       rep(id)
       const b = c.body
-      const name = 'name' in b ? text(b.name, 'Name', 100) : null, phone = 'phone' in b ? text(b.phone, 'Phone', 40, 0) : null
-      const hash = b.password ? await hashPassword(password(b.password)) : null
+      const name = 'name' in b ? personName(b.name) : null, tel = 'phone' in b ? phone(b.phone) : null
+      const hash = 'password' in b ? await hashPassword(password(b.password)) : null
       if ('active' in b && typeof b.active !== 'boolean') bad('Choose on or off.')
       tx(db, () => {
         if (name) db.prepare('UPDATE users SET name = ? WHERE id = ?').run(name, id)
-        if (phone !== null) db.prepare('UPDATE rep_profiles SET phone = ? WHERE user_id = ?').run(phone, id)
+        if (tel !== null) db.prepare('UPDATE rep_profiles SET phone = ? WHERE user_id = ?').run(tel, id)
         if (hash) db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hash, id)
         if ('active' in b) db.prepare('UPDATE users SET active = ? WHERE id = ?').run(b.active ? 1 : 0, id)
-        if (b.active === false) { // give their unfinished leads back
-          const now = Date.now()
-          db.prepare("UPDATE assignments SET status = 'released', slot = NULL, ended_at = ? WHERE rep_id = ? AND status = 'active'").run(now, id)
-          db.prepare('UPDATE routes SET ended_at = ? WHERE rep_id = ? AND ended_at IS NULL').run(now, id)
-        }
+        if (b.active === false) freeLeads(id)
         if (hash || b.active === false) db.prepare('DELETE FROM sessions WHERE user_id = ?').run(id)
       })
     }],
+    // Only reps can be deleted, so the admin account can never be lost. Personal details are erased.
+    ['DELETE', /^\/api\/admin\/reps\/(\d+)$/, 'admin', (c, id) => tx(db, () => {
+      rep(id)
+      freeLeads(id)
+      db.prepare('DELETE FROM sessions WHERE user_id = ?').run(id)
+      db.prepare("UPDATE rep_profiles SET phone = '', available = 0 WHERE user_id = ?").run(id)
+      db.prepare("UPDATE users SET name = 'Deleted user', username = ?, password_hash = '', active = 0, deleted_at = ? WHERE id = ?").run(`deleted ${id}`, Date.now(), id)
+    })],
     ['PUT', /^\/api\/admin\/schedule$/, 'admin', (c) => {
       const { enabled, time, everyDays } = c.body
       if (typeof enabled !== 'boolean') bad('Choose on or off.')
@@ -215,10 +236,9 @@ export function createApp(db, { fetchLeads, fetchRoad } = {}) {
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin')
     res.setHeader('Content-Security-Policy', "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
     const page = (f) => {
-      const file = path.join(WEB, f)
-      if (!fs.existsSync(file)) { res.writeHead(503); return res.end('The website is not built yet. Run: cd web && npm run build') }
+      if (!pages[f]) { res.writeHead(503); return res.end('The website is not built yet. Run: cd web && npm run build, then restart the server.') }
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' })
-      fs.createReadStream(file).pipe(res)
+      res.end(pages[f])
     }
     try {
       if (!p.startsWith('/api/')) {
@@ -231,7 +251,7 @@ export function createApp(db, { fetchLeads, fetchRoad } = {}) {
       if (req.method !== 'GET' && req.headers.origin && URL.parse(req.headers.origin)?.host !== req.headers.host) throw new Problem(403, 'Request blocked.')
       const body = ['POST', 'PUT', 'PATCH'].includes(req.method) ? await readBody(req) : {}
       if (p === '/api/login' && req.method === 'POST') {
-        const r = await auth.login(text(body.username, 'Username', 40), text(body.password, 'Password', 200), req.socket.remoteAddress)
+        const r = await auth.login(text(body.username, 'Username', 40), secret(body.password, 'Password'), req.socket.remoteAddress)
         if (r.error) throw new Problem(r.status, r.error)
         return send(200, { ok: true }, { 'Set-Cookie': cookie(r.token, r.maxAge) })
       }

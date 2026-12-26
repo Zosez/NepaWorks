@@ -40,7 +40,7 @@ function Overview({ o, load, go, openRep }) {
 const RepTable = ({ reps, limit, action }) => (!reps.length ? <p>No representatives yet. They can sign up on the login page, or you can add them.</p>
   : <div className="scroll"><table><thead><tr><th>Name</th><th>Status</th><th>Route</th><th className="n">Active leads</th><th className="n">Visited</th>{action && <th></th>}</tr></thead><tbody>
     {reps.map((r) => <tr key={r.id}><td><b>{r.name}</b><br /><span className="small soft">{r.username}{r.phone && ` · ${r.phone}`}</span></td><td>{r.active ? <span className={'state ' + (r.available ? 'on' : 'off')}>{r.available ? 'Available' : 'Unavailable'}</span> : null}<span className="small soft">{seen(r)}</span></td>
-      <td>{r.start ? <>{r.start} to {r.destination}{r.route_status !== 'ready' && <><br /><span className="small bad">{r.route_status === 'searching' ? 'Searching for leads' : 'No leads available'}</span></>}</> : 'Not chosen yet'}</td>
+      <td>{r.start ? <>{r.start} to {r.destination}<br /><span className="small soft">{r.hours} {r.hours === 1 ? 'hour' : 'hours'}</span>{r.route_status !== 'ready' && <><br /><span className="small bad">{r.route_status === 'searching' ? 'Searching for leads' : 'No leads available'}</span></>}</> : 'Not chosen yet'}</td>
       <td className="n">{r.active_leads} of {limit}</td><td className="n">{r.done_leads}</td>{action && <td className="n">{action(r)}</td>}</tr>)}
   </tbody></table></div>)
 
@@ -91,7 +91,7 @@ function Lead({ id, reps, limit, close, refresh }) {
         </div>
         <div>
           <div className="fields"><div className="fieldlike"><b>Priority</b><PriorityPick value={l.priority} disabled={!!a.busy} onChange={(p) => save('pri', () => api('PATCH', `/admin/leads/${id}`, { priority: p }), 'Priority saved.')} /></div>
-            <label>Assigned to<select value={l.owner?.rep_id ?? ''} disabled={!!a.busy} onChange={(e) => save('own', () => api('PUT', `/admin/leads/${id}/assignment`, { repId: e.target.value ? Number(e.target.value) : null }), 'Assignment saved.')}><option value="">Nobody</option>{reps.map((r) => <option key={r.id} value={r.id} disabled={(r.active_leads >= limit || !r.available) && r.id !== l.owner?.rep_id}>{r.name} ({r.available ? `${r.active_leads} of ${limit}` : 'unavailable'})</option>)}</select></label></div>
+            <label>Assigned to<select value={l.owner?.rep_id ?? ''} disabled={!!a.busy} onChange={(e) => save('own', () => api('PUT', `/admin/leads/${id}/assignment`, { repId: e.target.value ? Number(e.target.value) : null }), 'Assignment saved.')}><option value="">Nobody</option>{l.owner && !reps.some((r) => r.id === l.owner.rep_id) && <option value={l.owner.rep_id}>{l.owner.name}</option>}{reps.map((r) => <option key={r.id} value={r.id} disabled={(r.active_leads >= limit || !r.available) && r.id !== l.owner?.rep_id}>{r.name} ({r.available ? `${r.active_leads} of ${limit}` : 'unavailable'})</option>)}</select></label></div>
           {l.owner?.result && <p className="small">Visit result: <b>{l.owner.result}</b></p>}
           <Remarks list={l.remarks} onAdd={async (text) => { await api('POST', `/admin/leads/${id}/remarks`, { text }); await load(); refresh() }} onEdit={async (rid, text) => { await api('PATCH', `/admin/remarks/${rid}`, { text }); await load() }} />
         </div>
@@ -106,6 +106,7 @@ function Reps({ reps, limit, load, view, setView }) {
   const shown = reps.find((r) => r.id === view)
   const a = useAction(), isNew = form && !form.id
   const input = (k, label, type = 'text', more = {}) => <label>{label}<input type={type} value={form[k]} onChange={(e) => setForm({ ...form, [k]: e.target.value })} {...more} /></label>
+  const remove = async (r) => { setSure(null); if (await a.run('del', () => api('DELETE', `/admin/reps/${r.id}`), `${r.name} was deleted. Their unfinished leads are free again.`)) { if (view === r.id) setView(null); if (form?.id === r.id) setForm(null) } load() }
   const toggle = async (r) => { setSure(null); await a.run('on', () => api('PATCH', `/admin/reps/${r.id}`, { active: !r.active }), r.active ? `${r.name} can no longer log in. Their unfinished leads are free again.` : `${r.name} can log in again.`); load() }
   const submit = async (e) => {
     e.preventDefault()
@@ -122,10 +123,11 @@ function Reps({ reps, limit, load, view, setView }) {
         <div><button className="primary" disabled={!!a.busy}>{a.busy ? 'Saving…' : 'Save'}</button> <button type="button" onClick={() => setForm(null)}>Cancel</button></div></form></section>}
       {shown && <RepDay key={shown.id} rep={shown} reps={reps.filter((r) => r.active)} limit={limit} reload={load} close={() => setView(null)} />}
       <section className="card"><div className="bar between"><h2 style={{ margin: 0 }}>Representatives</h2><button onClick={() => setForm(BLANK)}>Add representative</button></div>
+        {sure && <div className="notice err" role="alert">{sure.what === 'delete' ? <><b>Delete {reps.find((r) => r.id === sure.id)?.name}?</b> This cannot be undone. Their unfinished leads become free. Past remarks and visit results stay, without their name.</> : <><b>Turn off {reps.find((r) => r.id === sure.id)?.name}?</b> They cannot log in, and their unfinished leads become free. You can turn them on again.</>}</div>}
         <RepTable reps={reps} limit={limit} action={(r) => <span className="acts"><button onClick={() => setView(r.id)}>View leads</button><button onClick={() => setForm({ id: r.id, name: r.name, phone: r.phone, password: '' })}>Edit</button>
-          {sure === r.id
-            ? <><button className="danger" disabled={!!a.busy} onClick={() => toggle(r)}>Yes, turn off</button><button onClick={() => setSure(null)}>Keep on</button></>
-            : <button disabled={!!a.busy} onClick={() => (r.active ? setSure(r.id) : toggle(r))}>{r.active ? 'Turn off account' : 'Turn on account'}</button>}</span>} /></section>
+          {sure?.id === r.id
+            ? <><button className="danger" disabled={!!a.busy} onClick={() => (sure.what === 'delete' ? remove(r) : toggle(r))}>{sure.what === 'delete' ? 'Yes, delete' : 'Yes, turn off'}</button><button onClick={() => setSure(null)}>Cancel</button></>
+            : <><button disabled={!!a.busy} onClick={() => (r.active ? setSure({ id: r.id, what: 'off' }) : toggle(r))}>{r.active ? 'Turn off' : 'Turn on'}</button><button disabled={!!a.busy} onClick={() => setSure({ id: r.id, what: 'delete' })}>Delete</button></>}</span>} /></section>
     </>
   )
 }

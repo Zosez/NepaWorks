@@ -41,8 +41,8 @@ export function createAuth(db) {
       const key = `${ip}|${username.toLowerCase()}`, now = Date.now()
       if (tooMany(key, 5)) return { error: 'Too many tries. Wait 10 minutes and try again.', status: 429 }
       const u = db.prepare('SELECT * FROM users WHERE username = ?').get(username)
-      const ok = await verify(password, u ? u.password_hash : DUMMY) // same work either way
-      if (!u || !ok || !u.active) return { error: 'Wrong username or password.', status: 401 }
+      const ok = await verify(password, u?.password_hash || DUMMY) // same work either way
+      if (!u || !u.password_hash || !ok || !u.active) return { error: 'Wrong username or password.', status: 401 }
       fails.delete(key)
       db.prepare('DELETE FROM sessions WHERE expires_at < ?').run(now)
       const token = crypto.randomBytes(32).toString('base64url')

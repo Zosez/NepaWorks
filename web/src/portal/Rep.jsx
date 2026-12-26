@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { StreetMap } from '../Map.jsx'
-import { toClock } from '../lib/solver.js'
+import { toClock, bestDuration, T_STAR } from '../lib/solver.js'
 import { api, useAction, useLoad, Priority, PriorityPick, Remarks, Loading } from './ui.jsx'
 
 const RESULTS = ['Interested', 'Follow up', 'Not interested']
@@ -40,19 +40,19 @@ export default function Rep() {
       {(!r || form) ? <Route day={day} places={places.data} first={form} active={active.length} busy={a.busy} cancel={r && (() => setForm(null))}
         confirm={async (f) => { if (await act('route', () => api('POST', '/my/route', f))) { setForm(null); setOpen(null); places.load() } }} /> : <>
         <section className="card">
-          <div className="bar between" style={{ margin: 0 }}><p className="rec"><b>{r.start} to {r.destination}</b></p><button disabled={!day.available} onClick={() => setForm({ start: r.start, destination: r.destination })}>Change route</button></div>
+          <div className="bar between" style={{ margin: 0 }}><p className="rec"><b>{r.start} to {r.destination}</b></p><button disabled={!day.available} onClick={() => setForm({ start: r.start, destination: r.destination, hours: r.hours })}>Change route</button></div>
           {r.status === 'searching' && <div className="notice" role="status" style={{ margin: '12px 0 0' }}>No free leads on this route yet. Searching for more hotels now. This can take a minute.</div>}
           {r.status === 'no_leads' && <div className="notice err" role="alert" style={{ margin: '12px 0 0' }}>No leads are available on this route, even after searching again. Your admin has been told. Try another route.</div>}
           {day.leads.length > 0 && <>
             <div className="progress" role="progressbar" aria-label="Visits done" aria-valuenow={done} aria-valuemin="0" aria-valuemax={day.leads.length}><div style={{ width: `${(done / day.leads.length) * 100}%` }} /></div>
-            <p className="soft" style={{ margin: '8px 0 0' }}>{done} of {day.leads.length} visits done. {active.length} active {active.length === 1 ? 'lead' : 'leads'} (most allowed: {day.limit}). Planned finish {toClock(r.returnAt)}, {byRoad ? `${byRoad.km.toFixed(1)} km by road` : `about ${r.km.toFixed(1)} km`}.</p></>}
-          {r.problems.length > 0 && <p className="bad" style={{ margin: '8px 0 0' }}>This day is tight. You may not reach every hotel before it closes or be done by 17:00.</p>}
+            <p className="soft" style={{ margin: '8px 0 0' }}>{done} of {day.leads.length} visits done. {active.length} active {active.length === 1 ? 'lead' : 'leads'} (most allowed: {day.limit}). Working {r.hours} {r.hours === 1 ? 'hour' : 'hours'}, until {toClock(r.endsAt)}. Planned finish {toClock(r.returnAt)}, {byRoad ? `${byRoad.km.toFixed(1)} km by road` : `about ${r.km.toFixed(1)} km`}.</p></>}
+          {r.problems.length > 0 && <p className="bad" style={{ margin: '8px 0 0' }}>This day is tight. You may not reach every hotel before it closes or be done by {toClock(r.endsAt)}.</p>}
         </section>
         {next && <section className="card next"><span className="soft">Next visit, planned for {toClock(next.begin)}</span>
           <h2>{next.name} <Priority value={next.priority} /></h2><p className="soft">{next.location}{next.phone && ` · ${firstPhone(next)}`}</p>
           <div className="bar"><a className="button" href={directions(next)} target="_blank" rel="noreferrer">Directions</a>{next.phone && <a className="button" href={`tel:${firstPhone(next).replace(/[^\d+]/g, '')}`}>Call</a>}<button className="big" onClick={() => setOpen(next.id)}>Details and remarks</button></div>
           <p style={{ margin: '0 0 6px' }}><b>How did it go?</b></p><div className="bar" style={{ margin: 0 }}>{RESULTS.map((x) => <button className="big" key={x} disabled={!!a.busy} onClick={() => result(next, x)}>{x}</button>)}</div></section>}
-        {day.leads.length > 0 && !next && <section className="card next"><h2>All visits done</h2><p>Choose another route to get up to {day.limit} new leads.</p><button className="primary big" disabled={!day.available} onClick={() => setForm({ start: '', destination: '' })}>Choose a new route</button></section>}
+        {day.leads.length > 0 && !next && <section className="card next"><h2>All visits done</h2><p>Choose another route to get up to {day.limit} new leads.</p><button className="primary big" disabled={!day.available} onClick={() => setForm({ start: '', destination: '', hours: r.hours })}>Choose a new route</button></section>}
         {day.leads.length > 0 && <div className="two">
           <section className="card"><h2>Your leads, in visiting order</h2><ol className="stops">
             {day.leads.map((l, i) => <li key={l.id} className={l.status}>
@@ -76,16 +76,20 @@ export default function Rep() {
 }
 
 function Route({ day, places, first, active, busy, cancel, confirm }) {
-  const [f, setF] = useState(first || { start: '', destination: '' })
+  const [f, setF] = useState(first || { start: '', destination: '', hours: 8 })
+  const visit = bestDuration(), hours = Number(f.hours), valid = hours >= 1 && hours <= 8 && Number.isInteger(hours * 2)
   const pick = (k, label) => <label>{label}<select required value={f[k]} onChange={(e) => setF({ ...f, [k]: e.target.value })}><option value="" disabled>Choose a location</option>{places.map((p) => <option key={p.name} value={p.name}>{p.name} ({p.free} free)</option>)}</select></label>
   return (
     <section className="card"><h2>{cancel ? 'Change your route' : 'Where are you working today?'}</h2>
       {!day.available ? <p>You are unavailable, so you cannot get leads. Choose <b>Go available</b> above to start.</p> : <>
-        <p className="soft">Choose where you start and finish. You get up to {day.limit} hotels along the way. The number shows how many hotels are free in each place.</p>
+        <p className="soft">Choose where you start, where you finish and how long you can work. The number shows how many hotels are free in each place.</p>
         {day.waiting > 0 && <p><b>Your admin has already picked {day.waiting} {day.waiting === 1 ? 'lead' : 'leads'} for you.</b> Confirm a route to see {day.waiting === 1 ? 'it' : 'them'}.</p>}
         {cancel && active > 0 && <p className="bad">You have {active} unfinished {active === 1 ? 'lead' : 'leads'}. Changing your route gives them back, except those your admin chose for you.</p>}
-        <form className="route" onSubmit={(e) => { e.preventDefault(); confirm(f) }}>{pick('start', 'Starting point')}{pick('destination', 'Destination')}
-          <button className="primary" disabled={!!busy || !f.start || !f.destination}>{busy === 'route' ? 'Finding leads…' : 'Confirm route'}</button>{cancel && <button type="button" onClick={cancel}>Cancel</button>}</form></>}
+        <form className="route" onSubmit={(e) => { e.preventDefault(); confirm({ ...f, hours }) }}>{pick('start', 'Starting point')}{pick('destination', 'Destination')}
+          <label>Hours you can work<input type="number" required min="1" max="8" step="0.5" inputMode="decimal" value={f.hours} onChange={(e) => setF({ ...f, hours: e.target.value })} /></label>
+          <button className="primary" disabled={!!busy || !f.start || !f.destination || !valid}>{busy === 'route' ? 'Finding leads…' : 'Confirm route'}</button>{cancel && <button type="button" onClick={cancel}>Cancel</button>}</form>
+        <p style={{ margin: '12px 0 0' }}>{valid ? <>From 09:00 to {toClock(540 + hours * 60)}, you get <b>at most {Math.min(day.limit, Math.floor((hours * 60) / visit))} hotels</b>. Driving and waiting can lower that.</> : <span className="bad">Enter 1 to 8 hours, in half-hour steps.</span>}</p>
+        <details className="small soft"><summary>How we work this out</summary><p style={{ margin: '6px 0 0' }}>The value of a visit is V(t) = 75t ÷ (t + 12) − t. Its derivative is zero at t = {T_STAR} minutes, and {visit} is the best length we may use. We add the best hotels on your way, {visit} minutes each plus driving and waiting, until your hours or the {day.limit}-lead limit run out.</p></details></>}
     </section>
   )
 }

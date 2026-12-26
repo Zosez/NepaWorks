@@ -13,12 +13,15 @@ npm test         # server tests: access rules, 8-lead limit, race conditions
 ```
 - The starter admin login is in `server/seed.example.json`. Change its password from the Profile page before real use.
 - Sales reps create their own accounts on the login page. Sign-up can never create an admin.
+- An admin can delete reps. Their unfinished leads become free; remarks and results stay under "Deleted user". The admin account cannot be deleted.
 - An unavailable rep keeps current leads but gets no new ones.
 - "Scrape now" and scheduled scraping also need Python with `pip install -r scraper/requirements.txt`.
 - The database is `data/app.db`. Settings: `PORT`, `HOST`, `DB_FILE`, `PYTHON`, and `HTTPS=1` when served over HTTPS.
 
 How leads are given out: a lead qualifies if it is within 1 km of the straight line from start to destination.
 Qualifying leads are taken by High priority first, then score, then closeness, up to 8.
+The rep also enters working hours (1 to 8, from 09:00). Each visit takes 20 minutes, the calculus result, and a lead is
+added only if the whole day, with driving and waiting, still fits those hours.
 The rep's map draws real roads from the public OSRM server when it is online, and straight lines when it is not. Planned times use the brief's grid rule.
 Database rules allow one owner per lead and eight slots per rep, and each assignment runs in one locked transaction.
 

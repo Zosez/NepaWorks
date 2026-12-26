@@ -15,7 +15,7 @@ Set up before you start: admin logged in on one window, a sales rep in a private
 - Official sample file: 42 points against 34 for the current route, and 16 km against 18.
 
 ## 2:10-3:00 One test and one limitation (Person A)
-- Rep window: choose a route and confirm. "Up to 8 leads along the way, and no two reps ever get the same one."
+- Rep window: choose Thamel to Baudha with 2.5 hours, then change it to 4. "Calculus sets 20 minutes per visit, so working hours decide how many hotels fit. No two reps ever get the same one."
 - Admin window: the rep's route appears within a few seconds.
 - "We tested six reps asking for the same leads at the same moment. No lead was given out twice."
 - Limitation: "Weekly demand and delay ranges are our assumptions. A real company would replace them with sales data."
@@ -45,6 +45,9 @@ The database allows one owner per lead and eight slots per rep. Each assignment 
 
 **How does a lead qualify for a rep's route?**
 It must be within 1 km of the straight line from start to destination. High priority goes first, then score, then closeness.
+
+**How do working hours change the number of leads?**
+Calculus fixes the visit at 20 minutes. We add the best hotels on the way, counting 20 minutes each plus driving and waiting, until the hours or the 8-lead limit run out. In our test, Thamel to Baudha gave 2 leads in 1.5 hours, 5 in 2.5 hours and 8 in 4 hours. The numbers change as leads are taken.
 
 **Is scraping these sites allowed?**
 OpenStreetMap is open data and we credit it. We read hotel websites only where their robots.txt allows it. We avoided Google Maps because its terms do not allow scraping.

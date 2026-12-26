@@ -107,6 +107,10 @@ const MIGRATIONS = [`
   CREATE TRIGGER unavailable_reps_get_no_leads BEFORE INSERT ON assignments
   WHEN (SELECT available FROM rep_profiles WHERE user_id = NEW.rep_id) = 0
   BEGIN SELECT RAISE(ABORT, 'This representative is not available.'); END;
+`, `
+  -- Working hours per route, and deleted accounts (the row stays so remarks and results keep an author).
+  ALTER TABLE routes ADD COLUMN hours REAL NOT NULL DEFAULT 8 CHECK (hours BETWEEN 1 AND 8);
+  ALTER TABLE users ADD COLUMN deleted_at INTEGER;
 `]
 
 export function openDb(file) {

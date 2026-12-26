@@ -11,6 +11,6 @@ with zipfile.ZipFile(name, "w", zipfile.ZIP_DEFLATED) as z:
         z.write(root / f, f)
     for d in ("docs", "server", "scraper", "data", "web"):
         for f in sorted((root / d).rglob("*")):
-            if f.is_file() and f.name != "PITCH.md" and not f.name.startswith("app.db") and not skip & set(f.relative_to(root).parts):
+            if f.is_file() and f.name not in ("PITCH.md", "VIVA_GUIDE.html") and not f.name.startswith("app.db") and not skip & set(f.relative_to(root).parts):
                 z.write(f, f.relative_to(root))
 print(name, f"{name.stat().st_size / 1e6:.1f} MB")

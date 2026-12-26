@@ -53,4 +53,4 @@ Calculus fixes the visit at 20 minutes. We add the best hotels on the way, count
 OpenStreetMap is open data and we credit it. We read hotel websites only where their robots.txt allows it. We avoided Google Maps because its terms do not allow scraping.
 
 **What did AI do?**
-Claude Code wrote most of the code. Say what you two decided, checked and tested yourselves, and be exact.
+We designed the system: the lead category, the tools, the features and the rules. We used the running system and reported problems. Claude Code was our coding assistant and wrote most of the code under our direction.

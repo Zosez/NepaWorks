@@ -1,0 +1,23 @@
+PASS | Hand check: L01 score = 3 + 3 + 3 | expected 9 | got 9
+PASS | Demand limits 9 / 10 / 29 / 30 cases | expected 0,1,1,3 | got 0,1,1,3
+PASS | Site names ignore case and spaces | expected s01 | got s01
+PASS | Repeated site: L10 removed, L01 kept | expected L10>L01 | got L10>L01
+PASS | Calculus: V'(18) = 0 | expected 0 | got 0
+PASS | Calculus: 18 beats both endpoints | expected true | got true
+PASS | Best allowed visit length (min) | expected 20 | got 20
+PASS | Hand check: current route points, km, return | expected 34, 18, 11:50 | got 34, 18, 11:50
+PASS | 10-row file: solver matches brute force | expected L01 > L02 > L03 > L07 > L09 | got L01 > L02 > L03 > L07 > L09
+PASS | 210-row file: search finished (proven best) | expected exact | got exact
+PASS | 210-row file: same answer without the head start | expected L01 > L02 > L05 > L21 > L29 | got L01 > L02 > L05 > L21 > L29
+PASS | Early arrival at L09 (09:15): waits until 10:30 | expected 09:15, 75, 10:30 | got 09:15, 75, 10:30
+PASS | L05 closes at 10:00: old route is rejected | expected false | got false
+PASS | L05 closes at 10:00: new route is feasible without L05 | expected true, false | got true, false
+PASS | Hotels, morning: search finished (proven best) | expected exact | got exact
+PASS | Hotels, morning: shortcut method matches the proof (points, km) | expected 43, 12.8 | got 43, 12.8
+PASS | Hotels, full day: reaches the highest possible points | expected 98 | got 98
+PASS | Hotels, full day: feasible with no repeats | expected true, 12 | got true, 12
+18 of 18 passed
+morning ours exact 108ms 43 pts 12.8 km 11:52 Traditional Comfort- A Boutique Hotel:7 > Grand Hotel:9 > Soaltee Hotel:9 > Potala Guesthouse:9 > Yak & Yeti:9
+morning nearest exact 108ms 22 pts 4.4 km 11:13 Shiva Shankhar Hotel:4 > Hotel Shivam Plaza Pvt. Ltd.:4 > Hotel Narayana:6 > Hotel Ananda Pashupati P Ltd:4 > Black Mountain:4
+full day ours heuristic 566ms 98 pts 21 km 15:13 Traditional Comfort- A Boutique Hotel:7 > Yak & Yeti:9 > The Central Courtyard:7 > Potala Guesthouse:9 > Dom Himalaya Hotel:7 > Timber House:7 > Hotel Moonlight:7 > Soaltee Hotel:9 > Grand Hotel:9 > Hotel Himalaya:9 > The Everest Hotel Kathmandu:9 > Mercure Kathmandu:9
+full day nearest heuristic 566ms 57 pts 10.8 km 14:05 Shiva Shankhar Hotel:4 > Hotel Shivam Plaza Pvt. Ltd.:4 > Hotel Narayana:6 > Hotel Ananda Pashupati P Ltd:4 > Black Mountain:4 > Airport Hotel:4 > Readers Inn:4 > Mirage Lords Inn:4 > The Everest Hotel Kathmandu:9 > Hotel Prince Plaza Pvt. Ltd.:4 > Hotel Crown Plaza:4 > Hilton Kathmandu:6

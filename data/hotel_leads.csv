@@ -1,0 +1,531 @@
+﻿id,site,name,hint,categories,demand,x,y,opens,closes,rooms,score,band,lat,lon,phone,email,website,source
+H001,S001,Nirvana Garden Hotel,Hotel,Cleaning,0,-3.1,0.1,09:00,17:00,,3,Low,27.712744,85.309687,,,,https://www.openstreetmap.org/node/317040754
+H002,S002,Hotel Shanker,Hotel,Cleaning,0,-2.1,0.8,09:00,17:00,,3,Low,27.718933,85.319925,,,,https://www.openstreetmap.org/node/558561826
+H003,S003,Himalaya Apartments,Hotel,Cleaning,0,-2.8,-4.0,09:00,17:00,,3,Low,27.675673,85.31322,,,,https://www.openstreetmap.org/node/671300772
+H004,S004,HOTEL VIENNA (维也纳 酒店),Hotel,Cleaning,0,-2.9,-0.1,09:00,17:00,,3,Low,27.711311,85.31175,015902299,,,https://www.openstreetmap.org/node/845563398
+H005,S005,Pilgrims Guest House,Hotel,Cleaning,10,-2.9,0.6,09:00,17:00,19,4,Medium,27.717619,85.31158,9841390883,reservation@pilgrimsguesthouse.com,http://www.pilgrimsguesthouse.com/,https://www.openstreetmap.org/node/943246297
+H006,S006,Avalon House,Hotel,Cleaning,0,-2.9,0.8,09:00,17:00,,3,Low,27.718793,85.311511,,,,https://www.openstreetmap.org/node/943246301
+H007,S007,Kumari Hotel,Hotel,Cleaning,0,-3.0,0.4,09:00,17:00,,3,Low,27.715256,85.311297,,,,https://www.openstreetmap.org/node/943246319
+H008,S008,Hotel Manang,Hotel,Cleaning,22,-3.1,0.6,09:00,17:00,45,4,Medium,27.717739,85.31012,9851052685,sales@hotelmanang.com,,https://www.openstreetmap.org/node/943246321
+H009,S009,Kathmandu Grand Hotel,Hotel,Cleaning|Packaging,16,-3.1,0.6,09:00,17:00,31,7,High,27.71734,85.310184,+97714701483,kathmandugrandhotel@gmail.com,https://www.kathmandugrandhotel.com,https://www.openstreetmap.org/node/943246322
+H010,S010,Marshyangdi Hotel,Hotel,Cleaning,48,-3.1,0.6,10:00,16:00,95,6,Medium,27.71706,85.310163,9851057618,sales@hotelmarshyangdi.com,,https://www.openstreetmap.org/node/943246323
+H011,S011,Tradition,Hotel,Cleaning,0,-3.2,0.4,09:00,17:00,,3,Low,27.715542,85.309197,,,,https://www.openstreetmap.org/node/943246324
+H012,S012,Lailai Hotel,Hotel,Cleaning,0,-3.5,-0.2,09:00,17:00,,3,Low,27.709911,85.306275,,,,https://www.openstreetmap.org/node/949307742
+H013,S013,Ganesh Himal Hotel,Hotel,Cleaning,15,-3.4,-0.2,09:00,17:00,30,4,Medium,27.70984,85.306548,9851058569,info@hotelganeshhimal.com,,https://www.openstreetmap.org/node/949307744
+H014,S014,Potala Guesthouse,Hotel,Cleaning|Packaging,34,-3.0,0.0,10:00,16:00,67,9,High,27.712277,85.310626,,info@potalaguesthouse.com,https://www.potalaguesthouse.com/,https://www.openstreetmap.org/node/992508276
+H015,S015,Excelsior Hotel,Hotel,Cleaning,0,-3.0,0.3,09:00,17:00,,3,Low,27.714516,85.310546,+97714257748,,http://www.excelsiornepal.com,https://www.openstreetmap.org/node/1349642553
+H016,S016,Vaishali,Hotel,Cleaning,20,-3.0,0.5,09:00,17:00,40,4,Medium,27.716612,85.311179,9851043479,info@hotelvaishali.com,,https://www.openstreetmap.org/node/1349658484
+H017,S017,Surya,Hotel,Cleaning,0,-2.9,0.4,09:00,17:00,,3,Low,27.715488,85.311547,,,,https://www.openstreetmap.org/node/1349658485
+H018,S018,Iceland,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.716438,85.310146,,,,https://www.openstreetmap.org/node/1349658487
+H019,S019,Impala,Hotel,Cleaning,0,-3.1,0.6,09:00,17:00,,3,Low,27.717545,85.310195,,,,https://www.openstreetmap.org/node/1349658489
+H020,S020,Karma,Hotel,Cleaning,0,-3.0,0.5,09:00,17:00,,3,Low,27.716313,85.310925,,,,https://www.openstreetmap.org/node/1349658500
+H021,S021,Thara,Hotel,Cleaning,0,-3.0,0.1,09:00,17:00,,3,Low,27.71248,85.311262,,,,https://www.openstreetmap.org/node/1349664584
+H022,S022,Poon Hill,Hotel,Cleaning,0,-3.2,-0.0,09:00,17:00,,3,Low,27.711569,85.309059,,,,https://www.openstreetmap.org/node/1349680673
+H023,S023,Hotel Blue Diamond,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712376,85.31209,,,,https://www.openstreetmap.org/node/1349680681
+H024,S024,Pisang,Hotel,Cleaning,0,-3.0,0.1,09:00,17:00,,3,Low,27.712931,85.311046,,,,https://www.openstreetmap.org/node/1349680686
+H025,S025,Utse,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712143,85.312273,,,https://utsehotel.com/,https://www.openstreetmap.org/node/1349680697
+H026,S026,Yanki,Hotel,Cleaning,0,-3.2,-0.0,09:00,17:00,,3,Low,27.711812,85.309065,,,,https://www.openstreetmap.org/node/1349680700
+H027,S027,My Home,Hotel,Cleaning,0,-3.0,0.1,09:00,17:00,,3,Low,27.713029,85.311059,,,,https://www.openstreetmap.org/node/1349680727
+H028,S028,Hotel Elite,Hotel,Cleaning,0,-2.9,-0.1,09:00,17:00,,3,Low,27.71096,85.312051,,,,https://www.openstreetmap.org/node/1349680754
+H029,S029,Norling,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712397,85.312268,,,,https://www.openstreetmap.org/node/1349680757
+H030,S030,Yati,Hotel,Cleaning,0,-2.7,0.5,09:00,17:00,,3,Low,27.716423,85.313658,,,,https://www.openstreetmap.org/node/1349697700
+H031,S031,Shakti,Hotel,Cleaning,0,-2.8,0.5,09:00,17:00,,3,Low,27.716736,85.312953,,,,https://www.openstreetmap.org/node/1349697713
+H032,S032,Samsara Resort,Hotel,Cleaning,0,-3.0,0.5,09:00,17:00,,3,Low,27.716861,85.310924,,,,https://www.openstreetmap.org/node/1349697722
+H033,S033,Kathmandu Aagantuk Hotel,Hotel,Cleaning,0,-3.0,0.6,09:00,17:00,,3,Low,27.717478,85.311198,,,,https://www.openstreetmap.org/node/1349697726
+H034,S034,Hotel Norbulinka,Hotel,Cleaning,20,-2.8,0.6,09:00,17:00,40,4,Medium,27.717255,85.312496,9802063088;9851082923,reservation@hotelnorbulinka.com,,https://www.openstreetmap.org/node/1349697727
+H035,S035,Mandap,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.71623,85.3099,,,,https://www.openstreetmap.org/node/1349697737
+H036,S036,Zzang,Hotel,Cleaning,0,-3.0,0.6,09:00,17:00,,3,Low,27.717512,85.310693,,,,https://www.openstreetmap.org/node/1349697738
+H037,S037,Villa Everest,Hotel,Cleaning,0,-2.8,0.6,09:00,17:00,,3,Low,27.717002,85.313063,4413471,,http://www.villaeverest.com.np,https://www.openstreetmap.org/node/1349697742
+H038,S038,Holy Lodge,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715888,85.309755,,,,https://www.openstreetmap.org/node/1350011393
+H039,S039,Acme Guest House,Hotel,Cleaning,9,-3.0,0.4,09:00,17:00,18,3,Low,27.715826,85.310624,9851076293,acme@wlink.com.np,,https://www.openstreetmap.org/node/1350011407
+H040,S040,Prince,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715745,85.309814,,,,https://www.openstreetmap.org/node/1350011409
+H041,S041,Northfield Hotel,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715813,85.310324,,,,https://www.openstreetmap.org/node/1350011414
+H042,S042,Radisson Hotel Kathmandu,Hotel,Cleaning,130,-2.0,0.9,10:00,16:00,260,6,Medium,27.720069,85.321469,+977 1-4411818,reservation@radkat.com.np; radisson@radkat.com.np; sales@radkat.com.np,https://www.radisson.com/kathmandu,https://www.openstreetmap.org/node/1390371550
+H043,S043,Hotel Yambu,Hotel,Cleaning,18,-2.9,0.6,09:00,17:00,35,4,Medium,27.717767,85.311583,9841326314,rajbktm@gmail.com,http://www.hotelyambu.com,https://www.openstreetmap.org/node/1477827143
+H044,S044,Kathmandu Peace Guest House;Tea & Souvenirs,Hotel,Cleaning,0,-3.0,0.5,09:00,17:00,,3,Low,27.716483,85.310789,,,https://www.hotel-in-nepal.com/,https://www.openstreetmap.org/node/1622172123
+H045,S045,Hotel Goodwill,Hotel,Cleaning,0,-1.5,-5.0,09:00,17:00,,3,Low,27.667107,85.326608,,,,https://www.openstreetmap.org/node/1787042048
+H046,S046,Lalit Bhanchhaghar,Hotel,Cleaning,0,-2.0,-3.7,09:00,17:00,,3,Low,27.678669,85.321132,9849132272,,,https://www.openstreetmap.org/node/1858151612
+H047,S047,Vibor Hotel,Hotel,Cleaning,0,0.3,2.2,09:00,17:00,,3,Low,27.731831,85.343974,,,,https://www.openstreetmap.org/node/1891343758
+H048,S048,Hotel Karnali,Hotel,Cleaning,0,-0.3,3.1,09:00,17:00,,3,Low,27.739826,85.337998,,,,https://www.openstreetmap.org/node/1905155349
+H049,S049,Hotel Red Rooster,Hotel,Cleaning,0,-2.5,-4.5,09:00,17:00,,3,Low,27.671188,85.316151,,,,https://www.openstreetmap.org/node/1937661896
+H050,S050,Ambassador Hotel,Hotel,Cleaning,0,-2.3,0.8,09:00,17:00,,3,Low,27.718987,85.317617,+977-1-4442726; +977-1-4442727; +977-1-4414432; +977-1-4410432; +977-9818465741,info@ambassador.com.np,,https://www.openstreetmap.org/node/1956285190
+H051,S051,Hotel Encounter Nepal,Hotel,Cleaning,18,-2.9,0.7,09:00,17:00,35,4,Medium,27.718702,85.312172,9802063088;9851082923,encnepal@mail.com.np,,https://www.openstreetmap.org/node/1956360568
+H052,S052,G-Cafe,Hotel,Cleaning,0,2.2,0.9,09:00,17:00,,3,Low,27.720359,85.363477,,,,https://www.openstreetmap.org/node/1962379599
+H053,S053,Hotel The Lord Asia,Hotel,Cleaning,0,-2.6,0.8,09:00,17:00,,3,Low,27.718967,85.315001,,,,https://www.openstreetmap.org/node/1963991187
+H054,S054,Hotel Lapha,Hotel,Cleaning,10,-2.6,0.8,09:00,17:00,20,4,Medium,27.71908,85.314892,"9851011256, 9803735750",hotellapha100@gmail.com,,https://www.openstreetmap.org/node/1967824804
+H055,S055,Holy Temple Tree,Hotel,Cleaning,0,-2.9,0.7,09:00,17:00,,3,Low,27.718758,85.311725,,,,https://www.openstreetmap.org/node/1977485212
+H056,S056,Giant Hotel Pvt. Ltd.,Hotel,Cleaning,0,-1.6,0.8,09:00,17:00,,3,Low,27.719266,85.325379,01-400-1129,,,https://www.openstreetmap.org/node/2007681299
+H057,S057,Hong Xiang Hotel,Hotel,Cleaning,0,-1.2,-2.3,09:00,17:00,,3,Low,27.691555,85.329705,,,,https://www.openstreetmap.org/node/2027886616
+H058,S058,Nomad Hotel,Hotel,Cleaning,0,-2.1,0.9,09:00,17:00,,3,Low,27.720123,85.320541,,,,https://www.openstreetmap.org/node/2041594257
+H059,S059,Madhuban Guest House,Hotel,Cleaning,8,-3.2,0.1,09:00,17:00,16,3,Low,27.712736,85.308841,9851046019,,,https://www.openstreetmap.org/node/2121857936
+H060,S060,Hotel River Holiday Inn,Hotel,Cleaning,9,-3.3,1.0,09:00,17:00,18,3,Low,27.721268,85.308377,9851198315,thakur77pokhrel@gmail.com,,https://www.openstreetmap.org/node/2127144884
+H061,S061,International Guest House,Hotel,Cleaning,0,-3.3,0.4,09:00,17:00,,3,Low,27.715823,85.307952,,,,https://www.openstreetmap.org/node/2127175017
+H062,S062,Tukuche Thakali Resturent,Hotel,Cleaning,0,-2.8,1.1,09:00,17:00,,3,Low,27.721542,85.31316,,,,https://www.openstreetmap.org/node/2127195666
+H063,S063,Hotel Metropolitant Kantipur,Hotel,Cleaning|Packaging,0,-3.3,0.4,09:00,17:00,,6,Medium,27.715244,85.3084,,info@kantipurhotel.com,http://kantipurhotel.com/,https://www.openstreetmap.org/node/2127290161
+H064,S064,Hotel Holy Himalaya,Hotel,Cleaning,0,-3.1,0.3,09:00,17:00,,3,Low,27.714803,85.3098,,,,https://www.openstreetmap.org/node/2409513260
+H065,S065,Hotel Friends Home,Hotel,Cleaning,10,-2.8,-0.1,09:00,17:00,20,4,Medium,27.71153,85.31313,"+977-014-152065 ,014-152066 Mob:+977-9801082937(Rajendra) ,9841265824(Pramod)",info@hotelfriendshome.com,http://www.friendshomehotel.com/,https://www.openstreetmap.org/node/2447943865
+H066,S066,Hotel Red Planet,Hotel,Cleaning,0,-3.0,0.4,09:00,17:00,,3,Low,27.715634,85.310674,,,http://hotelredplanet.com,https://www.openstreetmap.org/node/2589430938
+H067,S067,Saligram Apartment Hotel,Hotel,Cleaning,0,-2.9,-4.5,09:00,17:00,,3,Low,27.671127,85.311735,,,,https://www.openstreetmap.org/node/2684761893
+H068,S068,Lumbini Tanduri Bhojanalaya,Hotel,Cleaning,0,-2.9,-4.4,09:00,17:00,,3,Low,27.671844,85.31232,,,,https://www.openstreetmap.org/node/2684779410
+H069,S069,Kathmandu View Hotel,Hotel,Cleaning,0,-3.5,0.5,09:00,17:00,,3,Low,27.716215,85.306098,,,,https://www.openstreetmap.org/node/2727074624
+H070,S070,Hotel Tashi Dhelek,Hotel,Cleaning,0,-2.3,-1.0,09:00,17:00,,3,Low,27.702849,85.318246,,,,https://www.openstreetmap.org/node/2756093514
+H071,S071,Puskar Hotel,Hotel,Cleaning,0,-0.8,-1.3,09:00,17:00,,3,Low,27.70016,85.333212,,,,https://www.openstreetmap.org/node/2805530719
+H072,S072,Hotel Tashi Dhelek,Hotel,Cleaning,0,-3.0,0.2,09:00,17:00,,3,Low,27.713559,85.31089,,,,https://www.openstreetmap.org/node/2805530765
+H073,S073,Hotel Harati,Hotel,Cleaning,0,-3.3,-0.3,09:00,17:00,,3,Low,27.709551,85.307834,,,,https://www.openstreetmap.org/node/2950192591
+H074,S074,KTM Holiday,Hotel,Cleaning,0,-3.0,0.0,09:00,17:00,,3,Low,27.712322,85.311179,,,,https://www.openstreetmap.org/node/3060871360
+H075,S075,new purbanchal hotel and guest house,Hotel,Cleaning,0,-0.1,-0.4,09:00,17:00,,3,Low,27.708108,85.34,,,,https://www.openstreetmap.org/node/3074563860
+H076,S076,Thamel Base Camp,Hotel,Cleaning,0,-2.9,0.3,09:00,17:00,,3,Low,27.71485,85.311762,9841440291,,http://www.nepaltravelsandtrekking.com,https://www.openstreetmap.org/node/3094285290
+H077,S077,OYO 105 Hotel Travel Inn,Hotel,Cleaning,0,0.3,-0.6,09:00,17:00,,3,Low,27.706607,85.344388,01-4217474,,,https://www.openstreetmap.org/node/3176866896
+H078,S078,Mustang Holiday Inn,Hotel,Cleaning,0,-2.7,0.1,09:00,17:00,,3,Low,27.71325,85.313509,,,,https://www.openstreetmap.org/node/3199936048
+H079,S079,Taj Mahal,Hotel,Cleaning,0,-2.5,-0.2,09:00,17:00,,3,Low,27.709972,85.316349,,,,https://www.openstreetmap.org/node/3323568646
+H080,S080,Bliss,Hotel,Cleaning,0,-2.8,-0.1,09:00,17:00,,3,Low,27.711053,85.312996,,,,https://www.openstreetmap.org/node/3365537201
+H081,S081,Kantipur Temple House,Hotel,Cleaning,20,-2.8,-0.1,09:00,17:00,40,4,Medium,27.711358,85.31297,9851060663,,,https://www.openstreetmap.org/node/3365537203
+H082,S082,Mums Home,Hotel,Cleaning,10,-2.8,-0.1,09:00,17:00,20,4,Medium,27.711171,85.313021,014228373,info@hotelmumshome.com,,https://www.openstreetmap.org/node/3365537205
+H083,S083,Hotel Mountain,Hotel,Cleaning,0,-2.6,-0.3,09:00,17:00,,3,Low,27.708878,85.315163,,,http://www.hotelmountain.com.np/,https://www.openstreetmap.org/node/3476380383
+H084,S084,Yellow Pagoda,Hotel,Cleaning,0,-2.6,-0.2,09:00,17:00,,3,Low,27.710431,85.315169,,,,https://www.openstreetmap.org/node/3476380390
+H085,S085,Ashoka,Hotel,Cleaning,0,-2.8,-0.3,09:00,17:00,,3,Low,27.709499,85.313491,,,,https://www.openstreetmap.org/node/3476434358
+H086,S086,Koohinoor Inn,Hotel,Cleaning,0,-2.7,-0.2,09:00,17:00,,3,Low,27.710183,85.313866,,h-kohinoor@hotmail.com,,https://www.openstreetmap.org/node/3476434363
+H087,S087,Backpackers,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712155,85.312038,977-1-4225319,hotelbackpacker@gmail.com,,https://www.openstreetmap.org/node/3477018009
+H088,S088,Buddha Land,Hotel,Cleaning,0,-2.8,-0.0,09:00,17:00,,3,Low,27.71196,85.312917,,,,https://www.openstreetmap.org/node/3477018010
+H089,S089,Golden Gate,Hotel,Cleaning,0,-2.9,0.1,09:00,17:00,,3,Low,27.71281,85.312108,,,,https://www.openstreetmap.org/node/3477018014
+H090,S090,Kathmandu Home,Hotel,Cleaning,0,-2.8,-0.0,09:00,17:00,,3,Low,27.711747,85.313335,,,,https://www.openstreetmap.org/node/3477018017
+H091,S091,Namaste,Hotel,Cleaning,0,-2.8,-0.0,09:00,17:00,,3,Low,27.71157,85.312857,+977 01 4222253,info@hotelnamastenepal.com,http://www.hotelnamastenepal.com,https://www.openstreetmap.org/node/3477018022
+H092,S092,Peak Point,Hotel,Cleaning,0,-2.8,-0.0,09:00,17:00,,3,Low,27.711868,85.312927,,,http://www.peakpointhotel.com,https://www.openstreetmap.org/node/3477018026
+H093,S093,Hotel Pacific,Hotel,Cleaning,0,-2.6,-0.2,09:00,17:00,,3,Low,27.710003,85.314628,4255153,,https://www.hotelpacific.com.np/,https://www.openstreetmap.org/node/3478158719
+H094,S094,Kailash Parbat,Hotel,Cleaning,0,-2.7,-0.2,09:00,17:00,,3,Low,27.710185,85.314091,,,,https://www.openstreetmap.org/node/3478158720
+H095,S095,Nepa,Hotel,Cleaning,0,-2.8,-0.2,09:00,17:00,,3,Low,27.710234,85.313349,,,,https://www.openstreetmap.org/node/3478158721
+H096,S096,Buddha Garden,Hotel,Cleaning,0,-2.9,-0.0,09:00,17:00,,3,Low,27.711635,85.312012,,,http://www.buddhagarden.com.np/,https://www.openstreetmap.org/node/3482195812
+H097,S097,Jiu Ding Yuan,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712351,85.312061,,,,https://www.openstreetmap.org/node/3482195822
+H098,S098,Daali Hotel & Apartment Pvt Ltd,Hotel,Cleaning|Packaging,0,-2.9,0.1,09:00,17:00,,6,Medium,27.713228,85.312173,,info@daalihotel.com,https://daalihotel.com/,https://www.openstreetmap.org/node/3482195842
+H100,S100,Kathmandu Beijing Hotel,Hotel,Cleaning,0,-2.8,-0.2,09:00,17:00,,3,Low,27.710331,85.313271,01-4201368,,,https://www.openstreetmap.org/node/3488413722
+H101,S101,Jagat,Hotel,Cleaning,0,-2.9,-0.1,09:00,17:00,,3,Low,27.711324,85.312287,,,,https://www.openstreetmap.org/node/3506712472
+H102,S102,Kailash,Hotel,Cleaning,0,-2.7,-0.2,09:00,17:00,,3,Low,27.710301,85.314065,,,,https://www.openstreetmap.org/node/3506712474
+H103,S103,Shan Dong,Hotel,Cleaning,0,-2.9,0.1,09:00,17:00,,3,Low,27.712635,85.312229,,,,https://www.openstreetmap.org/node/3506712487
+H104,S104,Fuji Hotel,Hotel,Cleaning|Packaging,0,-2.8,0.1,09:00,17:00,,6,Medium,27.712619,85.312837,+977 4250 435,info@fujihotel.com.np,https://www.fujihotel.com.np/,https://www.openstreetmap.org/node/3506878011
+H105,S105,Hotel Holy Himalaya,Hotel,Cleaning,0,-2.8,0.1,09:00,17:00,,3,Low,27.71276,85.312853,,,,https://www.openstreetmap.org/node/3506878014
+H106,S106,Sacred Valley Inn,Hotel,Cleaning,0,-2.8,0.1,09:00,17:00,,3,Low,27.712674,85.312627,,,https://sacredvalleyinn.com/,https://www.openstreetmap.org/node/3506878022
+H107,S107,3 rooms by Pauline,Hotel,Cleaning,2,-1.9,-1.9,09:00,17:00,4,3,Low,27.694602,85.322625,,contact@3roomsbypauline.com,https://3roomsbypauline.com/,https://www.openstreetmap.org/node/3722266436
+H108,S108,Gaju Suite Hotel Pvt. Ltd.,Hotel,Cleaning,0,-2.9,0.5,09:00,17:00,,3,Low,27.716584,85.31188,,,,https://www.openstreetmap.org/node/3751762355
+H109,S109,Baudha Chorten,Hotel,Cleaning,0,2.1,1.0,09:00,17:00,,3,Low,27.721355,85.363097,4916440,,,https://www.openstreetmap.org/node/3877763446
+H110,S110,Padma,Hotel,Cleaning,0,2.0,1.0,09:00,17:00,,3,Low,27.721355,85.361311,,,,https://www.openstreetmap.org/node/3877763447
+H111,S111,Mandala,Hotel,Cleaning,0,2.1,1.0,09:00,17:00,,3,Low,27.721467,85.362897,4474597,,,https://www.openstreetmap.org/node/3877763909
+H112,S112,Tibet Peace Inn,Hotel,Cleaning,0,-3.2,0.5,09:00,17:00,,3,Low,27.716965,85.308838,+977 1 4380653,,https://www.tibetpeaceinn.com/,https://www.openstreetmap.org/node/3880466657
+H113,S113,SBimochan,Hotel,Cleaning,0,0.4,-2.6,09:00,17:00,,3,Low,27.688448,85.345075,,,,https://www.openstreetmap.org/node/3908957580
+H114,S114,Solukhumbu Nachiring hotel,Hotel,Cleaning,0,2.5,4.5,09:00,17:00,,3,Low,27.752493,85.367097,,,,https://www.openstreetmap.org/node/4094978728
+H115,S115,Solukhumbu sherpa hotel,Hotel,Cleaning,0,2.6,4.8,09:00,17:00,,3,Low,27.75549,85.368156,,,,https://www.openstreetmap.org/node/4094978731
+H116,S116,Hotel Yala Peak,Hotel,Cleaning|Packaging,0,-2.9,0.0,09:00,17:00,,6,Medium,27.712243,85.311494,,,,https://www.openstreetmap.org/node/4140692817
+H117,S117,Mirage Inn,Hotel,Cleaning,0,0.0,-0.9,09:00,17:00,,3,Low,27.704206,85.341767,,,,https://www.openstreetmap.org/node/4157093692
+H118,S118,Roof Top Terrace,Hotel,Cleaning,0,-3.0,-0.0,09:00,17:00,,3,Low,27.711734,85.311441,,,,https://www.openstreetmap.org/node/4198118789
+H119,S119,Hote Pacific,Hotel,Cleaning,0,-2.6,-0.2,09:00,17:00,,3,Low,27.710138,85.314549,,,,https://www.openstreetmap.org/node/4207486915
+H120,S120,Hotel Lemon Tree,Hotel,Cleaning,0,-3.1,0.6,09:00,17:00,,3,Low,27.717429,85.309601,,,,https://www.openstreetmap.org/node/4254080891
+H121,S121,Kathmandu CityHill,Hotel,Cleaning,0,-2.9,1.0,09:00,17:00,,3,Low,27.720993,85.311856,,,,https://www.openstreetmap.org/node/4258251292
+H122,S122,Birendra dai,Hotel,Cleaning,0,1.3,2.6,09:00,17:00,,3,Low,27.735533,85.354512,,,,https://www.openstreetmap.org/node/4258538591
+H123,S123,Lila dai,Hotel,Cleaning,0,0.8,-1.3,09:00,17:00,,3,Low,27.699948,85.34929,,,,https://www.openstreetmap.org/node/4258556289
+H124,S124,Thulobaa,Hotel,Cleaning,0,-0.5,1.9,09:00,17:00,,3,Low,27.728896,85.336211,,,,https://www.openstreetmap.org/node/4259712690
+H125,S125,Anushka's homestay,Hotel,Cleaning,0,-3.2,1.1,09:00,17:00,,3,Low,27.721872,85.309144,,,,https://www.openstreetmap.org/node/4323094591
+H126,S126,Backpackers Lodge,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.716693,85.310249,,,,https://www.openstreetmap.org/node/4363030843
+H127,S127,Eco 2000,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.716657,85.310322,,,,https://www.openstreetmap.org/node/4363030846
+H128,S128,32 Peace Home,Hotel,Cleaning,0,-3.2,0.7,09:00,17:00,,3,Low,27.717946,85.308641,,,,https://www.openstreetmap.org/node/4363076288
+H129,S129,Hotel Pilgrims,Hotel,Cleaning,28,-3.2,0.6,10:00,16:00,55,4,Medium,27.716993,85.309273,9851033428,info@pilgrimshome.com,,https://www.openstreetmap.org/node/4366423060
+H130,S130,Thamel Grand Hotel,Hotel,Cleaning,0,-3.1,0.6,09:00,17:00,,3,Low,27.717295,85.309789,,,,https://www.openstreetmap.org/node/4366606664
+H131,S131,Hotel Kamal,Hotel,Cleaning,8,-1.9,-0.2,09:00,17:00,15,3,Low,27.710173,85.322462,9851030146; 9851170732,,,https://www.openstreetmap.org/node/4383009215
+H132,S132,Roadhouse Cafe / Hotel Roadhouse,Hotel,Cleaning|Packaging,0,-3.1,0.3,09:00,17:00,,6,Medium,27.714419,85.310319,,,,https://www.openstreetmap.org/node/4400954924
+H134,S134,Hotel Choice,Hotel,Cleaning,12,-5.6,0.3,09:00,17:00,25,4,Medium,27.714853,85.284371,"98414509768, 4287686",ghanendra7lawyers@gmail.com,,https://www.openstreetmap.org/node/4416279337
+H135,S135,Hotel Dream City,Hotel,Cleaning,0,-3.2,0.1,09:00,17:00,,3,Low,27.713101,85.308656,,,,https://www.openstreetmap.org/node/4440620350
+H136,S136,Adventure home,Hotel,Cleaning,0,-2.8,0.4,09:00,17:00,,3,Low,27.715301,85.312548,,,,https://www.openstreetmap.org/node/4459877595
+H137,S137,Kathmandu Resort Hotel,Hotel,Cleaning,0,-3.0,0.4,09:00,17:00,,3,Low,27.715254,85.310837,0097714701224,ktmresorthotel@mos.om.np,,https://www.openstreetmap.org/node/4505520289
+H138,S138,Bodhi Inn,Hotel,Cleaning,0,-2.9,-0.0,09:00,17:00,,3,Low,27.711716,85.311504,+97714265298,bodhinn@gmail.com,,https://www.openstreetmap.org/node/4507993889
+H139,S139,Hotel The GreatWall,Hotel,Cleaning,12,-3.0,0.2,09:00,17:00,25,4,Medium,27.71342,85.311414,,,,https://www.openstreetmap.org/node/4595717889
+H140,S140,Sisters Home,Hotel,Cleaning,0,-3.0,0.3,09:00,17:00,,3,Low,27.715,85.3106,,,,https://www.openstreetmap.org/node/4711666114
+H141,S141,Hotel 4,Hotel,Cleaning,0,-3.1,0.6,09:00,17:00,,3,Low,27.717032,85.310149,,,,https://www.openstreetmap.org/node/4714550747
+H142,S142,Ramechap Magar Hotel,Hotel,Cleaning,0,0.8,2.9,09:00,17:00,,3,Low,27.738426,85.349214,,,,https://www.openstreetmap.org/node/4789493722
+H143,S143,Shangrila lodge,Hotel,Cleaning,8,-3.0,0.4,09:00,17:00,15,3,Low,27.71588,85.310944,9813888179,radiusgyanu@yahoo.com,,https://www.openstreetmap.org/node/4811562523
+H144,S144,Hotel Osho Home,Hotel,Cleaning,9,-2.8,-0.0,09:00,17:00,18,3,Low,27.711625,85.312936,9851056875,hoteloshohome@gmail.com,,https://www.openstreetmap.org/node/4869186006
+H145,S145,Namtso Rest House,Hotel,Cleaning,0,-2.9,0.1,09:00,17:00,,3,Low,27.712602,85.312195,,,,https://www.openstreetmap.org/node/4871522521
+H146,S146,Green Orchid,Hotel,Cleaning,0,-3.1,0.6,09:00,17:00,,3,Low,27.717301,85.30969,,,,https://www.openstreetmap.org/node/4890082451
+H147,S147,Himalayan Travellers' Inn,Hotel,Cleaning,15,-3.0,0.7,09:00,17:00,30,4,Medium,27.717879,85.311208,977-01-4411696,,,https://www.openstreetmap.org/node/4951491630
+H148,S148,SK Khaja Ghar,Hotel,Cleaning,0,-3.9,1.4,09:00,17:00,,3,Low,27.724507,85.301647,9849008945,,,https://www.openstreetmap.org/node/5015747606
+H149,S149,Hotel Anupam,Hotel,Cleaning,0,0.4,4.0,09:00,17:00,,3,Low,27.748532,85.345141,,,,https://www.openstreetmap.org/node/5068700715
+H150,S150,Maya Boutique Hotel,Hotel,Cleaning,0,-2.8,0.0,09:00,17:00,,3,Low,27.712059,85.313238,,,,https://www.openstreetmap.org/node/5074796321
+H151,S151,Noryang Hotel,Hotel,Cleaning,0,2.0,1.1,09:00,17:00,,3,Low,27.721848,85.36148,,,,https://www.openstreetmap.org/node/5075026793
+H152,S152,Sukhavati  Hotel,Hotel,Cleaning,0,2.1,1.1,09:00,17:00,,3,Low,27.722174,85.362239,,,,https://www.openstreetmap.org/node/5075026796
+H153,S153,Hotel Potala,Hotel,Cleaning,0,-3.0,0.3,09:00,17:00,,3,Low,27.714741,85.310515,+977 1-4700680,hotelpotala@gmail.com,,https://www.openstreetmap.org/node/5093814397
+H154,S154,New Buddha Guest House,Hotel,Cleaning,0,1.1,-1.3,09:00,17:00,,3,Low,27.700208,85.352844,,,,https://www.openstreetmap.org/node/5132047821
+H155,S155,Temple Suites,Hotel,Cleaning,0,-3.3,0.5,09:00,17:00,,3,Low,27.716457,85.308091,,,,https://www.openstreetmap.org/node/5136934424
+H157,S157,Mitra Garden Inn,Hotel,Cleaning,0,-3.0,0.4,09:00,17:00,,3,Low,27.715542,85.311175,+977 984-1171095,dbagale55@gmail.com,,https://www.openstreetmap.org/node/5199459221
+H158,S158,Sabal Khaja Ghar,Hotel,Cleaning,0,-3.2,0.1,09:00,17:00,,3,Low,27.712515,85.308772,,,,https://www.openstreetmap.org/node/5325468473
+H159,S159,Hotel Nandini,Hotel,Cleaning,0,1.1,-1.2,09:00,17:00,,3,Low,27.701516,85.352624,01-4473141,,,https://www.openstreetmap.org/node/5353517222
+H160,S160,Shreesu,Hotel,Cleaning,0,-2.9,0.5,09:00,17:00,,3,Low,27.716178,85.311512,,,,https://www.openstreetmap.org/node/5477290311
+H161,S161,Hotel Pokhara Peace,Hotel,Cleaning,0,-2.9,0.2,09:00,17:00,,3,Low,27.713627,85.311556,+977014264107,omshantiok@yahoo.com,https://www.facebook.com/Pokharapeace/,https://www.openstreetmap.org/node/5516044926
+H162,S162,hotel pokhara peace correct location!!,Hotel,Cleaning,0,-2.9,0.2,09:00,17:00,,3,Low,27.713908,85.311597,,,,https://www.openstreetmap.org/node/5527660721
+H163,S163,Sakura hotel,Hotel,Cleaning,0,-2.9,0.4,09:00,17:00,,3,Low,27.716043,85.311707,,,,https://www.openstreetmap.org/node/5593758930
+H164,S164,Thamel Nomads,Hotel,Cleaning,0,-2.9,0.8,09:00,17:00,,3,Low,27.719489,85.311723,+9779862691668,contact@thamelnomads.com,https://www.thamelnomads.com/,https://www.openstreetmap.org/node/5679345321
+H165,S165,My hotel,Hotel,Cleaning,0,-3.4,-0.2,09:00,17:00,,3,Low,27.710046,85.306509,,,,https://www.openstreetmap.org/node/5715203121
+H166,S166,Lumbini Heritage Home,Hotel,Cleaning,0,-1.7,-4.0,09:00,17:00,,3,Low,27.676206,85.324062,+977-9840466686,lumbiniheritagehome@gmail.com,http://www.lumbiniheritagehome.com,https://www.openstreetmap.org/node/5820083146
+H167,S167,Hotel Dynasty,Hotel,Cleaning,0,1.0,-1.4,09:00,17:00,,3,Low,27.699778,85.351818,,,,https://www.openstreetmap.org/node/5921925032
+H168,S168,Crush Candy Hotel,Hotel,Cleaning,0,-1.0,-0.4,09:00,17:00,,3,Low,27.708708,85.330985,9804005094,,,https://www.openstreetmap.org/node/5921939644
+H169,S169,Hotel Ancient Centre,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715793,85.309806,,,,https://www.openstreetmap.org/node/5938724288
+H171,S171,Hotel Tranquil,Hotel,Cleaning,0,-2.7,0.9,09:00,17:00,,3,Low,27.719927,85.31417,,,,https://www.openstreetmap.org/node/6027482067
+H172,S172,Nepali Ghar Hotel,Hotel,Cleaning,0,-2.8,0.5,09:00,17:00,,3,Low,27.71654,85.312989,,,,https://www.openstreetmap.org/node/6031122710
+H173,S173,Kathmandu City Hotel,Hotel,Cleaning,0,-2.9,0.6,09:00,17:00,,3,Low,27.717418,85.311559,,,,https://www.openstreetmap.org/node/6031122719
+H174,S174,Galaxy Public School,Hotel,Cleaning,0,-1.0,-0.4,09:00,17:00,,3,Low,27.708776,85.331219,,,,https://www.openstreetmap.org/node/6046725209
+H175,S175,Hotel Silver Home,Hotel,Cleaning,0,-2.9,0.2,09:00,17:00,,3,Low,27.713796,85.311611,97714262986,info@hotelsilverhome.com,https://hotelsilverhome.com/,https://www.openstreetmap.org/node/6078491485
+H176,S176,Serenity,Hotel,Cleaning,14,-3.0,0.5,09:00,17:00,27,4,Medium,27.71618,85.310953,,,,https://www.openstreetmap.org/node/6098516490
+H177,S177,Hyatt Regency Kathmandu,Hotel,Cleaning,0,1.5,1.1,09:00,17:00,,3,Low,27.722004,85.356818,01-5171234,,,https://www.openstreetmap.org/node/6149392487
+H178,S178,Hotel Kali Gandaki,Hotel,Cleaning,0,-2.9,-1.4,09:00,17:00,,3,Low,27.699105,85.3115,,,,https://www.openstreetmap.org/node/6302864892
+H179,S179,Hema,Hotel,Cleaning,0,1.0,-1.1,09:00,17:00,,3,Low,27.701799,85.351905,,,,https://www.openstreetmap.org/node/6305303029
+H180,S180,Himalayan Sherpa Inn,Hotel,Cleaning,0,1.8,1.3,09:00,17:00,,3,Low,27.724161,85.359705,,,,https://www.openstreetmap.org/node/6336945906
+H181,S181,Siddhi Manakamana hotel,Hotel,Cleaning,0,2.2,1.1,09:00,17:00,,3,Low,27.72188,85.364161,,,,https://www.openstreetmap.org/node/6337479085
+H182,S182,Kailawati woolen house,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712308,85.312249,,,,https://www.openstreetmap.org/node/6378694285
+H184,S184,Hotel Triratna,Hotel,Cleaning,0,-3.0,-0.0,09:00,17:00,,3,Low,27.711796,85.311417,,,,https://www.openstreetmap.org/node/6454726089
+H185,S185,Choice Hotels,Hotel,Cleaning,20,-5.6,0.3,09:00,17:00,40,4,Medium,27.715007,85.284497,+977-1-4281353; +977-1-4287686; +977-1-4423530,choicehotels64@gmail.com,http://www.thechoicehotel.com/,https://www.openstreetmap.org/node/6488899088
+H186,S186,Hotel Little Buddha Inn,Hotel,Cleaning|Packaging,0,2.1,1.0,09:00,17:00,,6,Medium,27.721475,85.362768,+977 9818142080;9818142080,hotellittlebuddha019@gmail.com,http://hotellittlebuddhainn.com,https://www.openstreetmap.org/node/6645362885
+H187,S187,Manaslu Home And Apartment,Hotel,Cleaning,8,-2.8,0.0,09:00,17:00,15,3,Low,27.712252,85.313117,,,,https://www.openstreetmap.org/node/6854437549
+H188,S188,Hotel Annapurna,Hotel,Cleaning,0,-2.4,-0.1,09:00,17:00,,3,Low,27.711015,85.317307,,,,https://www.openstreetmap.org/node/6907526675
+H189,S189,Yak & Yeti,Hotel,Cleaning|Packaging,120,-2.2,-0.0,10:00,16:00,241,9,High,27.711734,85.318988,+97714248999,dsm@yakandyeti.com.np,https://www.yakandyeti.com/,https://www.openstreetmap.org/node/6907547037
+H190,S190,Flying Yak,Hotel,Cleaning,0,-2.9,1.7,09:00,17:00,,3,Low,27.727526,85.311881,,,,https://www.openstreetmap.org/node/7023187996
+H191,S191,Hotel Marinha,Hotel,Cleaning,0,1.1,-1.3,09:00,17:00,,3,Low,27.700581,85.352625,,,,https://www.openstreetmap.org/node/7069812385
+H192,S192,Hotel Backyard,Hotel,Cleaning,12,-3.0,0.2,09:00,17:00,25,4,Medium,27.713524,85.311408,9801038173,info@hotelbackyard.com,,https://www.openstreetmap.org/node/7262917086
+H193,S193,Thamel Villa Heritage Hotel,Hotel,Cleaning,0,-3.2,0.2,09:00,17:00,,3,Low,27.713781,85.309432,,,,https://www.openstreetmap.org/node/7603287785
+H194,S194,Shiraj B&B,Hotel,Cleaning,0,-3.0,0.1,09:00,17:00,,3,Low,27.713193,85.311084,,,,https://www.openstreetmap.org/node/7618314185
+H195,S195,Kathmandu Marriott Hotel,Hotel,Cleaning,107,-1.7,0.1,10:00,16:00,214,6,Medium,27.713009,85.324475,+977 15970300,,https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/,https://www.openstreetmap.org/node/7722402943
+H196,S196,Fairfield by Marriott Kathmandu,Hotel,Cleaning,58,-2.7,0.4,10:00,16:00,115,6,Medium,27.715422,85.314273,,,,https://www.openstreetmap.org/node/7722402944
+H197,S197,Hotel Access Nepal,Hotel,Cleaning,16,-3.1,0.3,09:00,17:00,31,4,Medium,27.714949,85.310281,9851119301,info@hotelaccessnepal.com,http://www.hotelaccessnepal.com,https://www.openstreetmap.org/node/8310437992
+H198,S198,Hotel Moonlight,Hotel,Cleaning,25,-3.1,0.7,10:00,16:00,50,4,Medium,27.718083,85.309643,9851040863,hotelmoonlight@gmail.com,,https://www.openstreetmap.org/node/8310491844
+H199,S199,New Hotel Panda,Hotel,Cleaning,10,-3.3,0.4,09:00,17:00,19,4,Medium,27.715942,85.307769,9851020705,newhotelpanda@gmail.com,,https://www.openstreetmap.org/node/8310502848
+H200,S200,Hotel Le Himalya,Hotel,Cleaning,28,-2.1,1.1,10:00,16:00,56,4,Medium,27.721523,85.319984,"""9803008429, 9863020651""","info@lehimalaya.com, sales@lehimalaya.com",,https://www.openstreetmap.org/node/8310551389
+H201,S201,Hotel Everest Mount Holiday,Hotel,Cleaning,6,-3.2,-0.0,09:00,17:00,12,3,Low,27.71158,85.309093,9851158073,hotelemholiday@gmail.com,,https://www.openstreetmap.org/node/8310560453
+H202,S202,Airport Hotel,Hotel,Cleaning,25,1.0,-1.1,10:00,16:00,50,4,Medium,27.701948,85.351912,9851010745,info@airporthotel.com.np; binayak.shah@airporthotel.com.np,,https://www.openstreetmap.org/node/8310583256
+H203,S203,Hotel Landmark Kathmandu,Hotel,Cleaning,22,-2.2,0.1,09:00,17:00,45,4,Medium,27.712973,85.319144,9851229890,info@landmark.com.np,,https://www.openstreetmap.org/node/8310604436
+H204,S204,Aryatara Kathmandu Hotel (Thamel),Hotel,Cleaning|Packaging,20,-2.7,0.4,09:00,17:00,40,7,High,27.716049,85.314499,+977-1-442385; +977-1-4412873; +977-9860856648,info@aryatarakathmanduhotel.com,https://www.aryatarakathmanduhotel.com,https://www.openstreetmap.org/node/8310614953
+H205,S205,Hotel Prince Plaza Pvt. Ltd.,Hotel,Cleaning,10,-0.8,-0.1,09:00,17:00,20,4,Medium,27.711394,85.333752,9851075345,htlcrownplaza@yahoo.com; info@crownplazanepal.com,,https://www.openstreetmap.org/node/8310650232
+H206,S206,Hotel Crown Plaza,Hotel,Cleaning,16,-1.3,0.1,09:00,17:00,33,4,Medium,27.713088,85.328144,9851075345,htlcrownplaza@yahoo.com; info@crownplazanepal.com,http://www.crownplaza.com.np,https://www.openstreetmap.org/node/8310663550
+H207,S207,Hotel Shivam Plaza Pvt. Ltd.,Hotel,Cleaning,20,0.5,-0.9,09:00,17:00,39,4,Medium,27.704218,85.346215,9851089904,htlcrownplaza@yahoo.com; info@crownplazanepal.com,,https://www.openstreetmap.org/node/8310682925
+H208,S208,Hotel Thorong Peak,Hotel,Cleaning,18,-3.0,0.2,09:00,17:00,36,4,Medium,27.713433,85.310921,9801097661,thorongpeak@gmail.com,,https://www.openstreetmap.org/node/8310694194
+H209,S209,Hotel Holiday Taj,Hotel,Cleaning,38,-2.3,-0.5,10:00,16:00,75,6,Medium,27.707228,85.31785,9851071105,bhim.kapri@yahoo.com,,https://www.openstreetmap.org/node/8310729231
+H210,S210,Kathmandu Suite Home,Hotel,Cleaning,20,-3.4,0.3,09:00,17:00,40,4,Medium,27.715035,85.306976,9851126351,sales@kathmandusuitehome.com,,https://www.openstreetmap.org/node/8310732789
+H211,S211,Thamel Eco Resort,Hotel,Cleaning,22,-2.8,0.2,09:00,17:00,45,4,Medium,27.713705,85.312768,9851037083,thamelecoresort@gmail.com,,https://www.openstreetmap.org/node/8310732791
+H212,S212,CG Group of Hotels Vivanta Kathmandu,Hotel,Cleaning,4,-3.0,-3.9,09:00,17:00,7,3,Low,27.676877,85.311121,"9801054652, 9863191510",sales.vivantaktm@tajhotels.com,,https://www.openstreetmap.org/node/8310817020
+H213,S213,Kathmandu Garden Home,Hotel,Cleaning,22,-3.1,0.6,09:00,17:00,45,4,Medium,27.717276,85.309534,9801068301,kathmandugardenhome@gmail.com,,https://www.openstreetmap.org/node/8310827619
+H214,S214,Skyline Hotel,Hotel,Cleaning,20,-3.0,0.4,09:00,17:00,40,4,Medium,27.715504,85.311464,9841797644,skylinehotelnepal@gmail.com,,https://www.openstreetmap.org/node/8310827620
+H215,S215,Taleju Boutique Hotel,Hotel,Cleaning,24,-2.8,-0.1,09:00,17:00,48,4,Medium,27.711133,85.313115,9851027652,info@talejuboutiquehotel.com,,https://www.openstreetmap.org/node/8310827621
+H216,S216,Shiva Tirupati Hotel,Hotel,Cleaning,19,-1.9,-0.4,09:00,17:00,38,4,Medium,27.708002,85.322249,9851243678,hotelshivatirupati@gmail.com,,https://www.openstreetmap.org/node/8310869546
+H217,S217,Mirage Lords Inn,Hotel,Cleaning,11,0.0,-0.9,09:00,17:00,22,4,Medium,27.703811,85.341661,9801098869,mlikn@lordshotels.com,,https://www.openstreetmap.org/node/8310897606
+H218,S218,Hotel Festoon,Hotel,Cleaning,8,-3.1,0.6,09:00,17:00,17,3,Low,27.717163,85.310062,9843755333,hotelfestoon@gmail.com,,https://www.openstreetmap.org/node/8310950469
+H219,S219,Holyland Guest House,Hotel,Cleaning,15,-3.0,0.5,09:00,17:00,30,4,Medium,27.716673,85.310748,9851013072,saranadhikari20@gmail.com,,https://www.openstreetmap.org/node/8310950470
+H220,S220,Hotel Lily,Hotel,Cleaning,12,-3.1,0.5,09:00,17:00,25,4,Medium,27.716929,85.309506,9851066279,kajibabu2008@gmail.com,,https://www.openstreetmap.org/node/8310950471
+H221,S221,Dom Himalaya Hotel,Hotel,Cleaning|Packaging,18,-3.2,0.1,09:00,17:00,36,7,High,27.712588,85.309265,9802096671,info@domhimalayahotel.com,https://www.domhimalayahotel.com,https://www.openstreetmap.org/node/8310950472
+H222,S222,Hotel Narayana,Hotel,Cleaning,38,0.7,-0.7,10:00,16:00,75,6,Medium,27.705724,85.348928,9802031523;9851024965,nepal@hotelnarayana.com,,https://www.openstreetmap.org/node/8311009578
+H223,S223,Readers Inn,Hotel,Cleaning,15,0.9,-1.2,09:00,17:00,30,4,Medium,27.701551,85.350692,9851032613,shresthakeshab613@gmail.com,,https://www.openstreetmap.org/node/8311009579
+H224,S224,Timber House,Hotel,Cleaning|Packaging,10,-3.2,0.1,09:00,17:00,20,7,High,27.712919,85.308645,9851167270,namasterajendra@gmail.com,https://timberhousenepal.com/,https://www.openstreetmap.org/node/8311009580
+H225,S225,Comfort Inn Hotel and Apartments,Hotel,Cleaning,11,-4.3,-2.7,09:00,17:00,22,4,Medium,27.687746,85.298011,9851117535,comfortinnktm@gmail.com,,https://www.openstreetmap.org/node/8311022412
+H226,S226,Hotel Ananda Pashupati P Ltd,Hotel,Cleaning,24,0.9,-0.9,09:00,17:00,49,4,Medium,27.704112,85.350281,9818366324,info@anandapashupati.com,,https://www.openstreetmap.org/node/8311055140
+H227,S227,Shiva Shankhar Hotel,Hotel,Cleaning,11,0.3,-0.2,09:00,17:00,22,4,Medium,27.710599,85.344625,9813905607,info@shivashankarhotel.com,http://www.shivashankarhotel.com/,https://www.openstreetmap.org/node/8311075127
+H228,S228,Hotel Arts,Hotel,Cleaning,5,-3.0,0.4,09:00,17:00,10,3,Low,27.716035,85.31058,9510200713,,,https://www.openstreetmap.org/node/8317374736
+H229,S229,Chillout Holiday Home,Hotel,Cleaning,11,-2.9,-0.1,09:00,17:00,22,4,Medium,27.71093,85.312183,9851042289; 9851131425,,,https://www.openstreetmap.org/node/8317387717
+H230,S230,Hotel Everest Nepal,Hotel,Cleaning,8,-2.8,0.0,09:00,17:00,16,3,Low,27.712096,85.313163,9851029611,,,https://www.openstreetmap.org/node/8317413488
+H231,S231,Kasthamandap Boutique Hotel,Hotel,Cleaning,10,-2.8,-0.0,09:00,17:00,19,4,Medium,27.711633,85.313225,9851022200,,,https://www.openstreetmap.org/node/8317444733
+H232,S232,Hotel Surya,Hotel,Cleaning,0,0.3,-0.5,09:00,17:00,,3,Low,27.707094,85.344121,,,,https://www.openstreetmap.org/node/8332897766
+H233,S233,Hotel Adhar and Guest House,Hotel,Cleaning,0,0.3,-0.5,09:00,17:00,,3,Low,27.70706,85.344219,,,,https://www.openstreetmap.org/node/8332897767
+H234,S234,Hotel Jyoti and Guest House,Hotel,Cleaning,0,0.2,-0.5,09:00,17:00,,3,Low,27.707573,85.343628,,,,https://www.openstreetmap.org/node/8332897776
+H235,S235,Hotel Sagarmatha and Lodge,Hotel,Cleaning,0,0.1,-0.4,09:00,17:00,,3,Low,27.708023,85.342233,,,,https://www.openstreetmap.org/node/8332897780
+H236,S236,The Everest Hotel Kathmandu,Hotel,Cleaning|Packaging,80,0.1,-2.3,10:00,16:00,160,9,High,27.691485,85.342052,14780100,dos@theeveresthotel.com,https://theeveresthotel.com/,https://www.openstreetmap.org/node/8340712978
+H237,S237,Traditional Comfort- A Boutique Hotel,Hotel,Cleaning|Packaging,18,-1.8,-0.1,09:00,17:00,36,7,High,27.710972,85.32315,4410454,manager@traditionalcomfort.com,https://traditionalcomfort.com/,https://www.openstreetmap.org/node/8340759146
+H238,S238,Aria Boutique Hotel & Spa,Hotel,Cleaning,0,-3.2,-0.0,09:00,17:00,,3,Low,27.711735,85.309062,9851031027,chairman.kailashgroupnepal@gmail.com,https://www.ariaboutiquehotel.com/,https://www.openstreetmap.org/node/8340885895
+H239,S239,Four Seasons Boutique Hotel & Spa,Hotel,Cleaning,0,-3.2,0.0,09:00,17:00,,3,Low,27.71211,85.309265,9851031027,chairman.kailashgroupnepal@gmail.com,http://www.fourseasonsboutiquehotel.com,https://www.openstreetmap.org/node/8340897825
+H240,S240,Ramada Encore Hotel,Hotel,Cleaning|Packaging,0,-3.2,0.3,09:00,17:00,,6,Medium,27.715099,85.308672,9802323402,Se@ramadaencorekathmandu.com,https://www.ramadaencorekathmandu.com,https://www.openstreetmap.org/node/8340937047
+H241,S241,Nana Hotels and Resorts,Hotel,Cleaning|Packaging,0,-3.0,0.4,09:00,17:00,,6,Medium,27.715564,85.310622,9813109752,vivek.pyakuryal@gmail.com,https://www.nana.com.np/,https://www.openstreetmap.org/node/8341007294
+H242,S242,Black Mountain,Hotel,Cleaning,15,0.9,-1.1,09:00,17:00,30,4,Medium,27.702395,85.350758,9851032613,shresthakeshab613@gmail.com,,https://www.openstreetmap.org/node/8523376702
+H243,S243,Platinum Hotel,Hotel,Cleaning,20,-4.9,-1.5,09:00,17:00,40,4,Medium,27.698341,85.291441,9851097039,info@platinumhotel.com,,https://www.openstreetmap.org/node/8523477088
+H244,S244,Rosebud Hotel & Resort,Hotel,Cleaning,12,-3.5,-0.1,09:00,17:00,25,4,Medium,27.711449,85.305974,+977 985-1090483,rosebudhotelkathmandu@gmail.com,,https://www.openstreetmap.org/node/8523629104
+H245,S245,Aloft by Marriott Kathmandu Thamel,Hotel,Cleaning,84,-2.8,0.4,10:00,16:00,167,6,Medium,27.715861,85.31322,+9771525000,Gmsecy@aloftkathmanduthamel.com;vikram.singh3@marriott.com,https://www.aloftkathmanduthamel.com,https://www.openstreetmap.org/node/8524212393
+H246,S246,Amar Hotel,Hotel,Cleaning,15,-4.6,-1.5,09:00,17:00,30,4,Medium,27.698842,85.294429,+977-1-4278408; +977-1-4283493,amarhotelnepal@gmail.com,https://www.amarhotelnepal.com/,https://www.openstreetmap.org/node/8527736036
+H247,S247,Ambassador Garden Home,Hotel,Cleaning|Packaging,9,-3.1,0.3,09:00,17:00,18,6,Medium,27.714885,85.309936,+977-1-4700724; +977-1-4701133,info@aghhotel.com,https://aghhotel.com/booking/,https://www.openstreetmap.org/node/8527772939
+H248,S248,Hotel buddy,Hotel,Cleaning,0,-2.8,0.3,09:00,17:00,,3,Low,27.714719,85.312597,,,,https://www.openstreetmap.org/node/8695693494
+H250,S250,Yatri,Hotel,Cleaning,0,-2.8,0.3,09:00,17:00,,3,Low,27.714746,85.312595,,,,https://www.openstreetmap.org/node/8695693497
+H252,S252,Om Lumbini Hygienic Food Centre,Hotel,Cleaning,0,-2.8,0.4,09:00,17:00,,3,Low,27.715976,85.313044,,,,https://www.openstreetmap.org/node/8695713373
+H253,S253,Hotel Bright Star,Hotel,Cleaning,0,-2.8,0.6,09:00,17:00,,3,Low,27.717386,85.312533,,,,https://www.openstreetmap.org/node/8696013264
+H254,S254,Annapurna Guest house,Hotel,Cleaning,10,-2.9,0.6,09:00,17:00,20,4,Medium,27.717363,85.312358,+977-1-4417461; +977-9851027653,info@annapurnagh.com; annapurnagh@yahoo.com,,https://www.openstreetmap.org/node/8696013265
+H255,S255,Three Monkeys Tourist Hostel,Hotel,Cleaning,0,-2.7,0.4,09:00,17:00,,3,Low,27.715684,85.314127,,,,https://www.openstreetmap.org/node/8696013283
+H256,S256,Oasis Kathmandu Hotel,Hotel,Cleaning,0,-2.7,0.4,09:00,17:00,,3,Low,27.71524,85.314239,,,,https://www.openstreetmap.org/node/8696013284
+H257,S257,Everland Kathmandu Hotel (Thamel),Hotel,Cleaning|Packaging,0,-2.7,0.4,09:00,17:00,,6,Medium,27.715888,85.314218,+977 01 5907276,info@everlandkathmanduhotel.com,https://www.everlandkathmanduhotel.com/,https://www.openstreetmap.org/node/8696013286
+H258,S258,Buddha Bagaicha Hotel Pvt.Ltd,Hotel,Cleaning,0,-2.9,-0.0,09:00,17:00,,3,Low,27.711778,85.312164,,,,https://www.openstreetmap.org/node/8696242402
+H260,S260,Hotel Namtso,Hotel,Cleaning,0,-2.9,0.1,09:00,17:00,,3,Low,27.712592,85.312234,14239652,,,https://www.openstreetmap.org/node/8696321313
+H261,S261,Hotel Felicity Pvt. Ltd.,Hotel,Cleaning,0,-2.9,0.0,09:00,17:00,,3,Low,27.712151,85.31218,,,,https://www.openstreetmap.org/node/8696338126
+H262,S262,Hotel Thamel House,Hotel,Cleaning,0,-2.9,0.6,09:00,17:00,,3,Low,27.717058,85.311673,,,,https://www.openstreetmap.org/node/8696390259
+H263,S263,Kathmandu Regency Hotel,Hotel,Cleaning,0,-3.2,-0.1,09:00,17:00,,3,Low,27.711427,85.308891,,,,https://www.openstreetmap.org/node/8696390270
+H264,S264,Hotel De Universe,Hotel,Cleaning,0,-3.0,-0.2,09:00,17:00,,3,Low,27.710363,85.310835,14248004,,,https://www.openstreetmap.org/node/8696390303
+H266,S266,Hotel Yukhang,Hotel,Cleaning,0,-3.1,0.0,09:00,17:00,,3,Low,27.712292,85.310224,,,,https://www.openstreetmap.org/node/8696823290
+H267,S267,Hotel Green Horizon,Hotel,Cleaning,0,-3.1,0.1,09:00,17:00,,3,Low,27.71295,85.309741,,,,https://www.openstreetmap.org/node/8696823292
+H268,S268,Oyo Tayoma,Hotel,Cleaning,0,-3.0,0.0,09:00,17:00,,3,Low,27.712215,85.310479,,,,https://www.openstreetmap.org/node/8696832018
+H269,S269,Hotel Travelers Home,Hotel,Cleaning,0,-3.0,0.0,09:00,17:00,,3,Low,27.712337,85.310845,14233802,sales@travelershome.com.np,,https://www.openstreetmap.org/node/8696832030
+H270,S270,Thamel Apartment,Hotel,Cleaning,0,-3.0,0.0,09:00,17:00,,3,Low,27.712253,85.311149,14220353,thamel.apartments@gmail.com,,https://www.openstreetmap.org/node/8696832038
+H271,S271,The Kathamndu Hotel Pvt. Ltd,Hotel,Cleaning,0,-3.1,0.2,09:00,17:00,,3,Low,27.713642,85.310296,4255336,info@theaddresskathmanduhotel.com,,https://www.openstreetmap.org/node/8696865573
+H273,S273,The Address Kathmandu Hotel,Hotel,Cleaning,0,-3.1,0.2,09:00,17:00,,3,Low,27.713449,85.310207,14260230,info@theaddresskathmnaduhotel.com,,https://www.openstreetmap.org/node/8696865582
+H274,S274,Hotel Namaste And Spa,Hotel,Cleaning,0,-3.1,0.1,09:00,17:00,,3,Low,27.713144,85.310158,980050000,,,https://www.openstreetmap.org/node/8696865598
+H276,S276,Kathmandu Guest House,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715583,85.310125,,,,https://www.openstreetmap.org/node/8697027809
+H277,S277,Hotel President Thamel,Hotel,Cleaning,0,-2.9,0.3,09:00,17:00,,3,Low,27.714379,85.311959,,,,https://www.openstreetmap.org/node/8699923412
+H278,S278,Mandala Suite,Hotel,Cleaning,0,-3.0,0.3,09:00,17:00,,3,Low,27.714459,85.310695,,,,https://www.openstreetmap.org/node/8699927547
+H279,S279,Hotel Agaman With Apartment,Hotel,Cleaning,0,-3.0,0.2,09:00,17:00,,3,Low,27.714253,85.310736,14701874,,,https://www.openstreetmap.org/node/8699927569
+H280,S280,A One Lumbini Tandoori Dhawa Restaurant,Hotel,Cleaning,0,-3.0,0.3,09:00,17:00,,3,Low,27.714357,85.31067,,,,https://www.openstreetmap.org/node/8699927572
+H281,S281,Hotel Seven Star Pvt Ltd,Hotel,Cleaning,0,-3.0,0.2,09:00,17:00,,3,Low,27.714137,85.311395,4218708,info@hotelsevenstar.com.np,,https://www.openstreetmap.org/node/8699927584
+H282,S282,Hotel Nepal Tara,Hotel,Cleaning,0,-3.0,0.2,09:00,17:00,,3,Low,27.714012,85.311193,,,,https://www.openstreetmap.org/node/8699927588
+H283,S283,Thamel Peace Villa Hotel,Hotel,Cleaning,0,-3.0,0.3,09:00,17:00,,3,Low,27.714426,85.310693,4700166,,,https://www.openstreetmap.org/node/8699927590
+H284,S284,Tapari Momo Stick Food,Hotel,Cleaning,0,-2.9,0.3,09:00,17:00,,3,Low,27.715118,85.311797,,,,https://www.openstreetmap.org/node/8699943036
+H286,S286,New White Lotus Guest House And Roof Top Garden,Hotel,Cleaning,0,-3.0,0.4,09:00,17:00,,3,Low,27.715359,85.311333,4429386,,,https://www.openstreetmap.org/node/8699944181
+H287,S287,Hotel Luna Kathmandu,Hotel,Cleaning,0,-2.9,0.5,09:00,17:00,,3,Low,27.71673,85.312092,,,,https://www.openstreetmap.org/node/8785037192
+H288,S288,Hyatt Place Kathmandu,Hotel,Cleaning,78,-5.1,-1.4,10:00,16:00,156,6,Medium,27.699154,85.289247,+977 1 538 1234,,https://www.hyatt.com/en-US/hotel/nepal/hyatt-place-kathmandu/ktmzk,https://www.openstreetmap.org/node/9267954497
+H289,S289,AI boutique Hotel,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715866,85.310004,,,,https://www.openstreetmap.org/node/9407137066
+H290,S290,ARYAL INT'L HOTEL,Hotel,Cleaning,0,-0.6,-2.8,09:00,17:00,,3,Low,27.686489,85.335259,,,,https://www.openstreetmap.org/node/9407484725
+H291,S291,Hotel Sunset View,Hotel,Cleaning,0,-0.7,-3.0,09:00,17:00,,3,Low,27.685247,85.334661,,,,https://www.openstreetmap.org/node/9407484728
+H292,S292,HOTEL RANI MAHAL PVT. LTD.,Hotel,Cleaning,0,-0.6,-2.9,09:00,17:00,,3,Low,27.686142,85.335236,,,,https://www.openstreetmap.org/node/9407496217
+H293,S293,Hotel Butsugen,Hotel,Cleaning,0,1.7,1.2,09:00,17:00,,3,Low,27.723284,85.35915,,,,https://www.openstreetmap.org/node/9425116519
+H294,S294,Boudha Boutique Hotel,Hotel,Cleaning,0,2.0,1.5,09:00,17:00,,3,Low,27.725814,85.361187,,,,https://www.openstreetmap.org/node/9425184717
+H295,S295,Hotel Hardik,Hotel,Cleaning,0,-2.1,-0.7,09:00,17:00,,3,Low,27.705872,85.319814,,,,https://www.openstreetmap.org/node/9529707023
+H296,S296,Unique Guest House,Hotel,Cleaning,0,-2.2,-0.8,09:00,17:00,,3,Low,27.705105,85.318665,,,,https://www.openstreetmap.org/node/9529707047
+H297,S297,Sunil Khaja Ghar,Hotel,Cleaning,0,-3.8,3.2,09:00,17:00,,3,Low,27.741226,85.302434,9818414387,,,https://www.openstreetmap.org/node/9626942241
+H298,S298,Gulmeli Sushant Hotel and Khaja Ghar,Hotel,Cleaning,0,-6.5,-3.0,09:00,17:00,,3,Low,27.684653,85.275861,,,,https://www.openstreetmap.org/node/9655456190
+H299,S299,Jheegu Homestay,Hotel,Cleaning,0,-6.5,-3.3,09:00,17:00,,3,Low,27.681976,85.275244,,,,https://www.openstreetmap.org/node/9655545591
+H300,S300,Hotel Jampa,Hotel,Cleaning|Packaging,19,-3.0,0.5,09:00,17:00,38,7,High,27.716191,85.310602,+977-1-4701382,info@hoteljampa.com,https://hoteljampa.com/,https://www.openstreetmap.org/node/9679532847
+H301,S301,Nandini Khaja Hotel,Hotel,Cleaning,0,-6.2,-2.4,09:00,17:00,,3,Low,27.689953,85.278635,,,,https://www.openstreetmap.org/node/9708657714
+H302,S302,Paschimeli Khaja Ghat,Hotel,Cleaning,0,-6.0,-3.3,09:00,17:00,,3,Low,27.682401,85.280022,,,,https://www.openstreetmap.org/node/9708690733
+H303,S303,Bhajangal girls hostel,Hotel,Cleaning,0,-5.8,-4.5,09:00,17:00,,3,Low,27.67159,85.282438,,,,https://www.openstreetmap.org/node/9756893773
+H304,S304,Shangri-La blu hotel,Hotel,Cleaning,0,-2.6,-3.2,09:00,17:00,,3,Low,27.68267,85.314728,,,,https://www.openstreetmap.org/node/9822196817
+H305,S305,Hotel Nova Nook,Hotel,Cleaning|Packaging,8,1.3,0.5,09:00,17:00,15,6,Medium,27.716638,85.354575,+977-9763216020,info@hotelnovanook.com,https://hotelnovanook.com/,https://www.openstreetmap.org/node/9867934017
+H306,S306,Crowne Plaza,Hotel,Cleaning,0,-2.8,-3.7,09:00,17:00,,3,Low,27.678717,85.313302,,,,https://www.openstreetmap.org/node/9899595378
+H307,S307,Vivantta Hotel,Hotel,Cleaning,0,-2.5,-2.2,09:00,17:00,,3,Low,27.691796,85.316329,014220223,,,https://www.openstreetmap.org/node/9926729668
+H308,S308,Global Hotel,Hotel,Cleaning,0,0.9,0.2,09:00,17:00,,3,Low,27.713481,85.35022,,,,https://www.openstreetmap.org/node/9927071218
+H309,S309,Hotel Shalimar,Hotel,Cleaning,0,-2.8,-1.5,09:00,17:00,,3,Low,27.698294,85.313174,,,,https://www.openstreetmap.org/node/9928590083
+H310,S310,Hotel Meridian Nepal Pvt.Ltd,Hotel,Cleaning,0,-2.8,-1.5,09:00,17:00,,3,Low,27.698385,85.31319,"014268836,4248325",,,https://www.openstreetmap.org/node/9928590085
+H311,S311,New Soni Guest House,Hotel,Cleaning,0,-2.8,-1.3,09:00,17:00,,3,Low,27.699837,85.31319,,,,https://www.openstreetmap.org/node/9928590107
+H312,S312,Rara Guest House and Resturant,Hotel,Cleaning,0,-2.8,-1.3,09:00,17:00,,3,Low,27.699885,85.313136,015903445,,,https://www.openstreetmap.org/node/9928590108
+H313,S313,Himalayan Panchpokhari Hotel & Bar,Hotel,Cleaning,0,2.0,0.7,09:00,17:00,,3,Low,27.718257,85.361583,,,,https://www.openstreetmap.org/node/9933906918
+H314,S314,Madhuban Hotel,Hotel,Cleaning|Packaging,8,-3.1,1.0,09:00,17:00,15,6,Medium,27.720748,85.310147,+977-1-4952848,,https://madhubanhotel.com.np/,https://www.openstreetmap.org/node/9942000895
+H315,S315,Tiger Of Jiri Hotel,Hotel,Cleaning,0,2.1,-4.1,09:00,17:00,,3,Low,27.674921,85.362482,9866311129,,,https://www.openstreetmap.org/node/9956153338
+H316,S316,Dolakhali Rimal Hotel,Hotel,Cleaning,0,1.0,-4.0,09:00,17:00,,3,Low,27.67564,85.351886,"9764027317,9844185830",,,https://www.openstreetmap.org/node/9956153382
+H317,S317,Hotel Sunshine View and Restaurant,Hotel,Cleaning,0,1.2,-4.1,09:00,17:00,,3,Low,27.674924,85.353367,9849471309,lamashyam62@gmail.com,,https://www.openstreetmap.org/node/9956485643
+H318,S318,Hotel Indreni And Lodge,Hotel,Cleaning,0,0.7,-3.7,09:00,17:00,,3,Low,27.678304,85.348029,014610700,,,https://www.openstreetmap.org/node/9967126955
+H319,S319,Ramailo Lodge And Bhojanayala,Hotel,Cleaning,0,0.6,-3.7,09:00,17:00,,3,Low,27.678157,85.34778,9841860342,,,https://www.openstreetmap.org/node/9967126967
+H320,S320,Monalisha Hotel And Lodge,Hotel,Cleaning,0,0.5,-3.8,09:00,17:00,,3,Low,27.677226,85.346394,014601143,,,https://www.openstreetmap.org/node/9967127028
+H321,S321,Hotel Sewantika Pvt.Ltd,Hotel,Cleaning,0,0.5,-3.9,09:00,17:00,,3,Low,27.676976,85.34601,"014600288,4600289",info@hotelsewantika.com.np,http://www.hotelsewantika.com.np,https://www.openstreetmap.org/node/9967127039
+H322,S322,Hotel Trimurti Pvt.Ltd,Hotel,Cleaning,0,0.4,-3.9,09:00,17:00,,3,Low,27.676571,85.345404,"015147334,5147335",,,https://www.openstreetmap.org/node/9967127051
+H323,S323,Hotel Happy Stay,Hotel,Cleaning,0,0.3,-4.0,09:00,17:00,,3,Low,27.675707,85.34414,015910954,,,https://www.openstreetmap.org/node/9967127065
+H324,S324,Hair Hotel,Hotel,Cleaning,0,0.5,-4.0,09:00,17:00,,3,Low,27.676228,85.346035,"015100207,015100208",,,https://www.openstreetmap.org/node/9969194247
+H325,S325,SAS Hotel,Hotel,Cleaning,0,0.7,-3.8,09:00,17:00,,3,Low,27.677987,85.348803,,,,https://www.openstreetmap.org/node/9969339012
+H326,S326,Hotel Liyoli Inn,Hotel,Cleaning,0,-2.3,-1.0,09:00,17:00,,3,Low,27.703351,85.317873,9809674353,,,https://www.openstreetmap.org/node/9969484887
+H327,S327,Hotel Kutumba,Hotel,Cleaning,0,-2.5,-3.3,09:00,17:00,,3,Low,27.682565,85.316335,,,,https://www.openstreetmap.org/node/9971355617
+H329,S329,Ramechhap Panchpokhari Hotel,Hotel,Cleaning,0,1.1,-4.1,09:00,17:00,,3,Low,27.67449,85.352479,"9861345116,9881348410",,,https://www.openstreetmap.org/node/9993397528
+H330,S330,Sagarmatha Hotel and Lodge,Hotel,Cleaning,0,1.4,-4.1,09:00,17:00,,3,Low,27.674591,85.355679,"9828905300,9844289101",,,https://www.openstreetmap.org/node/9999145675
+H331,S331,A One Minawasi Hotel,Hotel,Cleaning,0,1.3,-4.6,09:00,17:00,,3,Low,27.670296,85.354973,"9847101831,9847575071",,,https://www.openstreetmap.org/node/9999376980
+H332,S332,Rolpa manika Gest House,Hotel,Cleaning,0,-3.1,2.7,09:00,17:00,,3,Low,27.736381,85.310341,,,,https://www.openstreetmap.org/node/10009346113
+H333,S333,Paradise Guest House,Hotel,Cleaning,0,-3.0,2.7,09:00,17:00,,3,Low,27.735995,85.310649,,,,https://www.openstreetmap.org/node/10009476878
+H334,S334,White House Hotel,Hotel,Cleaning,0,-3.0,2.6,09:00,17:00,,3,Low,27.735512,85.310518,,,,https://www.openstreetmap.org/node/10009476888
+H335,S335,Hotel Agrigato,Hotel,Cleaning,0,-3.0,2.6,09:00,17:00,,3,Low,27.735332,85.310471,01-5907248,,,https://www.openstreetmap.org/node/10009476890
+H336,S336,Pabitra Laligurans Guest House,Hotel,Cleaning,0,-3.0,2.7,09:00,17:00,,3,Low,27.736053,85.310889,,,,https://www.openstreetmap.org/node/10009601908
+H337,S337,Veenas residency,Hotel,Cleaning,0,-1.2,5.2,09:00,17:00,,3,Low,27.759421,85.328982,,,,https://www.openstreetmap.org/node/10009676240
+H338,S338,Hotel Tanahun Magar,Hotel,Cleaning,0,-3.3,2.7,09:00,17:00,,3,Low,27.736711,85.30819,,,,https://www.openstreetmap.org/node/10011219631
+H339,S339,Hotel Satkar,Hotel,Cleaning,0,-3.3,2.7,09:00,17:00,,3,Low,27.736601,85.308132,,,,https://www.openstreetmap.org/node/10011219636
+H340,S340,Hotel Subha Yatra,Hotel,Cleaning,0,-3.3,2.7,09:00,17:00,,3,Low,27.736146,85.307753,,,,https://www.openstreetmap.org/node/10011219651
+H341,S341,New Hotel Pokhara Garden,Hotel,Cleaning,0,-3.3,2.6,09:00,17:00,,3,Low,27.73552,85.3078,9851110626,,,https://www.openstreetmap.org/node/10011219682
+H342,S342,Royal Gorkha Hotel Lodge and Tandoori Bhojanalaya,Hotel,Cleaning,0,-3.3,2.6,09:00,17:00,,3,Low,27.735488,85.307981,,,,https://www.openstreetmap.org/node/10011219687
+H343,S343,Dhading Ganga Jamuna Hotel,Hotel,Cleaning,0,-3.3,2.6,09:00,17:00,,3,Low,27.735541,85.307822,,,,https://www.openstreetmap.org/node/10011219688
+H344,S344,Hotel Shuvatara Pvt Ltd,Hotel,Cleaning,0,-3.2,2.6,09:00,17:00,,3,Low,27.735337,85.308595,,,,https://www.openstreetmap.org/node/10011219702
+H345,S345,Hotel Sathibhai,Hotel,Cleaning,0,-3.2,2.6,09:00,17:00,,3,Low,27.735355,85.308783,,,,https://www.openstreetmap.org/node/10011219711
+H346,S346,Hotel Tanahun Vyas,Hotel,Cleaning,0,-3.2,2.6,09:00,17:00,,3,Low,27.735342,85.308816,"01-4955042, 4959906",,,https://www.openstreetmap.org/node/10011219712
+H347,S347,Hotel Yeti Pokhara,Hotel,Cleaning,0,-3.2,2.6,09:00,17:00,,3,Low,27.735348,85.308851,,,,https://www.openstreetmap.org/node/10011219713
+H348,S348,Lek Basin Hotel,Hotel,Cleaning,0,-2.9,2.7,09:00,17:00,,3,Low,27.73618,85.311942,,,,https://www.openstreetmap.org/node/10011873424
+H349,S349,Bhumika Guest House,Hotel,Cleaning,0,-2.9,2.7,09:00,17:00,,3,Low,27.736177,85.311947,,,,https://www.openstreetmap.org/node/10011873425
+H350,S350,Sudur Paschim Hotel and Restaurant,Hotel,Cleaning,0,-1.1,3.5,09:00,17:00,,3,Low,27.74335,85.329936,,,,https://www.openstreetmap.org/node/10011926541
+H351,S351,Hotel Magic Mountain,Hotel,Cleaning,0,-2.9,2.7,09:00,17:00,,3,Low,27.736055,85.311931,,,,https://www.openstreetmap.org/node/10011950818
+H352,S352,Baglung Panchkot Guest House And Restaurant,Hotel,Cleaning,0,-2.9,2.6,09:00,17:00,,3,Low,27.735493,85.312403,9862225443,,,https://www.openstreetmap.org/node/10012154593
+H353,S353,New Pashupati Guest House And Restarunt,Hotel,Cleaning,0,-2.9,2.6,09:00,17:00,,3,Low,27.735396,85.312413,,,,https://www.openstreetmap.org/node/10012154594
+H354,S354,Deurali Guest house,Hotel,Cleaning,0,-2.8,2.7,09:00,17:00,,3,Low,27.736108,85.313163,,,,https://www.openstreetmap.org/node/10012200089
+H355,S355,Hotel Panda and Sekuwa Corner,Hotel,Cleaning,0,-0.7,4.5,09:00,17:00,,3,Low,27.752806,85.334093,,,,https://www.openstreetmap.org/node/10013189916
+H356,S356,S.S hotel Dream and Tass House,Hotel,Cleaning,0,-0.8,4.5,09:00,17:00,,3,Low,27.75229,85.333705,,,,https://www.openstreetmap.org/node/10013281664
+H357,S357,S.S. Hotel Dream,Hotel,Cleaning,0,-1.4,4.5,09:00,17:00,,3,Low,27.752347,85.326854,,,,https://www.openstreetmap.org/node/10013791169
+H358,S358,Welcome Hotel,Hotel,Cleaning,0,-2.9,2.9,09:00,17:00,,3,Low,27.738611,85.312395,,,,https://www.openstreetmap.org/node/10015228514
+H359,S359,SHERPA HOTEL,Hotel,Cleaning,0,-1.4,3.2,09:00,17:00,,3,Low,27.740571,85.326772,,,,https://www.openstreetmap.org/node/10015272314
+H360,S360,New Laxmi Hotel Pvt Ltd,Hotel,Cleaning,0,-2.9,2.6,09:00,17:00,,3,Low,27.735129,85.311638,9823007300,,,https://www.openstreetmap.org/node/10036515849
+H361,S361,Chandra Krishna Hotel,Hotel,Cleaning,0,4.5,-2.3,09:00,17:00,,3,Low,27.691628,85.387187,,,,https://www.openstreetmap.org/node/10050712668
+H362,S362,Shree Tara Hostel,Hotel,Cleaning,0,-2.7,0.4,09:00,17:00,,3,Low,27.715566,85.314416,,email@hotelshreetara.com,http://www.hotelshreetara.com,https://www.openstreetmap.org/node/10117847417
+H363,S363,Subharambha Motel Homes Pvt.Ltd,Hotel,Cleaning,0,0.8,-3.5,09:00,17:00,,3,Low,27.679917,85.349269,,,,https://www.openstreetmap.org/node/10121362104
+H364,S364,Khotang Kirat Hotel,Hotel,Cleaning,0,0.2,-3.0,09:00,17:00,,3,Low,27.684874,85.343585,,,,https://www.openstreetmap.org/node/10121388681
+H365,S365,Hotel Paris Plaza,Hotel,Cleaning,0,0.5,-3.3,09:00,17:00,,3,Low,27.682314,85.346889,,,,https://www.openstreetmap.org/node/10121403373
+H366,S366,Hotel Chandragiri Inn Guest House,Hotel,Cleaning,0,0.6,-3.3,09:00,17:00,,3,Low,27.682025,85.34796,015199550,,,https://www.openstreetmap.org/node/10121403381
+H367,S367,Gajurmukhi Hotel,Hotel,Cleaning,0,0.7,-3.2,09:00,17:00,,3,Low,27.683046,85.34828,,,,https://www.openstreetmap.org/node/10121403397
+H369,S369,Hotel Blissful Pvt.Ltd,Hotel,Cleaning,0,0.3,-3.9,09:00,17:00,,3,Low,27.676653,85.34408,015910180,,,https://www.openstreetmap.org/node/10121424418
+H370,S370,Oyo Hotel And Resturant Tapoban,Hotel,Cleaning,0,0.7,-3.5,09:00,17:00,,3,Low,27.680774,85.348642,014600974,,,https://www.openstreetmap.org/node/10121523058
+H371,S371,Prabashi Hotel,Hotel,Cleaning,0,0.7,-3.4,09:00,17:00,,3,Low,27.680961,85.348769,"980205111,9864150111",,,https://www.openstreetmap.org/node/10121523059
+H372,S372,Hotel Namaste Pathivara,Hotel,Cleaning,0,0.7,-3.3,09:00,17:00,,3,Low,27.682138,85.348651,01519910,,,https://www.openstreetmap.org/node/10121523066
+H373,S373,Jasmine Apartment Hotel,Hotel,Cleaning,0,0.5,-3.1,09:00,17:00,,3,Low,27.683825,85.346506,,,,https://www.openstreetmap.org/node/10121542449
+H374,S374,Surya Homestay,Hotel,Cleaning,0,0.1,-3.4,09:00,17:00,,3,Low,27.681193,85.342451,,,,https://www.openstreetmap.org/node/10121599004
+H375,S375,Milestone hotel,Hotel,Cleaning,0,-2.9,0.2,09:00,17:00,,3,Low,27.713471,85.311763,,,,https://www.openstreetmap.org/node/10126468008
+H376,S376,Anisha Shrestha Hotel,Hotel,Cleaning,0,0.1,-3.8,09:00,17:00,,3,Low,27.677561,85.342833,9813924858,,,https://www.openstreetmap.org/node/10147414004
+H377,S377,Shree Bagwasori Hotel,Hotel,Cleaning,0,-0.2,-3.3,09:00,17:00,,3,Low,27.682177,85.339605,9810086375,,,https://www.openstreetmap.org/node/10147414063
+H378,S378,Hotel Ratnajyoti,Hotel,Cleaning,0,0.6,-3.5,09:00,17:00,,3,Low,27.68066,85.347317,9841180881,,,https://www.openstreetmap.org/node/10147414140
+H379,S379,Hotel B And D Fastfood Cafe,Hotel,Cleaning,0,0.6,-3.5,09:00,17:00,,3,Low,27.680549,85.347986,"9863276034,9861158725",,,https://www.openstreetmap.org/node/10147414149
+H380,S380,Hotel Living Lion,Hotel,Cleaning,0,0.7,-3.5,09:00,17:00,,3,Low,27.680432,85.348577,014610636,,,https://www.openstreetmap.org/node/10147414159
+H381,S381,Nepal Blissful Nest & Family Home,Hotel,Cleaning,0,-3.3,0.7,09:00,17:00,,3,Low,27.718094,85.3083,,,,https://www.openstreetmap.org/node/10148081894
+H382,S382,Hotel Sweet Dreams,Hotel,Cleaning,0,-3.0,0.4,09:00,17:00,,3,Low,27.715738,85.311076,+977 1-4513815,hotelsweetdreamsthamelnepal@gmail.com,,https://www.openstreetmap.org/node/10243162838
+H383,S383,saandar,Hotel,Cleaning,0,3.2,-1.5,09:00,17:00,,3,Low,27.698536,85.37367,,,,https://www.openstreetmap.org/node/10294774592
+H384,S384,Hotel Grand View,Hotel,Cleaning,0,0.6,0.3,09:00,17:00,,3,Low,27.714321,85.347459,,,,https://www.openstreetmap.org/node/10549110211
+H385,S385,Hotel Aerocity,Hotel,Cleaning,0,1.1,-1.1,09:00,17:00,,3,Low,27.70221,85.352244,+9779851320339,,https://hotel-aerocity.business.site/.,https://www.openstreetmap.org/node/10799072552
+H386,S386,Hotel Nepalaya,Hotel,Cleaning|Packaging,0,-2.9,-0.1,09:00,17:00,,6,Medium,27.711495,85.311563,+977015369141,hnepalaya@gmail.com,https://www.hotelnepalaya.com/,https://www.openstreetmap.org/node/10803815986
+H387,S387,Easy Homes,Hotel,Cleaning,0,-1.4,-3.9,09:00,17:00,,3,Low,27.676947,85.327512,+977 984-0255972,,,https://www.openstreetmap.org/node/10860383451
+H388,S388,Lavie Residence and Spa (Boudha),Hotel,Cleaning|Packaging,14,2.2,1.6,09:00,17:00,27,7,High,27.726584,85.363876,01 4915379;+977 9801303330,,https://residence.laviehospitality.com.np/,https://www.openstreetmap.org/node/10888684205
+H389,S389,Ganga Holiday Inn,Hotel,Cleaning,0,-2.4,-0.6,09:00,17:00,,3,Low,27.706608,85.317454,+977-1-4220501,,,https://www.openstreetmap.org/node/11043243005
+H390,S390,Hotel Holiday Inn,Hotel,Cleaning,0,-2.3,-0.6,09:00,17:00,,3,Low,27.706599,85.317637,,,,https://www.openstreetmap.org/node/11048230705
+H391,S391,Everest Boutique Hotel,Hotel,Cleaning|Packaging,12,-3.4,0.4,09:00,17:00,25,7,High,27.715506,85.307011,+977 14250532; +977 985-1082484,reservation@everestboutiquehotel.com,https://www.everestboutiquehotel.com/,https://www.openstreetmap.org/node/11193907265
+H392,S392,Gauthali Ghar,Hotel,Cleaning,0,-3.4,0.4,09:00,17:00,,3,Low,27.715679,85.307138,,,,https://www.openstreetmap.org/node/11193907267
+H393,S393,Mulberry,Hotel,Cleaning,0,-2.8,0.1,09:00,17:00,,3,Low,27.712634,85.313315,,,,https://www.openstreetmap.org/node/11204764692
+H394,S394,Kumari Boutique Hotel,Hotel,Cleaning,0,-2.8,0.0,09:00,17:00,,3,Low,27.712438,85.313419,,,,https://www.openstreetmap.org/node/11204764693
+H395,S395,Vastu Boutique Hotel,Hotel,Cleaning,0,-2.8,0.0,09:00,17:00,,3,Low,27.712315,85.313298,,,,https://www.openstreetmap.org/node/11204764694
+H396,S396,Grand Yak Boutique Hotel,Hotel,Cleaning,0,-2.8,-0.0,09:00,17:00,,3,Low,27.711747,85.313191,,,,https://www.openstreetmap.org/node/11204764696
+H397,S397,Hotel Bhagawati,Hotel,Cleaning,0,-1.0,-0.3,09:00,17:00,,3,Low,27.709009,85.331369,,,,https://www.openstreetmap.org/node/11299123776
+H398,S398,Kwabahal Boutique Hostel,Hotel,Cleaning,0,-3.0,-0.1,09:00,17:00,,3,Low,27.711451,85.310529,,,,https://www.openstreetmap.org/node/11342777155
+H399,S399,gamesh kumar shrestha resident,Hotel,Cleaning,0,-3.3,1.6,09:00,17:00,,3,Low,27.726312,85.30814,,,,https://www.openstreetmap.org/node/11512948646
+H400,S400,Flying Yak,Hotel,Cleaning,0,-2.9,0.5,09:00,17:00,,3,Low,27.7168,85.31151,,,,https://www.openstreetmap.org/node/11698428802
+H401,S401,Hôtel Pala,Hotel,Cleaning,0,-2.9,0.6,09:00,17:00,,3,Low,27.717676,85.311529,,,,https://www.openstreetmap.org/node/11698434726
+H402,S402,Stargaze,Hotel,Cleaning,0,1.2,-1.3,09:00,17:00,,3,Low,27.699907,85.353432,,,,https://www.openstreetmap.org/node/11702389902
+H403,S403,Samrajya,Hotel,Cleaning,0,1.2,-1.3,09:00,17:00,,3,Low,27.700038,85.353221,,,,https://www.openstreetmap.org/node/11702408281
+H404,S404,The Central Courtyard,Hotel,Cleaning|Packaging,11,-2.8,-0.1,09:00,17:00,22,7,High,27.710802,85.312916,+977 15917108,info@centralcourtyard.com,https://www.centralcourtyard.com,https://www.openstreetmap.org/node/11729670142
+H405,S405,Hotel Odyssey Nepal,Hotel,Cleaning,0,-2.7,0.4,09:00,17:00,,3,Low,27.715693,85.314132,,,,https://www.openstreetmap.org/node/11734683469
+H406,S406,Villa Moon,Hotel,Cleaning,0,2.3,1.1,09:00,17:00,,3,Low,27.722186,85.36478,,,,https://www.openstreetmap.org/node/12104084501
+H407,S407,Hotel Shambala,Hotel,Cleaning|Packaging,0,-0.3,3.3,09:00,17:00,,6,Medium,27.74162,85.338367,+977014650251,info@shambalahotel.com,https://shambalahotel.com/,https://www.openstreetmap.org/node/12121424883
+H408,S408,Sayami Home,Hotel,Cleaning,0,-1.3,-4.4,09:00,17:00,,3,Low,27.671847,85.327823,,,,https://www.openstreetmap.org/node/12124060910
+H409,S409,Boudha Apart Hotel,Hotel,Cleaning,0,2.2,1.9,09:00,17:00,,3,Low,27.729163,85.364201,,,,https://www.openstreetmap.org/node/12124985393
+H410,S410,Hotel Vistara,Hotel,Cleaning|Packaging,0,-3.3,0.5,09:00,17:00,,6,Medium,27.716277,85.308236,,,https://hotelvistara.com.np,https://www.openstreetmap.org/node/12265502779
+H411,S411,ViaVia Boutique Hotel - Kathmandu,Hotel,Cleaning,0,1.4,1.4,09:00,17:00,,3,Low,27.724939,85.355847,,,,https://www.openstreetmap.org/node/12299649301
+H412,S412,Kaylas Boutique Hotel,Hotel,Cleaning,0,-2.8,0.1,09:00,17:00,,3,Low,27.712828,85.312816,,,,https://www.openstreetmap.org/node/12299714001
+H413,S413,Hotel Gumbu,Hotel,Cleaning,0,1.1,-1.3,09:00,17:00,,3,Low,27.70043,85.352484,,,,https://www.openstreetmap.org/node/12306927001
+H414,S414,Family Ties,Hotel,Cleaning,0,-3.4,0.6,09:00,17:00,,3,Low,27.717422,85.306655,+9779851175028,,,https://www.openstreetmap.org/node/12309167405
+H417,S417,Thamel Hotel & Spa,Hotel,Cleaning,0,-2.7,0.4,09:00,17:00,,3,Low,27.715299,85.314482,,,,https://www.openstreetmap.org/node/12463070304
+H418,S418,Khangsar Home,Hotel,Cleaning,0,-3.1,-0.0,09:00,17:00,,3,Low,27.711886,85.309816,,,,https://www.openstreetmap.org/node/12475836701
+H419,S419,David Hotel & Lodge (Basundhara),Hotel,Cleaning,0,-1.8,2.8,09:00,17:00,,3,Low,27.737439,85.323536,+977 01 4955976;+977 9851334760;+977 986067662,,,https://www.openstreetmap.org/node/12500320301
+H420,S420,Yog Hostel,Hotel,Cleaning,0,-3.4,0.6,09:00,17:00,,3,Low,27.717022,85.307353,+977 1-4982773,,,https://www.openstreetmap.org/node/12586245001
+H421,S421,Mercure Kathmandu,Hotel,Cleaning|Packaging,52,0.4,1.7,10:00,16:00,104,9,High,27.727572,85.345466,01-5970989,hc181-re@accor.com,https://all.accor.com/hotel/C181/index.en.shtml,https://www.openstreetmap.org/node/12599990711
+H423,S423,Lotus Gems,Hotel,Cleaning,0,2.1,1.2,09:00,17:00,,3,Low,27.722694,85.362401,,,,https://www.openstreetmap.org/node/12732944243
+H424,S424,Zenith Apartments,Hotel,Cleaning,4,-3.0,0.0,09:00,17:00,9,3,Low,27.71234,85.310877,+977 9869691934,zenithapartmentnepal@gmail.com,https://zenithapartment.com/,https://www.openstreetmap.org/node/12811602184
+H425,S425,Airport Diana Hotel,Hotel,Cleaning,0,1.2,-1.4,09:00,17:00,,3,Low,27.699448,85.35388,,,,https://www.openstreetmap.org/node/12811667058
+H426,S426,Hotel Tik Tok,Hotel,Cleaning,0,-3.3,2.1,09:00,17:00,,3,Low,27.730679,85.307927,,,,https://www.openstreetmap.org/node/12834034243
+H427,S427,Hotel Era,Hotel,Cleaning,0,-3.3,2.1,09:00,17:00,,3,Low,27.730885,85.307752,,,,https://www.openstreetmap.org/node/12835181197
+H428,S428,Deep Shree,Hotel,Cleaning,0,0.9,-0.9,09:00,17:00,,3,Low,27.703897,85.350733,,,,https://www.openstreetmap.org/node/12879847790
+H429,S429,Everest Holiday Inn,Hotel,Cleaning,0,1.0,-1.1,09:00,17:00,,3,Low,27.702213,85.3519,,,,https://www.openstreetmap.org/node/12879856929
+H430,S430,Arati,Hotel,Cleaning,0,0.9,-0.9,09:00,17:00,,3,Low,27.70346,85.350576,,,,https://www.openstreetmap.org/node/12879887206
+H431,S431,Bhojpur,Hotel,Cleaning,0,0.9,-1.1,09:00,17:00,,3,Low,27.70242,85.350917,,,,https://www.openstreetmap.org/node/12879889334
+H432,S432,Airport Gurkha,Hotel,Cleaning,0,0.9,-1.0,09:00,17:00,,3,Low,27.703179,85.350825,,,,https://www.openstreetmap.org/node/12879898522
+H433,S433,Hotel Phenix,Hotel,Cleaning,0,-3.1,0.1,09:00,17:00,,3,Low,27.712975,85.310025,,,,https://www.openstreetmap.org/node/12960328051
+H434,S434,Bodhiz,Hotel,Cleaning,0,1.7,1.1,09:00,17:00,,3,Low,27.721707,85.358376,,,,https://www.openstreetmap.org/node/13001999650
+H435,S435,Aarya Chaita Inn,Hotel,Cleaning,0,1.9,1.1,09:00,17:00,,3,Low,27.722331,85.360405,,,,https://www.openstreetmap.org/node/13036311960
+H436,S436,Hotel Tibet international,Hotel,Cleaning,0,1.8,0.9,09:00,17:00,,3,Low,27.720296,85.359504,,,,https://www.openstreetmap.org/node/13040349471
+H437,S437,Hotel Thrive,Hotel,Cleaning,0,-3.3,0.1,09:00,17:00,,3,Low,27.71271,85.3078,,,,https://www.openstreetmap.org/node/13108357801
+H438,S438,Hotel Janmabhumi 2,Hotel,Cleaning,0,1.1,-1.3,09:00,17:00,,3,Low,27.700088,85.352973,,,,https://www.openstreetmap.org/node/13114176354
+H439,S439,Tibet Boutique Hotel,Hotel,Cleaning,0,-3.1,0.1,09:00,17:00,,3,Low,27.712837,85.309815,,,,https://www.openstreetmap.org/node/13185578101
+H440,S440,Eco Home Kathmandu Hotel (Raniban),Hotel,Cleaning,0,-5.1,2.9,09:00,17:00,,3,Low,27.738233,85.289806,+977 9846356490;+977 9817277440,ecoktmhotel@gmail.com,,https://www.openstreetmap.org/node/13206748901
+H443,S443,my second home,Hotel,Cleaning,0,-2.9,0.5,09:00,17:00,,3,Low,27.716869,85.312412,,,,https://www.openstreetmap.org/node/13243191701
+H444,S444,Bodhi Guest House and Spa,Hotel,Cleaning|Packaging,0,1.9,1.5,09:00,17:00,,6,Medium,27.725921,85.360833,+97715178127,info@bodhiguesthouse.com,https://www.bodhiguesthouse.com/,https://www.openstreetmap.org/node/13288946501
+H445,S445,Hotel Kailash Kutee,Hotel,Cleaning,0,-3.0,0.5,09:00,17:00,,3,Low,27.716956,85.310567,,,,https://www.openstreetmap.org/node/13293742801
+H446,S446,Mystic Buddha,Hotel,Cleaning,0,-5.8,0.0,09:00,17:00,,3,Low,27.712014,85.282554,,,,https://www.openstreetmap.org/node/13613507501
+H447,S447,Devo Boutique Hotel (Thamel),Hotel,Cleaning|Packaging,0,-2.8,0.6,09:00,17:00,,6,Medium,27.717043,85.31259,+977 9861556434;+977 01 4510630,reservation@devoboutiquehotel.com,https://devoboutiquehotel.com,https://www.openstreetmap.org/node/13758410901
+H449,S449,Dusit Princess,Hotel,Cleaning|Packaging,0,-2.0,0.8,09:00,17:00,,6,Medium,27.719318,85.320691,+97715970265,reservation.dpkn@dusit.com,https://www.dusit.com/dusitprincess-kathmandu/,https://www.openstreetmap.org/node/13902140301
+H450,S450,Hotel Smart,Hotel,Cleaning,0,0.2,2.2,09:00,17:00,,3,Low,27.732346,85.343643,,,,https://www.openstreetmap.org/node/13959680801
+H451,S451,Amarawati Boutique Hotel,Hotel,Cleaning,0,0.7,-0.8,09:00,17:00,,3,Low,27.704943,85.348797,,,,https://www.openstreetmap.org/node/14152790301
+H452,S452,Hotel Sherwi Hyul,Hotel,Cleaning|Packaging,0,2.0,1.2,09:00,17:00,,6,Medium,27.722929,85.362044,,sherwi.hyul@gmail.com,https://www.hotelsherwihyul.com/,https://www.openstreetmap.org/node/14203843901
+H453,S453,Hotel Harsha Nepal,Hotel,Cleaning|Packaging,0,-2.8,-0.1,09:00,17:00,,6,Medium,27.710998,85.312988,=9779851418199,hotelharshanepal@gmail.com,https://hotelharshanepal.com/,https://www.openstreetmap.org/node/14270176401
+H454,S454,Maya didi ko hotel,Hotel,Cleaning,0,-6.8,-4.6,09:00,17:00,,3,Low,27.67058,85.272308,,,,https://www.openstreetmap.org/node/14373577180
+H455,S455,Abi international.,Hotel,Cleaning,0,-3.3,0.4,09:00,17:00,,3,Low,27.715618,85.307469,,,,https://www.openstreetmap.org/node/14511884001
+H456,S456,Nepal paradise home,Hotel,Cleaning,0,-3.3,0.4,09:00,17:00,,3,Low,27.715607,85.307432,,,,https://www.openstreetmap.org/node/14518042401
+H457,S457,Thuleko Mo:Mo,Hotel,Cleaning,0,-2.8,-3.2,09:00,17:00,,3,Low,27.683325,85.313202,,,,https://www.openstreetmap.org/relation/12584315
+H458,S458,Summit Hotel Kathmandu,Hotel,Cleaning,0,-2.9,-2.9,09:00,17:00,,3,Low,27.685572,85.312021,,,,https://www.openstreetmap.org/way/35029253
+H459,S459,Hotel Greenwich,Hotel,Cleaning,0,-2.9,-3.0,09:00,17:00,,3,Low,27.684717,85.31219,,,,https://www.openstreetmap.org/way/35029254
+H460,S460,Royal Singi Hotel,Hotel,Cleaning|Packaging,0,-2.2,-0.2,09:00,17:00,,6,Medium,27.710482,85.319408,977-1-4424190,hotel@rsingi.wlink.com.np,https://www.hotelroyalsingi.com/,https://www.openstreetmap.org/way/90210325
+H461,S461,Dwarika's Hotel,Hotel,Cleaning,0,0.1,-0.8,09:00,17:00,,3,Low,27.704955,85.342592,+977 14479488,info@dwarikas.com,https://www.dwarikas.com/,https://www.openstreetmap.org/way/120435367
+H462,S462,Khumbila Hotel,Hotel,Cleaning,0,0.3,-0.8,09:00,17:00,,3,Low,27.70469,85.344838,,,,https://www.openstreetmap.org/way/125634542
+H463,S463,Hotel Himalaya,Hotel,Cleaning|Packaging,62,-2.2,-3.1,10:00,16:00,125,9,High,27.684276,85.319474,+977-1-5523900,info@hotelhimalaya.com,https://hotelhimalaya.com.np/,https://www.openstreetmap.org/way/183471604
+H464,S464,Hotel Shangri-La,Hotel,Cleaning,0,-1.9,1.5,09:00,17:00,,3,Low,27.72527,85.322059,4412999,edsec@hotelshangrila.com,https://www.hotelshangrila.com/,https://www.openstreetmap.org/way/191360006
+H465,S465,Hotel Deepjoyti Pvt. Ltd,Hotel,Cleaning|Packaging,0,-2.9,2.2,09:00,17:00,,6,Medium,27.731715,85.311642,,info@deepjyotihotel.com.np,http://www.deepjyotihotel.com.np/,https://www.openstreetmap.org/way/197148545
+H466,S466,Hotel Kumari Inn Pvt. Ltd.,Hotel,Cleaning,0,-1.6,3.2,09:00,17:00,,3,Low,27.740703,85.3251,,,,https://www.openstreetmap.org/way/197339726
+H467,S467,Papaya House Apartment Hotel (AirBnB),Hotel,Cleaning,0,-0.3,2.3,09:00,17:00,,3,Low,27.732699,85.338826,,,,https://www.openstreetmap.org/way/198011767
+H468,S468,Hotel Kaze Darbar,Hotel,Cleaning,0,-1.4,-0.0,09:00,17:00,,3,Low,27.711559,85.326773,4439303,sales@kazedarbar.com,http://www.kazedarbar.com,https://www.openstreetmap.org/way/200563632
+H469,S469,Hotel Harmika,Hotel,Cleaning|Packaging,0,1.8,1.3,09:00,17:00,,6,Medium,27.723928,85.359696,97714479649,info@hotelharmika.com,https://www.hotelharmika.com/,https://www.openstreetmap.org/way/201564675
+H470,S470,Hotel Clarion,Hotel,Cleaning,0,-2.4,-4.4,09:00,17:00,,3,Low,27.672284,85.316581,,,,https://www.openstreetmap.org/way/203446567
+H471,S471,Hotel Central Park,Hotel,Cleaning,0,-2.8,-1.4,09:00,17:00,,3,Low,27.699596,85.312503,,,http://www.hotelcentralpark.com.np/,https://www.openstreetmap.org/way/205183175
+H472,S472,Hotel Isan,Hotel,Cleaning,0,-2.8,-1.5,09:00,17:00,,3,Low,27.698388,85.312848,,,,https://www.openstreetmap.org/way/205183176
+H473,S473,Hotel Mount Dhaulagiri,Hotel,Cleaning,0,-2.8,-1.3,09:00,17:00,,3,Low,27.699799,85.312537,,,,https://www.openstreetmap.org/way/205183212
+H474,S474,Hotel Krishna Palace,Hotel,Cleaning,0,-2.8,-1.5,09:00,17:00,,3,Low,27.698495,85.312547,,,,https://www.openstreetmap.org/way/205183217
+H475,S475,The Himanchal Lodge & Hotel,Hotel,Cleaning,0,-2.9,-1.4,09:00,17:00,,3,Low,27.699445,85.311629,,,,https://www.openstreetmap.org/way/205183226
+H476,S476,Hotel Majesty,Hotel,Cleaning,0,-2.9,-1.3,09:00,17:00,,3,Low,27.699861,85.311792,,,,https://www.openstreetmap.org/way/205183227
+H477,S477,Hotel Aangan,Hotel,Cleaning,0,-2.9,-1.4,09:00,17:00,,3,Low,27.69942,85.311717,,,,https://www.openstreetmap.org/way/205183239
+H478,S478,Hotel Dudhpokhari & Lodge,Hotel,Cleaning,0,-2.8,-1.4,09:00,17:00,,3,Low,27.699659,85.312631,,,,https://www.openstreetmap.org/way/205183258
+H479,S479,Kirtipur Hill Side Resort,Hotel,Cleaning,0,-6.1,-3.9,09:00,17:00,,3,Low,27.677101,85.279722,,,,https://www.openstreetmap.org/way/205448144
+H481,S481,Hotel ACME,Hotel,Cleaning,0,-3.0,0.5,09:00,17:00,,3,Low,27.716474,85.310503,,,https://www.acmeguesthouse.com/,https://www.openstreetmap.org/way/206081028
+H482,S482,Courtyard Hotel,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.716529,85.309543,,,http://www.travellersinn.com.np/,https://www.openstreetmap.org/way/206081037
+H483,S483,Avataar Kathmandu Hotel,Hotel,Cleaning,16,-3.1,0.5,09:00,17:00,32,4,Medium,27.71688,85.309737,9851035908,info@avataarkathmanduhotel.com;avatarhotel@gmail.com,,https://www.openstreetmap.org/way/206081063
+H485,S485,Hotel Nature,Hotel,Cleaning,0,-3.2,0.5,09:00,17:00,,3,Low,27.716948,85.309304,,,http://www.hotelnature.com/,https://www.openstreetmap.org/way/206081077
+H486,S486,Hotel Lucky Star,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.716791,85.310115,,,,https://www.openstreetmap.org/way/206081094
+H487,S487,Hotel Florid,Hotel,Cleaning,0,-3.1,0.5,09:00,17:00,,3,Low,27.716545,85.31003,,,http://www.hotelflorid.com.np/,https://www.openstreetmap.org/way/206617808
+H489,S489,Hotel Blue Horizon,Hotel,Cleaning,0,-2.7,0.4,09:00,17:00,,3,Low,27.715895,85.313894,9851058635,,https://www.hotelbluehorizon.com/,https://www.openstreetmap.org/way/206617822
+H492,S492,Mi Casa Hotel in Nepal,Hotel,Cleaning,0,-2.8,0.3,09:00,17:00,,3,Low,27.714779,85.313028,,,https://www.micasanepal.com/,https://www.openstreetmap.org/way/206617851
+H493,S493,Hotel Pashupati Darshan,Hotel,Cleaning,0,0.0,-0.5,09:00,17:00,,3,Low,27.707484,85.341741,,,,https://www.openstreetmap.org/way/209492496
+H494,S494,Grande Tower,Hotel,Cleaning,0,-1.4,4.7,09:00,17:00,,3,Low,27.75485,85.326996,,,,https://www.openstreetmap.org/way/209815631
+H495,S495,Royal Penguin Boutique Hotel Pvt. Ltd,Hotel,Cleaning,0,-3.2,-0.0,09:00,17:00,,3,Low,27.711731,85.308926,,,https://royalpenguinhotel.com/,https://www.openstreetmap.org/way/210579689
+H496,S496,Hotel Lai Lai,Hotel,Cleaning,0,-3.5,0.1,09:00,17:00,,3,Low,27.712785,85.30611,,,http://lailaihotel.com.np/,https://www.openstreetmap.org/way/210579694
+H498,S498,Kathmandu Boutique Hotel,Hotel,Cleaning|Packaging,6,-3.3,-0.2,09:00,17:00,12,6,Medium,27.710436,85.307882,+9779841787133,booking@kathmanduboutiquehotel.com,https://www.kathmanduboutiquehotel.com/,https://www.openstreetmap.org/way/210579823
+H499,S499,Hotel Moonlight,Hotel,Cleaning|Packaging,22,-3.3,0.1,09:00,17:00,43,7,High,27.712924,85.307806,,info@hotelmoonlight.com,https://www.hotelmoonlight.com/,https://www.openstreetmap.org/way/210579827
+H501,S501,Summit Holiday Home Hotel,Hotel,Cleaning,0,-3.1,-0.0,09:00,17:00,,3,Low,27.711975,85.310102,,,http://www.summitholidayhome.com/,https://www.openstreetmap.org/way/210579946
+H502,S502,Hotel Siddhartha Gautam,Hotel,Cleaning,0,-2.7,-0.2,09:00,17:00,,3,Low,27.710199,85.314031,,,,https://www.openstreetmap.org/way/211240708
+H503,S503,Chill Out Resort,Hotel,Cleaning,9,-2.7,-0.2,09:00,17:00,18,3,Low,27.710631,85.31381,+977-1-4215070; +977-1-4267798,info@chilloutresort.com,http://www.chilloutresort.com/,https://www.openstreetmap.org/way/211240737
+H504,S504,Dream Nepal Hotel and Apartment,Hotel,Cleaning|Packaging,0,-2.8,0.0,09:00,17:00,,6,Medium,27.712419,85.313107,,,https://www.hoteldreamnepal.com/,https://www.openstreetmap.org/way/211240738
+H505,S505,Narayani Boys Hostel,Hotel,Cleaning,0,0.3,-1.9,09:00,17:00,,3,Low,27.695189,85.344339,,,,https://www.openstreetmap.org/way/214065294
+H507,S507,Hotel Mahadev,Hotel,Cleaning,0,-3.0,-1.4,09:00,17:00,,3,Low,27.699261,85.31145,,,,https://www.openstreetmap.org/way/226345425
+H508,S508,Hotel Orchid,Hotel,Cleaning,0,-3.1,-1.9,09:00,17:00,,3,Low,27.694794,85.310268,,,,https://www.openstreetmap.org/way/226506739
+H509,S509,Hotel Pomelo House Inn,Hotel,Cleaning,0,-3.4,-0.0,09:00,17:00,,3,Low,27.711972,85.30703,+977 015356499,hotelpomelo@gmail.com,https://www.pomelohouseinn.com/,https://www.openstreetmap.org/way/226508262
+H510,S510,Parbat Shikhar Hotel,Hotel,Cleaning,0,-2.9,-1.4,09:00,17:00,,3,Low,27.699697,85.312374,,,,https://www.openstreetmap.org/way/226511103
+H511,S511,Hotel Twin Tower,Hotel,Cleaning,0,-3.0,-1.3,09:00,17:00,,3,Low,27.700005,85.311288,,,,https://www.openstreetmap.org/way/226511114
+H512,S512,Hotel Golden,Hotel,Cleaning,0,-2.8,-1.5,09:00,17:00,,3,Low,27.698438,85.313137,,,,https://www.openstreetmap.org/way/226511127
+H513,S513,Grand Hotel,Hotel,Cleaning|Packaging,46,-5.0,-1.4,10:00,16:00,91,9,High,27.698915,85.291034,+977-1-4-282482,grandhotel@wlink.com.np,https://www.grandhotelnepal.com/,https://www.openstreetmap.org/way/238401248
+H514,S514,The Fern Residency Platinum,Hotel,Cleaning,20,-4.9,-1.5,09:00,17:00,40,4,Medium,27.698424,85.291475,9851097039,info@platinumhotel.com,,https://www.openstreetmap.org/way/238402421
+H515,S515,Hotel Tibet,Hotel,Cleaning,26,-2.1,0.9,10:00,16:00,53,4,Medium,27.719725,85.320436,+977 1 4429085,,http://www.hotel-tibet.com.np/,https://www.openstreetmap.org/way/238691796
+H517,S517,"Hotel Ambassador, Lazimpat",Hotel,Cleaning,0,-2.1,1.2,09:00,17:00,,3,Low,27.722596,85.320375,,,http://nepalshotel.com/hotel-ambassador.html,https://www.openstreetmap.org/way/239038295
+H518,S518,Hotel Brihaspati,Hotel,Cleaning,0,-1.5,0.1,09:00,17:00,,3,Low,27.712737,85.326597,,,,https://www.openstreetmap.org/way/239049979
+H520,S520,Hotel New Sahara,Hotel,Cleaning,0,-2.7,-0.2,09:00,17:00,,3,Low,27.710404,85.313715,,,,https://www.openstreetmap.org/way/245747373
+H522,S522,Swotha Traditional Homes,Hotel,Cleaning,0,-1.5,-4.2,09:00,17:00,,3,Low,27.674309,85.325794,,,,https://www.openstreetmap.org/way/285872523
+H523,S523,New Panas Hotel,Hotel,Cleaning,0,-2.9,-1.2,09:00,17:00,,3,Low,27.701469,85.312294,,,,https://www.openstreetmap.org/way/295769220
+H524,S524,Shrestha Guest House,Hotel,Cleaning,0,-4.5,-1.3,09:00,17:00,,3,Low,27.700335,85.29548,,,,https://www.openstreetmap.org/way/297779358
+H525,S525,Hotel Woodland,Hotel,Cleaning|Packaging,15,-2.4,-0.3,09:00,17:00,30,7,High,27.709705,85.316629,+97714220540;9851189285,reservation@hotelwoodlandktm.com,http://www.hotelwoodlandktm.com,https://www.openstreetmap.org/way/325880950
+H527,S527,Illam Pachthar Hotel and Lodge,Hotel,Cleaning,0,0.4,0.0,09:00,17:00,,3,Low,27.71228,85.345406,,,,https://www.openstreetmap.org/way/329424295
+H528,S528,International Club,Hotel,Cleaning,0,-3.3,-3.2,09:00,17:00,,3,Low,27.682764,85.307427,,,,https://www.openstreetmap.org/way/334271123
+H529,S529,Big Tree Hostel,Hotel,Cleaning,0,-3.3,0.5,09:00,17:00,,3,Low,27.71675,85.307647,+977 984-4014896;+977 981 0084506,,https://bigtree-hostel.business.site/,https://www.openstreetmap.org/way/338425882
+H530,S530,The Inn咖啡,Hotel,Cleaning|Packaging,5,-1.5,-4.2,09:00,17:00,10,6,Medium,27.67423,85.326043,+977 9851052006,theinnpatan@gmail.com,https://theinnpatan.com/,https://www.openstreetmap.org/way/341062679
+H532,S532,Shangri-la Boutique Hotel,Hotel,Cleaning,9,-2.8,0.2,09:00,17:00,18,3,Low,27.713474,85.313456,97714250188,info@shangri-laboutiquehotel.com,https://www.shangri-laboutiquehotel.com/,https://www.openstreetmap.org/way/341365032
+H533,S533,Hotel Backpackers INN,Hotel,Cleaning,0,-2.7,0.2,09:00,17:00,,3,Low,27.713468,85.313555,,,,https://www.openstreetmap.org/way/341365034
+H534,S534,Hotel Manaslu,Hotel,Cleaning,0,-2.0,0.8,09:00,17:00,,3,Low,27.719306,85.321501,,,,https://www.openstreetmap.org/way/341434242
+H536,S536,Satya Sai Palace,Hotel,Cleaning,0,0.8,-0.6,09:00,17:00,,3,Low,27.706514,85.349688,,,,https://www.openstreetmap.org/way/342956584
+H537,S537,Cherry,Hotel,Cleaning,0,-3.1,0.1,09:00,17:00,,3,Low,27.713244,85.31016,,,https://www.facebook.com/pages/Cherry-Guesthouse/180387228720512,https://www.openstreetmap.org/way/342973332
+H539,S539,Hotel Hiranya,Hotel,Cleaning,0,-2.1,0.7,09:00,17:00,,3,Low,27.71877,85.320212,,,,https://www.openstreetmap.org/way/343334077
+H540,S540,Summer Hill House,Hotel,Cleaning,0,-3.3,-4.8,09:00,17:00,,3,Low,27.66858,85.308116,,,http://www.summerhill-house.com/,https://www.openstreetmap.org/way/368384852
+H541,S541,Kathmandu Eco Hotel,Hotel,Cleaning|Packaging,15,-2.9,0.5,09:00,17:00,30,7,High,27.716379,85.311809,+977 14440195,kathmanduecohotel@gmail.com,https://www.kathmanduecohotel.com/,https://www.openstreetmap.org/way/373162293
+H542,S542,Hotel Laligurans,Hotel,Cleaning|Packaging,0,0.0,3.7,09:00,17:00,,6,Medium,27.745368,85.34162,+977-01-4378755,,,https://www.openstreetmap.org/way/380090773
+H543,S543,Hotel Le Himalaya,Hotel,Cleaning,0,-2.0,1.2,09:00,17:00,,3,Low,27.723012,85.320928,+977-1-4439888,info@lehimalaya.com,http://www.lehimalaya.com/,https://www.openstreetmap.org/way/456509228
+H544,S544,Hotel Kaberi Inn,Hotel,Cleaning,0,-1.0,-0.4,09:00,17:00,,3,Low,27.708513,85.33133,,,,https://www.openstreetmap.org/way/496870034
+H545,S545,Marriot Hospitality,Hotel,Cleaning,0,-1.7,0.2,09:00,17:00,,3,Low,27.713852,85.324114,,,,https://www.openstreetmap.org/way/501317697
+H546,S546,korean stay house,Hotel,Cleaning,0,-0.9,0.7,09:00,17:00,,3,Low,27.718633,85.332287,,,,https://www.openstreetmap.org/way/501601465
+H547,S547,Hotel Manohara,Hotel,Cleaning,0,1.9,-3.4,09:00,17:00,,3,Low,27.681329,85.36071,,,,https://www.openstreetmap.org/way/509570330
+H548,S548,Metro Inn Pvt Ltd,Hotel,Cleaning,8,-2.9,0.6,09:00,17:00,16,3,Low,27.717235,85.312434,+97714420159,nepalmetroinn@gmail.com,http://mymetroinn.com,https://www.openstreetmap.org/way/545807010
+H550,S550,Hotel Vajra,Hotel,Cleaning|Packaging,0,-4.1,0.0,09:00,17:00,,6,Medium,27.712096,85.299983,+977 1 4271545,info@hotelvajra.com,https://www.hotelvajra.com/,https://www.openstreetmap.org/way/585936367
+H551,S551,Hotel Monarch,Hotel,Cleaning,8,-2.9,-1.4,09:00,17:00,15,3,Low,27.699441,85.311969,977-1-5903579,hotelmonarch73@gmail.com,https://www.hotelmonarch.com,https://www.openstreetmap.org/way/650007489
+H552,S552,Hotel Darwin,Hotel,Cleaning,6,-3.2,1.0,09:00,17:00,12,3,Low,27.721132,85.308505,,,,https://www.openstreetmap.org/way/650918597
+H553,S553,Surya Heritage Hotel,Hotel,Cleaning,0,-2.9,0.6,09:00,17:00,,3,Low,27.717711,85.312183,,,,https://www.openstreetmap.org/way/651018760
+H554,S554,Elbrus Home,Hotel,Cleaning,0,-2.9,0.9,09:00,17:00,,3,Low,27.720364,85.312479,,,,https://www.openstreetmap.org/way/676858731
+H555,S555,Royal Empire Boutique Hotel,Hotel,Cleaning,0,-1.3,1.2,09:00,17:00,,3,Low,27.722915,85.328602,+977-1-4000538/4000542,info@royalempire.com.np,,https://www.openstreetmap.org/way/677824321
+H556,S556,Kathmandu Friendly Home,Hotel,Cleaning,6,-3.3,0.4,09:00,17:00,12,3,Low,27.715725,85.307719,9851076340,ktmfriendlyhome@gmail.com,,https://www.openstreetmap.org/way/683659315
+H557,S557,KGH Hotel,Hotel,Cleaning,0,-3.1,0.4,09:00,17:00,,3,Low,27.715284,85.30954,,,,https://www.openstreetmap.org/way/905296423
+H558,S558,Hotel Kathmandu Base Camp,Hotel,Cleaning|Packaging,0,-3.1,0.3,09:00,17:00,,6,Medium,27.714898,85.309762,+977-977 1 4701441,booking@hotelkathmandubasecamp.com,https://hotelkathmandubasecamp.com/,https://www.openstreetmap.org/way/905518416
+H559,S559,The Malla Hotel,Hotel,Cleaning,49,-2.7,0.6,10:00,16:00,98,6,Medium,27.717052,85.313768,+977-1-4419848; +977-1-4418385,info@themallahotel.com,http://www.thehotelmalla.com/,https://www.openstreetmap.org/way/918106900
+H560,S560,Everest Hotel,Hotel,Cleaning,0,-0.8,-2.5,09:00,17:00,,3,Low,27.689274,85.333624,,,,https://www.openstreetmap.org/way/938743494
+H561,S561,Soaltee Hotel,Hotel,Cleaning|Packaging,141,-4.9,-1.3,10:00,16:00,282,9,High,27.700059,85.291392,014273999; 014272567,lbkhatri@soaltee.com.np; legal@soaltee.com.np,http://soalteehotel.com/,https://www.openstreetmap.org/way/1037888591
+H562,S562,Hotel Saptarangi,Hotel,Cleaning,0,-2.8,-1.5,09:00,17:00,,3,Low,27.698266,85.3131,,,,https://www.openstreetmap.org/way/1173209407
+H563,S563,Everest Casino,Hotel,Cleaning,0,-0.8,-2.4,09:00,17:00,,3,Low,27.690124,85.333107,,,,https://www.openstreetmap.org/way/1174918174
+H564,S564,Courtyard,Hotel,Cleaning,0,-1.2,0.5,09:00,17:00,,3,Low,27.716892,85.329728,,,,https://www.openstreetmap.org/way/1214976947
+H565,S565,Hilton Kathmandu,Hotel,Cleaning,86,-1.2,0.2,10:00,16:00,172,6,Medium,27.713455,85.328733,+977 15970497,KTMNX_RES@hilton.com,https://www.hilton.com/en/hotels/ktmnxhi-hilton-kathmandu/,https://www.openstreetmap.org/way/1316671464
+H566,S566,Homestay Inn,Hotel,Cleaning|Packaging,0,2.2,-3.4,09:00,17:00,,6,Medium,27.681041,85.363931,,,,https://www.openstreetmap.org/way/1470255732

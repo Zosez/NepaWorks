@@ -1,0 +1,211 @@
+id,site,name,hint,categories,demand,x,y,opens,closes
+L01,S01,Aspen Trade Supplies,Distributor,Packaging|Cleaning,42,2,1,09:00,10:00
+L02,S02,Beacon Grocery,Grocery,Cleaning|Pantry,34,4,1,09:35,11:00
+L03,S03,Cedar Trade Depot,Trade counter,Packaging|Cleaning,22,4,3,10:00,11:30
+L04,S04,Delta Corner Shop,Convenience,Packaging|Pantry,15,1,4,09:00,11:30
+L05,S05,Elm Wholesale,Wholesale,Packaging|Cleaning,50,6,2,09:40,10:50
+L06,S06,Fjord Market,Grocery,Pantry,45,2,3,09:00,12:00
+L07,S07,Grove Supplies,Unspecified,Cleaning|Packaging,28,0,3,10:20,11:45
+L08,S08,Harbor Retail,Specialty,Cleaning,9,5,4,09:00,12:00
+L09,S09,Ivory Bulk Supply,Wholesale,Packaging|Cleaning,31,1,2,10:30,12:00
+L10,S01,Aspen Trade Annex Listing,Distributor,Packaging|Cleaning,42,2,1,09:00,10:00
+L11,S11,Ashmere Supply Depot,Wholesale,Packaging|Cleaning,55,2,3,09:25,11:40
+L12,S12,Ashmere Janitorial Supply,Distributor,Cleaning,32,1,2,10:40,12:15
+L13,S13,Ashmere Family Grocery,Grocery,Pantry,42,2,2,11:20,12:30
+L14,S14,Ashmere Express Market,Convenience,Cleaning|Pantry,3,2,3,11:20,12:30
+L15,S15,Ashmere Trade Counter,Trade counter,Packaging,48,1,1,10:30,11:20
+L16,S16,Ashmere Specialty Shop,Specialty,Cleaning,20,3,3,11:20,12:30
+L17,S17,Ashmere Pantry Centre,Grocery,Pantry,43,1,1,10:20,12:15
+L18,S18,Ashmere Independent Supplies,Unspecified,Pantry,25,1,1,09:20,10:05
+L19,S19,Ashmere Carton Warehouse,Distributor,Packaging,30,2,1,09:00,09:35
+L20,S20,Ashmere Corner Store,Convenience,Pantry,27,2,3,10:50,12:30
+L21,S21,Birchwick Supply Depot,Wholesale,Packaging|Cleaning,79,6,1,09:40,11:55
+L22,S22,Birchwick Janitorial Supply,Distributor,Cleaning|Packaging,21,4,3,10:20,12:30
+L23,S23,Birchwick Family Grocery,Grocery,Pantry|Cleaning,37,6,2,11:15,12:30
+L24,S24,Birchwick Express Market,Convenience,Cleaning|Pantry,20,4,1,09:40,11:25
+L25,S25,Birchwick Trade Counter,Trade counter,Packaging,32,4,2,10:55,12:15
+L26,S26,Birchwick Specialty Shop,Specialty,Cleaning,23,5,1,09:55,12:25
+L27,S27,Birchwick Pantry Centre,Grocery,Pantry,37,4,3,09:30,11:05
+L28,S28,Birchwick Independent Supplies,Unspecified,Packaging|Cleaning,16,5,2,11:15,11:50
+L29,S29,Birchwick Carton Warehouse,Distributor,Packaging|Cleaning,33,5,1,10:35,12:30
+L30,S30,Birchwick Corner Store,Convenience,Pantry,27,4,2,11:10,11:55
+L31,S31,Cinderbrook Supply Depot,Wholesale,Packaging,61,7,2,09:30,10:40
+L32,S32,Cinderbrook Janitorial Supply,Distributor,Cleaning,38,8,2,10:05,11:05
+L33,S33,Cinderbrook Family Grocery,Grocery,Pantry|Packaging,7,9,2,10:45,12:30
+L34,S34,Cinderbrook Express Market,Convenience,Cleaning|Pantry,11,7,2,11:10,12:30
+L35,S35,Cinderbrook Trade Counter,Trade counter,Packaging,13,8,3,09:55,11:30
+L36,S36,Cinderbrook Specialty Shop,Specialty,Packaging|Pantry,26,8,3,09:10,10:00
+L37,S37,Cinderbrook Pantry Centre,Grocery,Pantry|Packaging|Cleaning,16,9,2,09:45,11:00
+L38,S38,Cinderbrook Independent Supplies,Unspecified,Pantry,39,7,3,10:05,10:45
+L39,S39,Cinderbrook Carton Warehouse,Distributor,Packaging|Cleaning,60,8,2,10:55,12:25
+L40,S40,Cinderbrook Corner Store,Convenience,Pantry,5,7,1,11:00,11:35
+L41,S41,Cloverford Supply Depot,Wholesale,Packaging|Cleaning,53,10,2,09:40,10:20
+L42,S42,Cloverford Janitorial Supply,Distributor,Cleaning,20,11,1,09:50,10:40
+L43,S43,Cloverford Family Grocery,Grocery,Pantry,37,11,3,09:40,11:00
+L44,S44,Cloverford Express Market,Convenience,Pantry,29,11,1,11:00,11:55
+L45,S45,Cloverford Trade Counter,Trade counter,Packaging|Cleaning,25,10,2,10:05,11:45
+L46,S46,Cloverford Specialty Shop,Specialty,Packaging|Pantry,16,10,2,10:50,12:30
+L47,S47,Cloverford Pantry Centre,Grocery,Pantry|Packaging|Cleaning,9,11,3,09:05,11:10
+L48,S48,Cloverford Independent Supplies,Unspecified,Cleaning,19,10,1,10:50,12:30
+L49,S49,Cloverford Carton Warehouse,Distributor,Packaging,24,10,1,10:25,12:20
+L50,S50,Cloverford Corner Store,Convenience,Pantry,30,10,2,09:45,10:25
+L51,S51,Copperwell Supply Depot,Wholesale,Packaging,72,15,2,10:10,11:30
+L52,S52,Copperwell Janitorial Supply,Distributor,Cleaning|Packaging,24,15,3,09:20,10:30
+L53,S53,Copperwell Family Grocery,Grocery,Pantry|Cleaning,26,13,1,10:50,12:20
+L54,S54,Copperwell Express Market,Convenience,Pantry,6,13,3,10:40,12:30
+L55,S55,Copperwell Trade Counter,Trade counter,Packaging,24,14,1,11:10,12:30
+L56,S56,Copperwell Specialty Shop,Specialty,Packaging|Pantry,24,15,3,11:10,12:30
+L57,S57,Copperwell Pantry Centre,Grocery,Pantry,21,15,2,09:40,10:55
+L58,S58,Copperwell Independent Supplies,Unspecified,Packaging|Cleaning,37,15,2,10:15,12:30
+L59,S59,Copperwell Carton Warehouse,Distributor,Packaging,52,15,1,09:05,11:35
+L60,S60,Copperwell Corner Store,Convenience,Pantry,15,15,1,10:20,12:30
+L61,S61,Driftwood Supply Depot,Wholesale,Packaging,73,2,6,10:35,12:30
+L62,S62,Driftwood Janitorial Supply,Distributor,Cleaning,20,1,4,09:30,11:05
+L63,S63,Driftwood Family Grocery,Grocery,Pantry,42,3,5,10:30,12:10
+L64,S64,Driftwood Express Market,Convenience,Cleaning|Pantry,8,2,5,10:20,11:25
+L65,S65,Driftwood Trade Counter,Trade counter,Packaging|Cleaning,29,1,5,10:30,11:55
+L66,S66,Driftwood Specialty Shop,Specialty,Cleaning,16,1,5,10:25,11:55
+L67,S67,Driftwood Pantry Centre,Grocery,Pantry|Packaging|Cleaning,10,3,5,09:00,09:45
+L68,S68,Driftwood Independent Supplies,Unspecified,Cleaning,35,3,6,10:10,12:30
+L69,S69,Driftwood Carton Warehouse,Distributor,Packaging,27,2,6,10:45,11:25
+L70,S70,Driftwood Corner Store,Convenience,Packaging|Pantry,16,2,4,10:55,11:45
+L71,S71,Eastmere Supply Depot,Wholesale,Packaging,48,4,4,10:15,11:55
+L72,S72,Eastmere Janitorial Supply,Distributor,Cleaning,29,5,5,10:25,11:15
+L73,S73,Eastmere Family Grocery,Grocery,Pantry|Packaging,33,6,5,10:40,11:25
+L74,S74,Eastmere Express Market,Convenience,Cleaning|Pantry,13,4,5,09:25,10:20
+L75,S75,Eastmere Trade Counter,Trade counter,Packaging,49,4,6,09:40,10:20
+L76,S76,Eastmere Specialty Shop,Specialty,Packaging|Pantry,25,6,6,10:00,12:25
+L77,S77,Eastmere Pantry Centre,Grocery,Pantry,13,4,5,10:35,11:15
+L78,S78,Eastmere Independent Supplies,Unspecified,Cleaning,23,4,6,11:15,12:30
+L79,S79,Eastmere Carton Warehouse,Distributor,Packaging|Cleaning,64,6,4,09:15,10:00
+L80,S80,Eastmere Corner Store,Convenience,Packaging|Pantry,18,4,5,09:40,10:40
+L81,S81,Fern Hollow Supply Depot,Wholesale,Packaging,53,7,4,10:10,11:35
+L82,S82,Fern Hollow Janitorial Supply,Distributor,Cleaning,54,9,5,11:15,12:30
+L83,S83,Fern Hollow Family Grocery,Grocery,Pantry|Packaging,10,8,5,09:50,11:35
+L84,S84,Fern Hollow Express Market,Convenience,Cleaning|Pantry,28,7,5,10:45,11:25
+L85,S85,Fern Hollow Trade Counter,Trade counter,Packaging|Cleaning,38,7,4,09:30,11:15
+L86,S86,Fern Hollow Specialty Shop,Specialty,Packaging|Pantry,11,7,5,10:15,10:55
+L87,S87,Fern Hollow Pantry Centre,Grocery,Pantry,32,8,5,10:10,10:45
+L88,S88,Fern Hollow Independent Supplies,Unspecified,Cleaning,28,9,4,09:00,10:05
+L89,S89,Fern Hollow Carton Warehouse,Distributor,Packaging,27,8,4,10:10,11:30
+L90,S90,Fern Hollow Corner Store,Convenience,Packaging|Pantry,25,7,4,10:50,12:20
+L91,S91,Flintbank Supply Depot,Wholesale,Packaging|Cleaning,33,10,6,11:10,12:00
+L92,S92,Flintbank Janitorial Supply,Distributor,Cleaning,51,12,6,10:20,11:20
+L93,S93,Flintbank Family Grocery,Grocery,Pantry,10,11,6,10:30,11:05
+L94,S94,Flintbank Express Market,Convenience,Cleaning|Pantry,5,11,6,11:05,12:30
+L95,S95,Flintbank Trade Counter,Trade counter,Packaging,32,10,5,09:10,10:45
+L96,S96,Flintbank Specialty Shop,Specialty,Cleaning,24,12,4,10:55,12:00
+L97,S97,Flintbank Pantry Centre,Grocery,Pantry|Packaging|Cleaning,14,11,6,11:05,12:30
+L98,S98,Flintbank Independent Supplies,Unspecified,Cleaning,28,10,6,09:40,11:15
+L99,S99,Flintbank Carton Warehouse,Distributor,Packaging,64,10,6,10:10,10:50
+L100,S100,Flintbank Corner Store,Convenience,Pantry,3,11,6,09:20,10:05
+L101,S101,Foxbridge Supply Depot,Wholesale,Packaging|Cleaning,75,14,6,09:45,11:40
+L102,S102,Foxbridge Janitorial Supply,Distributor,Cleaning,44,15,5,10:05,10:40
+L103,S103,Foxbridge Family Grocery,Grocery,Pantry|Cleaning,36,13,4,11:00,12:25
+L104,S104,Foxbridge Express Market,Convenience,Cleaning|Pantry,13,15,4,09:10,10:15
+L105,S105,Foxbridge Trade Counter,Trade counter,Packaging|Cleaning,39,13,5,09:00,10:50
+L106,S106,Foxbridge Specialty Shop,Specialty,Packaging|Pantry,21,15,6,09:00,10:35
+L107,S107,Foxbridge Pantry Centre,Grocery,Pantry|Packaging|Cleaning,42,14,5,10:00,11:55
+L108,S108,Foxbridge Independent Supplies,Unspecified,Pantry,28,14,4,10:15,12:30
+L109,S109,Foxbridge Carton Warehouse,Distributor,Packaging|Cleaning,28,15,6,10:50,12:05
+L110,S110,Foxbridge Corner Store,Convenience,Pantry,6,15,4,10:10,12:10
+L111,S111,Goldmere Supply Depot,Wholesale,Packaging|Cleaning,34,2,7,11:15,12:30
+L112,S112,Goldmere Janitorial Supply,Distributor,Cleaning,32,2,8,09:15,11:25
+L113,S113,Goldmere Family Grocery,Grocery,Pantry|Cleaning,4,2,8,10:10,12:00
+L114,S114,Goldmere Express Market,Convenience,Cleaning|Pantry,17,1,9,10:25,12:30
+L115,S115,Goldmere Trade Counter,Trade counter,Packaging|Cleaning,43,3,8,11:00,12:30
+L116,S116,Goldmere Specialty Shop,Specialty,Cleaning,5,3,8,09:40,11:55
+L117,S117,Goldmere Pantry Centre,Grocery,Pantry|Packaging|Cleaning,44,1,8,11:15,12:25
+L118,S118,Goldmere Independent Supplies,Unspecified,Pantry,28,3,8,11:15,12:30
+L119,S119,Goldmere Carton Warehouse,Distributor,Packaging|Cleaning,33,1,8,11:20,12:30
+L120,S120,Goldmere Corner Store,Convenience,Packaging|Pantry,13,2,9,09:15,10:35
+L121,S121,Hazelcrest Supply Depot,Wholesale,Packaging,58,6,9,10:45,12:30
+L122,S122,Hazelcrest Janitorial Supply,Distributor,Cleaning,56,4,9,10:30,12:20
+L123,S123,Hazelcrest Family Grocery,Grocery,Pantry|Cleaning,27,6,7,10:45,12:25
+L124,S124,Hazelcrest Express Market,Convenience,Pantry,3,5,7,11:10,12:30
+L125,S125,Hazelcrest Trade Counter,Trade counter,Packaging|Cleaning,52,4,9,10:40,12:30
+L126,S126,Hazelcrest Specialty Shop,Specialty,Cleaning,8,6,9,09:50,12:20
+L127,S127,Hazelcrest Pantry Centre,Grocery,Pantry|Packaging|Cleaning,45,6,8,10:20,11:15
+L128,S128,Hazelcrest Independent Supplies,Unspecified,Cleaning,12,4,7,09:05,11:15
+L129,S129,Hazelcrest Carton Warehouse,Distributor,Packaging,29,6,9,09:05,10:40
+L130,S130,Hazelcrest Corner Store,Convenience,Packaging|Pantry,19,6,7,10:45,12:30
+L131,S131,Juniper Crossing Supply Depot,Wholesale,Packaging|Cleaning,52,8,9,10:20,12:30
+L132,S132,Juniper Crossing Janitorial Supply,Distributor,Cleaning,60,9,7,09:00,11:15
+L133,S133,Juniper Crossing Family Grocery,Grocery,Pantry|Cleaning,21,7,9,10:25,12:00
+L134,S134,Juniper Crossing Express Market,Convenience,Pantry,18,7,7,10:25,12:25
+L135,S135,Juniper Crossing Trade Counter,Trade counter,Packaging,43,9,9,09:55,11:50
+L136,S136,Juniper Crossing Specialty Shop,Specialty,Packaging|Pantry,13,8,8,09:10,11:05
+L137,S137,Juniper Crossing Pantry Centre,Grocery,Pantry,16,9,7,09:30,10:40
+L138,S138,Juniper Crossing Independent Supplies,Unspecified,Cleaning,29,7,8,10:20,12:30
+L139,S139,Juniper Crossing Carton Warehouse,Distributor,Packaging|Cleaning,45,8,9,10:00,12:25
+L140,S140,Juniper Crossing Corner Store,Convenience,Packaging|Pantry,16,7,9,10:50,12:30
+L141,S141,Lakewick Supply Depot,Wholesale,Packaging,55,12,9,10:10,11:20
+L142,S142,Lakewick Janitorial Supply,Distributor,Cleaning,47,10,7,11:00,12:30
+L143,S143,Lakewick Family Grocery,Grocery,Pantry|Cleaning,4,12,9,10:25,12:10
+L144,S144,Lakewick Express Market,Convenience,Cleaning|Pantry,20,11,9,09:15,11:45
+L145,S145,Lakewick Trade Counter,Trade counter,Packaging|Cleaning,47,10,8,09:00,09:45
+L146,S146,Lakewick Specialty Shop,Specialty,Packaging|Pantry,18,11,8,09:15,11:05
+L147,S147,Lakewick Pantry Centre,Grocery,Pantry|Packaging|Cleaning,24,11,8,10:45,12:30
+L148,S148,Lakewick Independent Supplies,Unspecified,Packaging|Cleaning,24,11,8,10:20,11:50
+L149,S149,Lakewick Carton Warehouse,Distributor,Packaging|Cleaning,56,12,9,10:30,12:30
+L150,S150,Lakewick Corner Store,Convenience,Packaging|Pantry,16,12,8,11:10,12:30
+L151,S151,Mapleforge Supply Depot,Wholesale,Packaging|Cleaning,32,13,8,11:10,12:30
+L152,S152,Mapleforge Janitorial Supply,Distributor,Cleaning,60,14,7,09:35,11:45
+L153,S153,Mapleforge Family Grocery,Grocery,Pantry|Cleaning,38,15,9,09:40,10:50
+L154,S154,Mapleforge Express Market,Convenience,Pantry,5,15,8,11:00,11:55
+L155,S155,Mapleforge Trade Counter,Trade counter,Packaging|Cleaning,13,15,8,10:20,12:30
+L156,S156,Mapleforge Specialty Shop,Specialty,Packaging|Pantry,26,13,9,09:15,10:05
+L157,S157,Mapleforge Pantry Centre,Grocery,Pantry|Packaging|Cleaning,31,13,9,10:40,12:30
+L158,S158,Mapleforge Independent Supplies,Unspecified,Cleaning,25,14,7,10:25,11:25
+L159,S159,Mapleforge Carton Warehouse,Distributor,Packaging,31,13,9,11:05,12:30
+L160,S160,Mapleforge Corner Store,Convenience,Packaging|Pantry,22,15,7,10:30,11:55
+L161,S161,Pinefield Supply Depot,Wholesale,Packaging|Cleaning,51,3,10,10:30,12:30
+L162,S162,Pinefield Janitorial Supply,Distributor,Cleaning,27,2,12,09:10,10:05
+L163,S163,Pinefield Family Grocery,Grocery,Pantry,40,2,10,11:05,12:25
+L164,S164,Pinefield Express Market,Convenience,Pantry,13,1,12,10:30,12:15
+L165,S165,Pinefield Trade Counter,Trade counter,Packaging|Cleaning,53,1,12,09:00,10:05
+L166,S166,Pinefield Specialty Shop,Specialty,Packaging|Pantry,11,1,11,11:15,12:30
+L167,S167,Pinefield Pantry Centre,Grocery,Pantry|Packaging|Cleaning,47,3,12,09:10,10:30
+L168,S168,Pinefield Independent Supplies,Unspecified,Cleaning,41,1,12,10:50,11:55
+L169,S169,Pinefield Carton Warehouse,Distributor,Packaging,40,2,12,10:40,12:20
+L170,S170,Pinefield Corner Store,Convenience,Packaging|Pantry,9,3,12,10:50,12:30
+L171,S171,Quartz Meadow Supply Depot,Wholesale,Packaging|Cleaning,76,5,12,10:35,12:30
+L172,S172,Quartz Meadow Janitorial Supply,Distributor,Cleaning|Packaging,56,5,11,10:55,11:30
+L173,S173,Quartz Meadow Family Grocery,Grocery,Pantry,9,6,11,09:35,11:20
+L174,S174,Quartz Meadow Express Market,Convenience,Cleaning|Pantry,10,5,11,09:45,10:20
+L175,S175,Quartz Meadow Trade Counter,Trade counter,Packaging,59,6,12,10:20,11:45
+L176,S176,Quartz Meadow Specialty Shop,Specialty,Packaging|Pantry,19,5,12,10:25,12:10
+L177,S177,Quartz Meadow Pantry Centre,Grocery,Pantry,13,4,12,09:55,12:00
+L178,S178,Quartz Meadow Independent Supplies,Unspecified,Pantry,19,5,10,09:35,11:55
+L179,S179,Quartz Meadow Carton Warehouse,Distributor,Packaging,35,4,12,10:35,12:30
+L180,S180,Quartz Meadow Corner Store,Convenience,Packaging|Pantry,4,6,11,09:25,10:55
+L181,S181,Reedbank Supply Depot,Wholesale,Packaging,40,7,10,09:30,10:50
+L182,S182,Reedbank Janitorial Supply,Distributor,Cleaning,63,8,11,09:10,10:05
+L183,S183,Reedbank Family Grocery,Grocery,Pantry|Cleaning,11,7,11,09:55,11:55
+L184,S184,Reedbank Express Market,Convenience,Cleaning|Pantry,6,8,11,10:15,10:50
+L185,S185,Reedbank Trade Counter,Trade counter,Packaging|Cleaning,54,8,10,11:10,12:10
+L186,S186,Reedbank Specialty Shop,Specialty,Cleaning,27,7,10,10:35,11:15
+L187,S187,Reedbank Pantry Centre,Grocery,Pantry|Packaging|Cleaning,6,9,11,10:25,11:10
+L188,S188,Reedbank Independent Supplies,Unspecified,Cleaning,20,7,10,11:15,12:25
+L189,S189,Reedbank Carton Warehouse,Distributor,Packaging|Cleaning,62,8,10,09:15,11:05
+L190,S190,Reedbank Corner Store,Convenience,Pantry,20,8,11,11:10,12:30
+L191,S191,Stonebrook Supply Depot,Wholesale,Packaging,44,11,10,11:10,12:30
+L192,S192,Stonebrook Janitorial Supply,Distributor,Cleaning,54,10,11,10:35,12:30
+L193,S193,Stonebrook Family Grocery,Grocery,Pantry,17,11,12,10:10,12:15
+L194,S194,Stonebrook Express Market,Convenience,Pantry,6,10,11,11:20,12:05
+L195,S195,Stonebrook Trade Counter,Trade counter,Packaging,35,11,11,09:50,11:35
+L196,S196,Stonebrook Specialty Shop,Specialty,Packaging|Pantry,3,12,11,10:05,11:55
+L197,S197,Stonebrook Pantry Centre,Grocery,Pantry,33,11,10,09:15,11:40
+L198,S198,Stonebrook Independent Supplies,Unspecified,Packaging|Cleaning,21,10,10,11:00,12:10
+L199,S199,Stonebrook Carton Warehouse,Distributor,Packaging|Cleaning,52,11,10,10:55,12:30
+L200,S200,Stonebrook Corner Store,Convenience,Pantry,17,11,10,10:20,11:00
+L201,S201,Willowreach Supply Depot,Wholesale,Packaging|Cleaning,47,14,10,10:10,12:05
+L202,S202,Willowreach Janitorial Supply,Distributor,Cleaning,49,14,11,11:05,12:30
+L203,S203,Willowreach Family Grocery,Grocery,Pantry|Cleaning,29,14,11,09:00,11:20
+L204,S204,Willowreach Express Market,Convenience,Cleaning|Pantry,29,14,12,09:15,11:05
+L205,S205,Willowreach Trade Counter,Trade counter,Packaging|Cleaning,17,15,11,10:45,11:20
+L206,S206,Willowreach Specialty Shop,Specialty,Packaging|Pantry,14,13,10,10:40,11:15
+L207,S207,Willowreach Pantry Centre,Grocery,Pantry|Packaging|Cleaning,32,14,10,11:15,12:30
+L208,S208,Willowreach Independent Supplies,Unspecified,Packaging|Cleaning,17,13,10,09:35,10:25
+L209,S209,Willowreach Carton Warehouse,Distributor,Packaging|Cleaning,21,14,10,11:15,12:30
+L210,S210,Willowreach Corner Store,Convenience,Packaging|Pantry,29,14,12,10:30,11:55

@@ -4,6 +4,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { createAuth, hashPassword } from './auth.js'
 import { createScraper, nextRun } from './scrape.js'
+import { createRoads } from './roads.js'
 import { tx, MAX_LEADS } from './db.js'
 import { Problem, locations, confirmRoute, manualAssign, releaseLead, finishVisit, reopenVisit, setAvailable, repDay } from './assign.js'
 
@@ -24,7 +25,8 @@ const username = (v) => { const s = text(v, 'Username', 40, 3); return /^[\w.-]+
 const password = (v) => (typeof v === 'string' && v.length >= 8 && v.length <= 200 ? v : bad('Password needs at least 8 characters.'))
 const website = (v) => { const s = text(v, 'Website', 300, 0); return !s || /^https?:\/\/\S+$/i.test(s) ? s : bad('Website must start with http:// or https://.') }
 
-export function createApp(db, { fetchLeads } = {}) {
+export function createApp(db, { fetchLeads, fetchRoad } = {}) {
+  const roadFor = createRoads(fetchRoad)
   const auth = createAuth(db)
   const scraper = createScraper(db, fetchLeads)
   const lead = (id) => db.prepare('SELECT * FROM leads WHERE id = ? AND deleted_at IS NULL').get(id) || (() => { throw new Problem(404, 'Lead not found.') })()
@@ -87,6 +89,7 @@ export function createApp(db, { fetchLeads } = {}) {
     }],
     ['DELETE', /^\/api\/my\/leads\/(\d+)\/result$/, 'rep', (c, id) => { reopenVisit(db, c.user.id, id); return repDay(db, c.user.id) }],
     ['GET', /^\/api\/my\/day$/, 'rep', (c) => repDay(db, c.user.id)],
+    ['GET', /^\/api\/my\/road$/, 'rep', (c) => roadFor(repDay(db, c.user.id))],
     ['POST', /^\/api\/my\/route$/, 'rep', (c) => {
       const r = confirmRoute(db, c.user.id, text(c.body.start, 'Starting point', 100), text(c.body.destination, 'Destination', 100))
       if (!r.assigned) scraper.forRoute(r.routeId)
@@ -204,6 +207,7 @@ export function createApp(db, { fetchLeads } = {}) {
   const cookie = (token, age) => `sid=${token}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${age}${process.env.HTTPS === '1' ? '; Secure' : ''}`
 
   async function handle(req, res) {
+    if (!URL.canParse(req.url, 'http://x')) { res.writeHead(400); return res.end('Bad address') }
     const url = new URL(req.url, 'http://x'), p = url.pathname
     const token = /(?:^|;\s*)sid=([\w-]+)/.exec(req.headers.cookie || '')?.[1]
     const send = (status, body, headers = {}) => { res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...headers }); res.end(JSON.stringify(body ?? { ok: true })) }
@@ -224,7 +228,7 @@ export function createApp(db, { fetchLeads } = {}) {
         if (p === '/planner') return auth.user(token)?.role === 'admin' ? page('dist/index.html') : (res.writeHead(302, { Location: '/' }), res.end())
         throw new Problem(404, 'Not found.')
       }
-      if (req.method !== 'GET' && req.headers.origin && new URL(req.headers.origin).host !== req.headers.host) throw new Problem(403, 'Request blocked.')
+      if (req.method !== 'GET' && req.headers.origin && URL.parse(req.headers.origin)?.host !== req.headers.host) throw new Problem(403, 'Request blocked.')
       const body = ['POST', 'PUT', 'PATCH'].includes(req.method) ? await readBody(req) : {}
       if (p === '/api/login' && req.method === 'POST') {
         const r = await auth.login(text(body.username, 'Username', 40), text(body.password, 'Password', 200), req.socket.remoteAddress)

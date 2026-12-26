@@ -7,7 +7,7 @@ const OURS = '#257de0', BASE = '#c65a11'
 const NONE = []
 
 // Without `end`, the route returns to the depot.
-export function StreetMap({ depot, end, leads = NONE, ours, base = NONE }) {
+export function StreetMap({ depot, end, leads = NONE, ours, base = NONE, road }) {
   const el = useRef(null)
   useEffect(() => {
     const m = L.map(el.current, { scrollWheelZoom: false })
@@ -17,14 +17,14 @@ export function StreetMap({ depot, end, leads = NONE, ours, base = NONE }) {
     for (const l of leads) if (l.score >= 4) L.circleMarker(ll(l), { radius: 4, weight: 1, color: '#fff', fillColor: '#5a6675', fillOpacity: 0.75 }).bindTooltip(text(`${l.name}: ${l.score} points`)).addTo(m)
     const line = (r) => [depot, ...r.map(ll), end || depot]
     if (base.length) L.polyline(line(base), { color: BASE, weight: 2.5, dashArray: '6 6' }).addTo(m)
-    if (ours.length) L.polyline(line(ours), { color: OURS, weight: 3.5 }).addTo(m)
+    if (ours.length) L.polyline(road || line(ours), { color: OURS, weight: 3.5 }).addTo(m)
     const pin = (t, c = '') => L.divIcon({ className: 'pin ' + c, html: t, iconSize: [26, 26] })
     L.marker(depot, { icon: pin(end ? 'S' : 'D', 'depot') }).bindTooltip(end ? 'Start' : 'Depot').addTo(m)
     if (end) L.marker(end, { icon: pin('E', 'depot') }).bindTooltip('Destination').addTo(m)
     ours.forEach((s, i) => L.marker(ll(s), { icon: pin(String(i + 1)) }).bindTooltip(text(`${i + 1}. ${s.name}: ${s.score} points`)).addTo(m))
     m.fitBounds(L.latLngBounds(line([...ours, ...base])).pad(0.08))
     return () => m.remove()
-  }, [depot, end, leads, ours, base])
+  }, [depot, end, leads, ours, base, road])
   return <div className="map" ref={el} role="img" aria-label="Street map of the route" />
 }
 

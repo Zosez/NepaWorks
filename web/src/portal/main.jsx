@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Component, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import 'leaflet/dist/leaflet.css'
 import '../index.css'
@@ -7,6 +7,16 @@ import { api, useAction, Loading } from './ui.jsx'
 import Admin from './Admin.jsx'
 import Rep from './Rep.jsx'
 import Profile from './Profile.jsx'
+
+// If a page part fails to display, offer a way back instead of a blank screen.
+class Safe extends Component {
+  state = { failed: false }
+  static getDerivedStateFromError() { return { failed: true } }
+  render() {
+    if (!this.state.failed) return this.props.children
+    return <main><section className="card"><h1>This page could not be shown</h1><p>Your saved data is safe.</p><button className="primary" onClick={() => location.reload()}>Reload page</button></section></main>
+  }
+}
 
 function Welcome({ done, ended }) {
   const [signup, setSignup] = useState(false)
@@ -41,4 +51,4 @@ function Portal() {
       {profile ? <Profile changed={load} /> : me.role === 'admin' ? <Admin /> : <Rep />}</main>
   )
 }
-createRoot(document.getElementById('root')).render(<Portal />)
+createRoot(document.getElementById('root')).render(<Safe><Portal /></Safe>)

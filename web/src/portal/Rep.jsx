@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { StreetMap } from '../Map.jsx'
 import { toClock } from '../lib/solver.js'
 import { api, useAction, useLoad, Priority, PriorityPick, Remarks, Loading } from './ui.jsx'
@@ -15,6 +15,14 @@ export default function Rep() {
   // Polling returns new objects each time; keep the map still unless the stops really changed.
   const mapKey = JSON.stringify(day?.route && [day.route.from, day.route.to, day.leads.map((l) => [l.id, l.lat, l.lon, l.name, l.score])])
   const map = useMemo(() => { const m = JSON.parse(mapKey || 'null'); return m && { from: m[0], to: m[1], stops: m[2].map(([id, lat, lon, name, score]) => ({ id, lat, lon, name, score })) } }, [mapKey])
+  const [road, setRoad] = useState(null) // { key, km, line }
+  useEffect(() => {
+    if (!map?.stops.length) return
+    let on = true
+    api('GET', '/my/road').then((r) => on && setRoad({ ...r, key: mapKey }), () => {})
+    return () => { on = false }
+  }, [map, mapKey])
+  const byRoad = road && road.key === mapKey && road.line ? road : null
   if (!day || !places.data) return <Loading error={error || places.error} />
 
   const r = day.route, active = day.leads.filter((l) => l.status === 'active'), done = day.leads.length - active.length, next = active[0]
@@ -37,7 +45,7 @@ export default function Rep() {
           {r.status === 'no_leads' && <div className="notice err" role="alert" style={{ margin: '12px 0 0' }}>No leads are available on this route, even after searching again. Your admin has been told. Try another route.</div>}
           {day.leads.length > 0 && <>
             <div className="progress" role="progressbar" aria-label="Visits done" aria-valuenow={done} aria-valuemin="0" aria-valuemax={day.leads.length}><div style={{ width: `${(done / day.leads.length) * 100}%` }} /></div>
-            <p className="soft" style={{ margin: '8px 0 0' }}>{done} of {day.leads.length} visits done. {active.length} active {active.length === 1 ? 'lead' : 'leads'} (most allowed: {day.limit}). Planned finish {toClock(r.returnAt)}, {r.km.toFixed(1)} km.</p></>}
+            <p className="soft" style={{ margin: '8px 0 0' }}>{done} of {day.leads.length} visits done. {active.length} active {active.length === 1 ? 'lead' : 'leads'} (most allowed: {day.limit}). Planned finish {toClock(r.returnAt)}, {byRoad ? `${byRoad.km.toFixed(1)} km by road` : `about ${r.km.toFixed(1)} km`}.</p></>}
           {r.problems.length > 0 && <p className="bad" style={{ margin: '8px 0 0' }}>This day is tight. You may not reach every hotel before it closes or be done by 17:00.</p>}
         </section>
         {next && <section className="card next"><span className="soft">Next visit, planned for {toClock(next.begin)}</span>
@@ -60,7 +68,7 @@ export default function Rep() {
               </div>}
             </li>)}
           </ol></section>
-          <section className="card sticky"><StreetMap depot={map.from} end={map.to} ours={map.stops} /><p className="small soft" style={{ margin: '8px 0 0' }}>S is your start and E is your destination. Lines show visit order, not roads.</p></section>
+          <section className="card sticky"><StreetMap depot={map.from} end={map.to} ours={map.stops} road={byRoad?.line} /><p className="small soft" style={{ margin: '8px 0 0' }}>S is your start and E is your destination. {byRoad ? 'The line follows real roads. Planned times are estimates.' : 'Lines show visit order, not roads.'}</p></section>
         </div>}
       </>}
     </>

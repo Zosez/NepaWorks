@@ -27,42 +27,45 @@ PASS | Hotels, morning: shortcut method matches the proof (points, km) | expecte
 PASS | Hotels, full day: reaches the highest possible points | expected 98 | got 98
 PASS | Hotels, full day: feasible with no repeats | expected true, 12 | got true, 12
 28 of 28 passed
-full day | normal | with room for delays | 98 pts | 12 visits | 28.9 km | back 15:31 | works 88% | margin 60 min, 522 ms
+full day | normal | with room for delays | 98 pts | 12 visits | 28.9 km | back 15:31 | works 88% | margin 60 min, 334 ms
 full day | normal | most points | 98 pts | 12 visits | 24.9 km | back 15:49 | works 7% | 
 full day | normal | nearest first | 62 pts | 12 visits | 17.0 km | back 14:33 | works 100% | 
-full day | busy | with room for delays | 94 pts | 12 visits | 20.5 km | back 15:34 | works 84% | margin 60 min, 509 ms
+full day | busy | with room for delays | 94 pts | 12 visits | 20.5 km | back 15:34 | works 84% | margin 60 min, 325 ms
 full day | busy | most points | 98 pts | 12 visits | 26.5 km | back 17:00 | works 0% | 
 full day | busy | nearest first | 62 pts | 12 visits | 17.0 km | back 15:10 | works 100% | 
-full day | jam | with room for delays | 88 pts | 12 visits | 11.3 km | back 15:15 | works 100% | margin 45 min, 591 ms
+full day | jam | with room for delays | 88 pts | 12 visits | 11.3 km | back 15:15 | works 100% | margin 45 min, 378 ms
 full day | jam | most points | 92 pts | 12 visits | 17.3 km | back 16:27 | works 4% | 
 full day | jam | nearest first | 62 pts | 12 visits | 17.0 km | back 16:24 | works 4% | 
-morning | normal | with room for delays | 39 pts | 5 visits | 8.8 km | back 11:24 | works 96% | margin 30 min, 126 ms
+morning | normal | with room for delays | 39 pts | 5 visits | 8.8 km | back 11:24 | works 96% | margin 30 min, 82 ms
 morning | normal | most points | 41 pts | 5 visits | 12.8 km | back 11:44 | works 19% | 
 morning | normal | nearest first | 22 pts | 5 visits | 4.8 km | back 11:12 | works 100% | 
-morning | busy | with room for delays | 32 pts | 4 visits | 8.7 km | back 11:25 | works 82% | margin 30 min, 1244 ms
+morning | busy | with room for delays | 32 pts | 4 visits | 8.7 km | back 11:25 | works 82% | margin 30 min, 835 ms
 morning | busy | most points | 39 pts | 5 visits | 8.6 km | back 11:55 | works 7% | 
 morning | busy | nearest first | 22 pts | 5 visits | 4.8 km | back 11:18 | works 100% | 
-morning | jam | with room for delays | 20 pts | 4 visits | 4.5 km | back 11:14 | works 99% | margin 45 min, 1160 ms
+morning | jam | with room for delays | 20 pts | 4 visits | 4.5 km | back 11:14 | works 99% | margin 45 min, 727 ms
 morning | jam | most points | 31 pts | 4 visits | 8.1 km | back 11:57 | works 1% | 
 morning | jam | nearest first | 22 pts | 5 visits | 4.8 km | back 11:38 | works 45% | 
 
 SERVER TESTS (npm test)
-✔ login: wrong password fails, cookie is protected, guessing is limited (677.6743ms)
-✔ every admin address refuses visitors and representatives (134.4061ms)
-✔ leads appear only after a route is confirmed, at most 8, and never shared (334.4252ms)
-✔ remarks and priority: rep adds, admin edits, both persist; default is Low (242.2768ms)
-✔ manual assignment: limit of 8, moving a lead, waiting for a route (289.5799ms)
-✔ no leads on the route: scrapes again, then alerts the admin, and recovers when leads appear (195.4762ms)
-✔ finishing a visit frees a slot but keeps the lead with the rep (148.0097ms)
-✔ deleted leads stay deleted after scraping; a disabled rep is logged out and loses leads (201.344ms)
-✔ signup: only ever creates a rep, logs in, and rejects bad input (271.2549ms)
-✔ profile: edit details and change password; other devices are logged out (631.9917ms)
-✔ rep changes priority and undoes a result, on own leads only (254.5082ms)
-✔ unavailable rep keeps leads but gets no new ones (232.8761ms)
-✔ starter admin: created once, and a changed password is never reset (97.5762ms)
-✔ schedule: checks input and works out the next run (96.5547ms)
-✔ the database itself refuses a 9th lead and a second owner (15.6709ms)
-✔ race: 6 separate processes confirm the same route at the same moment (1597.9533ms)
-✔ stop order matches a full brute force; corridor distance is right (1.2943ms)
-ℹ pass 17
+✔ login: wrong password fails, cookie is protected, guessing is limited (604.4335ms)
+✔ every admin address refuses visitors and representatives (110.6726ms)
+✔ leads appear only after a route is confirmed, at most 8, and never shared (331.5996ms)
+✔ remarks and priority: rep adds, admin edits, both persist; default is Low (240.0829ms)
+✔ manual assignment: limit of 8, moving a lead, waiting for a route (276.4566ms)
+✔ no leads on the route: scrapes again, then alerts the admin, and recovers when leads appear (192.3914ms)
+✔ finishing a visit frees a slot but keeps the lead with the rep (165.7551ms)
+✔ deleted leads stay deleted after scraping; a disabled rep is logged out and loses leads (203.805ms)
+✔ signup: only ever creates a rep, logs in, and rejects bad input (347.4608ms)
+✔ profile: edit details and change password; other devices are logged out (666.3166ms)
+✔ rep changes priority and undoes a result, on own leads only (286.7697ms)
+✔ unavailable rep keeps leads but gets no new ones (212.1105ms)
+✔ starter admin: created once, and a changed password is never reset (96.4286ms)
+✔ malformed addresses and origins get an error and do not stop the server (4.7152ms)
+✔ road line: saved after the first request, and the page still works when the road service is down (111.3914ms)
+✔ schedule: a due run starts by itself, once, and sets the next time (129.119ms)
+✔ schedule: checks input and works out the next run (98.2781ms)
+✔ the database itself refuses a 9th lead and a second owner (17.2397ms)
+✔ race: 6 separate processes confirm the same route at the same moment (1595.1077ms)
+✔ stop order matches a full brute force; corridor distance is right (1.2691ms)
+ℹ pass 20
 ℹ fail 0

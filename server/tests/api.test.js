@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
+import net from 'node:net'
 import { spawn } from 'node:child_process'
 import { openDb, importLeads, tx } from '../db.js'
 import { createApp } from '../app.js'
@@ -16,7 +17,7 @@ const mk = (i, location, x, y, extra = {}) => ({ source: `t/${location}/${i}`, n
 const group = (name, n, x, y) => Array.from({ length: n }, (_, i) => mk(i, name, x + (i % 5) / 50, y + Math.floor(i / 5) / 50))
 const LEADS = [...group('Alpha', 20, 0, 0), ...group('Beta', 3, 10, 10), ...group('Gamma', 1, 30, 30)]
 
-let dir, db, base, app, extra = [], ids = {}
+let dir, db, base, app, extra = [], ids = {}, roadCalls = 0, roadsUp = true
 const hash = await hashPassword(PW)
 const addUser = (d, un, role) => tx(d, () => {
   const id = Number(d.prepare('INSERT INTO users (name, username, password_hash, role, created_at) VALUES (?, ?, ?, ?, 1)').run(un, un, hash, role).lastInsertRowid)
@@ -40,7 +41,7 @@ before(async () => {
   db = openDb(path.join(dir, 'a.db'))
   importLeads(db, LEADS)
   for (const [u, r] of [['boss', 'admin'], ['r1', 'rep'], ['r2', 'rep'], ['r3', 'rep'], ['r4', 'rep'], ['r5', 'rep']]) ids[u] = addUser(db, u, r)
-  app = createApp(db, { fetchLeads: async () => [...LEADS, ...extra] })
+  app = createApp(db, { fetchLeads: async () => [...LEADS, ...extra], fetchRoad: async (pts) => { roadCalls++; if (!roadsUp) throw new Error('offline'); return { km: 5.5, line: pts } } })
   await new Promise((r) => app.server.listen(0, '127.0.0.1', r))
   base = `http://127.0.0.1:${app.server.address().port}`
 })
@@ -202,6 +203,38 @@ test('starter admin: created once, and a changed password is never reset', async
   await ensureAdmin(d)
   assert.deepEqual(d.prepare('SELECT password_hash h FROM users').all().map((r) => r.h), ['mine'])
   d.close()
+})
+
+test('malformed addresses and origins get an error and do not stop the server', async () => {
+  const raw = (line, extra = '') => new Promise((ok) => {
+    const s = net.connect(app.server.address().port, '127.0.0.1', () => s.write(`${line} HTTP/1.1\r\nHost: x\r\nConnection: close\r\n${extra}\r\n`))
+    let d = ''
+    s.on('data', (c) => { d += c }); s.on('close', () => ok(d.slice(9, 12))); s.setTimeout(1500, () => s.destroy())
+  })
+  assert.equal(await raw('GET //'), '400')
+  assert.equal(await raw('POST /api/logout', 'Origin: null\r\nContent-Type: application/json\r\nContent-Length: 2\r\n'), '403')
+  assert.equal((await client()('GET', '/api/me')).status, 401)
+})
+
+test('road line: saved after the first request, and the page still works when the road service is down', async () => {
+  const rep = await login('r2')
+  const a = (await rep('GET', '/api/my/road')).body
+  await rep('GET', '/api/my/road')
+  assert.deepEqual([a.km, roadCalls], [5.5, 1])
+  roadsUp = false
+  await rep('POST', '/api/my/route', { start: 'Alpha', destination: 'Alpha' })
+  assert.deepEqual((await rep('GET', '/api/my/road')).body, { km: null, line: null })
+})
+
+test('schedule: a due run starts by itself, once, and sets the next time', async () => {
+  const count = () => db.prepare("SELECT COUNT(*) n FROM scrape_runs WHERE reason = 'Schedule' AND status = 'ok'").get().n
+  db.prepare("UPDATE scrape_schedule SET enabled = 0, time = '03:00', every_days = 1, next_run_at = 1").run()
+  app.scraper.tick(); await new Promise((r) => setTimeout(r, 50))
+  assert.equal(count(), 0) // off means off
+  db.prepare('UPDATE scrape_schedule SET enabled = 1').run()
+  app.scraper.tick(); app.scraper.tick(); await new Promise((r) => setTimeout(r, 50))
+  assert.equal(count(), 1)
+  assert.ok(db.prepare('SELECT next_run_at t FROM scrape_schedule').get().t > Date.now())
 })
 
 test('schedule: checks input and works out the next run', async () => {

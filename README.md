@@ -19,6 +19,7 @@ npm test         # server tests: access rules, 8-lead limit, race conditions
 
 How leads are given out: a lead qualifies if it is within 1 km of the straight line from start to destination.
 Qualifying leads are taken by High priority first, then score, then closeness, up to 8.
+The rep's map draws real roads from the public OSRM server when it is online, and straight lines when it is not. Planned times use the brief's grid rule.
 Database rules allow one owner per lead and eight slots per rep, and each assignment runs in one locked transaction.
 
 ## Rebuild it

@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --mode portal",
     "lint": "oxlint",
     "preview": "vite preview",
-    "test": "node tests/run.mjs"
+    "test": "node tests/run.mjs",
+    "compare": "node tests/compare.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

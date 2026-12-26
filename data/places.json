@@ -1,0 +1,1327 @@
+[
+ {
+  "name": "Gyaneshwar",
+  "lat": 27.7100219,
+  "lon": 85.3321294
+ },
+ {
+  "name": "Kalimati",
+  "lat": 27.6984868,
+  "lon": 85.2996154
+ },
+ {
+  "name": "Arun Thapa Murti Chowk",
+  "lat": 27.6808698,
+  "lon": 85.3103128
+ },
+ {
+  "name": "Narayan Chaur",
+  "lat": 27.714709,
+  "lon": 85.3255164
+ },
+ {
+  "name": "Chabahil",
+  "lat": 27.7171756,
+  "lon": 85.346661
+ },
+ {
+  "name": "Pyaphal",
+  "lat": 27.7052413,
+  "lon": 85.3056824
+ },
+ {
+  "name": "Thamel",
+  "lat": 27.7166578,
+  "lon": 85.3127015
+ },
+ {
+  "name": "Sinamangal",
+  "lat": 27.6991844,
+  "lon": 85.3504227
+ },
+ {
+  "name": "Koteshwar",
+  "lat": 27.6768078,
+  "lon": 85.3459058
+ },
+ {
+  "name": "Maitri Nagar",
+  "lat": 27.6866562,
+  "lon": 85.2760735
+ },
+ {
+  "name": "Lazimpat",
+  "lat": 27.7215082,
+  "lon": 85.3207646
+ },
+ {
+  "name": "Baluwatar",
+  "lat": 27.7246028,
+  "lon": 85.3310167
+ },
+ {
+  "name": "Panipokhari",
+  "lat": 27.7292515,
+  "lon": 85.3247457
+ },
+ {
+  "name": "Maitidevi",
+  "lat": 27.7051196,
+  "lon": 85.3335568
+ },
+ {
+  "name": "Naya Baneshwar",
+  "lat": 27.6926211,
+  "lon": 85.3380718
+ },
+ {
+  "name": "Dillibazar",
+  "lat": 27.7071738,
+  "lon": 85.3281879
+ },
+ {
+  "name": "Makkhan",
+  "lat": 27.7055539,
+  "lon": 85.3088251
+ },
+ {
+  "name": "Tripureshwar",
+  "lat": 27.6937973,
+  "lon": 85.3141143
+ },
+ {
+  "name": "Jadibuti",
+  "lat": 27.6753786,
+  "lon": 85.3515761
+ },
+ {
+  "name": "Dhuncho Pakha",
+  "lat": 27.689791,
+  "lon": 85.3820928
+ },
+ {
+  "name": "Tersatar",
+  "lat": 27.6754653,
+  "lon": 85.3655305
+ },
+ {
+  "name": "Narayan Tole",
+  "lat": 27.7378455,
+  "lon": 85.3329452
+ },
+ {
+  "name": "Gairi Gaun",
+  "lat": 27.6891203,
+  "lon": 85.3502435
+ },
+ {
+  "name": "Subidhanagar",
+  "lat": 27.6851197,
+  "lon": 85.345479
+ },
+ {
+  "name": "Basuki Nagar",
+  "lat": 27.681158,
+  "lon": 85.347148
+ },
+ {
+  "name": "Mahadevasthan",
+  "lat": 27.6800361,
+  "lon": 85.3444723
+ },
+ {
+  "name": "Suruchi Tol",
+  "lat": 27.6874125,
+  "lon": 85.3364264
+ },
+ {
+  "name": "Minbhawan",
+  "lat": 27.6852473,
+  "lon": 85.3380108
+ },
+ {
+  "name": "Buddhnagar",
+  "lat": 27.6865841,
+  "lon": 85.3309445
+ },
+ {
+  "name": "Narayan Gopal Chowk",
+  "lat": 27.7400899,
+  "lon": 85.3371298
+ },
+ {
+  "name": "Baneshwar",
+  "lat": 27.697957,
+  "lon": 85.3385117
+ },
+ {
+  "name": "Kharel Tol",
+  "lat": 27.7205247,
+  "lon": 85.3231405
+ },
+ {
+  "name": "Kholagaal",
+  "lat": 27.7181537,
+  "lon": 85.3237288
+ },
+ {
+  "name": "Bhrikuti Tole",
+  "lat": 27.717911,
+  "lon": 85.3290747
+ },
+ {
+  "name": "Jor Pipal",
+  "lat": 27.7200971,
+  "lon": 85.3290866
+ },
+ {
+  "name": "Khursanitaar",
+  "lat": 27.7242201,
+  "lon": 85.3262604
+ },
+ {
+  "name": "Nil Sarsaswati",
+  "lat": 27.7201235,
+  "lon": 85.3263252
+ },
+ {
+  "name": "Gangahiti",
+  "lat": 27.7201081,
+  "lon": 85.3433292
+ },
+ {
+  "name": "Gongabu",
+  "lat": 27.7428978,
+  "lon": 85.3201753
+ },
+ {
+  "name": "Samakhushi",
+  "lat": 27.7286342,
+  "lon": 85.3164015
+ },
+ {
+  "name": "Lokanthali",
+  "lat": 27.6741962,
+  "lon": 85.3592216
+ },
+ {
+  "name": "Chobhar",
+  "lat": 27.6660412,
+  "lon": 85.2912665
+ },
+ {
+  "name": "Maru",
+  "lat": 27.7047753,
+  "lon": 85.3033247
+ },
+ {
+  "name": "Ma-han-bow",
+  "lat": 27.6691771,
+  "lon": 85.2771813
+ },
+ {
+  "name": "Yaw-cho",
+  "lat": 27.6633054,
+  "lon": 85.2720281
+ },
+ {
+  "name": "Machhapokhari",
+  "lat": 27.7357491,
+  "lon": 85.3046243
+ },
+ {
+  "name": "Balaju",
+  "lat": 27.7309464,
+  "lon": 85.2980817
+ },
+ {
+  "name": "Basundhara",
+  "lat": 27.7422381,
+  "lon": 85.3326175
+ },
+ {
+  "name": "Chappal Karkhana",
+  "lat": 27.7349193,
+  "lon": 85.3424002
+ },
+ {
+  "name": "Maharajganj",
+  "lat": 27.7330791,
+  "lon": 85.3288072
+ },
+ {
+  "name": "Bhatbhateni",
+  "lat": 27.7192364,
+  "lon": 85.3311727
+ },
+ {
+  "name": "Bishalnagar",
+  "lat": 27.7217784,
+  "lon": 85.335557
+ },
+ {
+  "name": "Nayabazar",
+  "lat": 27.7216053,
+  "lon": 85.3075423
+ },
+ {
+  "name": "Shrijanshil Tol",
+  "lat": 27.746998,
+  "lon": 85.3363626
+ },
+ {
+  "name": "Pancha Kumari",
+  "lat": 27.729211,
+  "lon": 85.353516
+ },
+ {
+  "name": "Buddha Chowk",
+  "lat": 27.7331864,
+  "lon": 85.284037
+ },
+ {
+  "name": "Mahankal",
+  "lat": 27.7361203,
+  "lon": 85.3473916
+ },
+ {
+  "name": "Balkhu",
+  "lat": 27.6859579,
+  "lon": 85.2952622
+ },
+ {
+  "name": "Banasthali",
+  "lat": 27.7249402,
+  "lon": 85.2977635
+ },
+ {
+  "name": "Ekantakuna",
+  "lat": 27.6680816,
+  "lon": 85.3094045
+ },
+ {
+  "name": "Kalanki",
+  "lat": 27.6956114,
+  "lon": 85.2796064
+ },
+ {
+  "name": "Sitapaila",
+  "lat": 27.7117082,
+  "lon": 85.2769017
+ },
+ {
+  "name": "Swayambhu",
+  "lat": 27.7158058,
+  "lon": 85.2909591
+ },
+ {
+  "name": "Guita",
+  "lat": 27.6712686,
+  "lon": 85.3323129
+ },
+ {
+  "name": "Bhola Dhoka",
+  "lat": 27.673132,
+  "lon": 85.3325859
+ },
+ {
+  "name": "Jawalakhel",
+  "lat": 27.6724402,
+  "lon": 85.3133757
+ },
+ {
+  "name": "Kalimati",
+  "lat": 27.7009137,
+  "lon": 85.2926558
+ },
+ {
+  "name": "Kuleshwar",
+  "lat": 27.6916149,
+  "lon": 85.293885
+ },
+ {
+  "name": "Patan Durbar Square",
+  "lat": 27.6733988,
+  "lon": 85.3250562
+ },
+ {
+  "name": "Tilganga",
+  "lat": 27.7045166,
+  "lon": 85.3510011
+ },
+ {
+  "name": "Kaushaltar",
+  "lat": 27.674449,
+  "lon": 85.3651364
+ },
+ {
+  "name": "Balkot",
+  "lat": 27.6689044,
+  "lon": 85.3603939
+ },
+ {
+  "name": "Dharmeshwar",
+  "lat": 27.6667955,
+  "lon": 85.3595247
+ },
+ {
+  "name": "Sano Thimi",
+  "lat": 27.6828107,
+  "lon": 85.3710249
+ },
+ {
+  "name": "Chhauni",
+  "lat": 27.7091335,
+  "lon": 85.2903316
+ },
+ {
+  "name": "Baniyatar",
+  "lat": 27.7483836,
+  "lon": 85.3184514
+ },
+ {
+  "name": "Gonggabu",
+  "lat": 27.747585,
+  "lon": 85.3175708
+ },
+ {
+  "name": "Chakupat",
+  "lat": 27.6808314,
+  "lon": 85.3261012
+ },
+ {
+  "name": "Dhobighat",
+  "lat": 27.6716979,
+  "lon": 85.3054817
+ },
+ {
+  "name": "Imadol",
+  "lat": 27.666822,
+  "lon": 85.344299
+ },
+ {
+  "name": "Jhamsikhel",
+  "lat": 27.6823549,
+  "lon": 85.3029078
+ },
+ {
+  "name": "Kupondole",
+  "lat": 27.6853612,
+  "lon": 85.3184277
+ },
+ {
+  "name": "Itapukhu",
+  "lat": 27.6718043,
+  "lon": 85.3228124
+ },
+ {
+  "name": "Kusunti",
+  "lat": 27.6631117,
+  "lon": 85.3152846
+ },
+ {
+  "name": "Nakhu Bajar",
+  "lat": 27.6629416,
+  "lon": 85.3060869
+ },
+ {
+  "name": "Nakhu",
+  "lat": 27.6640904,
+  "lon": 85.3070119
+ },
+ {
+  "name": "Phildol",
+  "lat": 27.6654375,
+  "lon": 85.3555475
+ },
+ {
+  "name": "Sanepa",
+  "lat": 27.6845402,
+  "lon": 85.3065924
+ },
+ {
+  "name": "Thaina",
+  "lat": 27.6702094,
+  "lon": 85.3251531
+ },
+ {
+  "name": "Naya Nagar",
+  "lat": 27.6632723,
+  "lon": 85.3096923
+ },
+ {
+  "name": "Ichangu Narayan",
+  "lat": 27.7270092,
+  "lon": 85.2856134
+ },
+ {
+  "name": "Tenzing Chok",
+  "lat": 27.7285804,
+  "lon": 85.3590302
+ },
+ {
+  "name": "dhungedhara",
+  "lat": 27.6919652,
+  "lon": 85.3864319
+ },
+ {
+  "name": "Chamati",
+  "lat": 27.7174437,
+  "lon": 85.298483
+ },
+ {
+  "name": "Paneku Tol",
+  "lat": 27.7091262,
+  "lon": 85.3393597
+ },
+ {
+  "name": "Panna Hiti",
+  "lat": 27.7137465,
+  "lon": 85.3401373
+ },
+ {
+  "name": "Bulbulley",
+  "lat": 27.7165687,
+  "lon": 85.3416256
+ },
+ {
+  "name": "Gopi Krishna Nagar",
+  "lat": 27.7224144,
+  "lon": 85.3470429
+ },
+ {
+  "name": "Kumarigal",
+  "lat": 27.715312,
+  "lon": 85.3521565
+ },
+ {
+  "name": "Maiju Bahal",
+  "lat": 27.7162007,
+  "lon": 85.351292
+ },
+ {
+  "name": "Nagaon",
+  "lat": 27.6730286,
+  "lon": 85.2756915
+ },
+ {
+  "name": "Panga",
+  "lat": 27.6695577,
+  "lon": 85.2775613
+ },
+ {
+  "name": "Nhaikantalla",
+  "lat": 27.7080156,
+  "lon": 85.3109746
+ },
+ {
+  "name": "Bhotahity",
+  "lat": 27.7072511,
+  "lon": 85.3132101
+ },
+ {
+  "name": "Kamalakshi",
+  "lat": 27.7080252,
+  "lon": 85.3126889
+ },
+ {
+  "name": "Mu-dwa-kha",
+  "lat": 27.6750583,
+  "lon": 85.2805086
+ },
+ {
+  "name": "Jo-si-na-ni",
+  "lat": 27.6763641,
+  "lon": 85.2784507
+ },
+ {
+  "name": "Sin-dwah",
+  "lat": 27.6767026,
+  "lon": 85.2786357
+ },
+ {
+  "name": "Sah-na-ni",
+  "lat": 27.6767822,
+  "lon": 85.2788262
+ },
+ {
+  "name": "Dhwa-kha-si",
+  "lat": 27.6767299,
+  "lon": 85.2794203
+ },
+ {
+  "name": "Chu-ka-cha",
+  "lat": 27.6803288,
+  "lon": 85.2749719
+ },
+ {
+  "name": "Gah-chhen",
+  "lat": 27.680791,
+  "lon": 85.2745018
+ },
+ {
+  "name": "Kha-la-kya-ba",
+  "lat": 27.6812026,
+  "lon": 85.2730556
+ },
+ {
+  "name": "La-kha-tan",
+  "lat": 27.6799941,
+  "lon": 85.2752628
+ },
+ {
+  "name": "Ba-dey-gah",
+  "lat": 27.6758513,
+  "lon": 85.2774312
+ },
+ {
+  "name": "Jhwah-cha",
+  "lat": 27.6784749,
+  "lon": 85.2753969
+ },
+ {
+  "name": "Pa-li-phah",
+  "lat": 27.6783759,
+  "lon": 85.2754548
+ },
+ {
+  "name": "Lwa-han-dyah-gah",
+  "lat": 27.6779622,
+  "lon": 85.2776547
+ },
+ {
+  "name": "Ma-ta-kwa",
+  "lat": 27.6791857,
+  "lon": 85.2753956
+ },
+ {
+  "name": "Than-ba-hah",
+  "lat": 27.6791255,
+  "lon": 85.2744847
+ },
+ {
+  "name": "Yan-gah-cha",
+  "lat": 27.6774693,
+  "lon": 85.2775543
+ },
+ {
+  "name": "Sa-tah-kwa",
+  "lat": 27.6791502,
+  "lon": 85.2759589
+ },
+ {
+  "name": "Chi thu Dhokha",
+  "lat": 27.678384,
+  "lon": 85.278058
+ },
+ {
+  "name": "Chi-ba-hah",
+  "lat": 27.6788725,
+  "lon": 85.2773724
+ },
+ {
+  "name": "Dwa-pah-cha",
+  "lat": 27.6800454,
+  "lon": 85.2754724
+ },
+ {
+  "name": "Gah-cha",
+  "lat": 27.680366,
+  "lon": 85.274942
+ },
+ {
+  "name": "I-ta-chhen",
+  "lat": 27.6791664,
+  "lon": 85.2767899
+ },
+ {
+  "name": "Pya-gah-than",
+  "lat": 27.6799473,
+  "lon": 85.2751236
+ },
+ {
+  "name": "Sa-lin-chhn",
+  "lat": 27.6797344,
+  "lon": 85.2759628
+ },
+ {
+  "name": "Sa-ma-la",
+  "lat": 27.6797131,
+  "lon": 85.2735158
+ },
+ {
+  "name": "Ta-ja-pha",
+  "lat": 27.6763681,
+  "lon": 85.278201
+ },
+ {
+  "name": "Tha-tu-jhwah",
+  "lat": 27.676425,
+  "lon": 85.2778227
+ },
+ {
+  "name": "Ku-si-cha",
+  "lat": 27.6771025,
+  "lon": 85.277277
+ },
+ {
+  "name": "Ma-tan-chhen",
+  "lat": 27.6772246,
+  "lon": 85.2772121
+ },
+ {
+  "name": "Ma-na-twa",
+  "lat": 27.6775078,
+  "lon": 85.2774087
+ },
+ {
+  "name": "Ba-ku-na-ni",
+  "lat": 27.6784431,
+  "lon": 85.2767008
+ },
+ {
+  "name": "Gu-ta-pau",
+  "lat": 27.678182,
+  "lon": 85.2770772
+ },
+ {
+  "name": "Dey-pu-khu-si",
+  "lat": 27.6789645,
+  "lon": 85.2762663
+ },
+ {
+  "name": "Gu-na",
+  "lat": 27.6792205,
+  "lon": 85.2763741
+ },
+ {
+  "name": "Lay-ku",
+  "lat": 27.6793818,
+  "lon": 85.2751834
+ },
+ {
+  "name": "Sin-da-bu",
+  "lat": 27.6798528,
+  "lon": 85.2749925
+ },
+ {
+  "name": "Da-bu-jhwah",
+  "lat": 27.6798681,
+  "lon": 85.2750829
+ },
+ {
+  "name": "Dhobi chaur",
+  "lat": 27.7190608,
+  "lon": 85.3223757
+ },
+ {
+  "name": "Kailash Chok",
+  "lat": 27.7185834,
+  "lon": 85.3210988
+ },
+ {
+  "name": "Milijuli Tol",
+  "lat": 27.7391564,
+  "lon": 85.3418997
+ },
+ {
+  "name": "Chundevi",
+  "lat": 27.7353035,
+  "lon": 85.3377673
+ },
+ {
+  "name": "Ganesh Basti",
+  "lat": 27.7381263,
+  "lon": 85.3382525
+ },
+ {
+  "name": "Tusal",
+  "lat": 27.7342336,
+  "lon": 85.3345657
+ },
+ {
+  "name": "Ananda Nagar",
+  "lat": 27.7273613,
+  "lon": 85.3475653
+ },
+ {
+  "name": "Dathu Tol",
+  "lat": 27.7166327,
+  "lon": 85.3362104
+ },
+ {
+  "name": "Sano Gaucharan",
+  "lat": 27.7133784,
+  "lon": 85.3338616
+ },
+ {
+  "name": "Baudha",
+  "lat": 27.7205626,
+  "lon": 85.3617188
+ },
+ {
+  "name": "Chuchepati",
+  "lat": 27.7195468,
+  "lon": 85.3509806
+ },
+ {
+  "name": "Dhara Tole",
+  "lat": 27.7220002,
+  "lon": 85.3598994
+ },
+ {
+  "name": "Pani Tanki",
+  "lat": 27.7225087,
+  "lon": 85.3547899
+ },
+ {
+  "name": "Di-khyah",
+  "lat": 27.6691198,
+  "lon": 85.276714
+ },
+ {
+  "name": "Khi-pa-ku",
+  "lat": 27.6693535,
+  "lon": 85.2762535
+ },
+ {
+  "name": "Kirtipur",
+  "lat": 27.676664,
+  "lon": 85.2782438
+ },
+ {
+  "name": "Amalsi",
+  "lat": 27.6747602,
+  "lon": 85.2793567
+ },
+ {
+  "name": "Itagol",
+  "lat": 27.6676718,
+  "lon": 85.2847581
+ },
+ {
+  "name": "Samocha",
+  "lat": 27.66845,
+  "lon": 85.2808307
+ },
+ {
+  "name": "Sundar Bazar",
+  "lat": 27.6714343,
+  "lon": 85.2792441
+ },
+ {
+  "name": "Shalik",
+  "lat": 27.670026,
+  "lon": 85.2812684
+ },
+ {
+  "name": "Pa-li-phah-dhwa-kha",
+  "lat": 27.6779535,
+  "lon": 85.2752044
+ },
+ {
+  "name": "Khahsi bazar",
+  "lat": 27.6773007,
+  "lon": 85.2754051
+ },
+ {
+  "name": "Sa-gah",
+  "lat": 27.6785654,
+  "lon": 85.2732432
+ },
+ {
+  "name": "Namkhwa",
+  "lat": 27.671252,
+  "lon": 85.2807513
+ },
+ {
+  "name": "Tun-Cha-Khya",
+  "lat": 27.6704022,
+  "lon": 85.2785691
+ },
+ {
+  "name": "Bhu-jin-da",
+  "lat": 27.6703287,
+  "lon": 85.2779934
+ },
+ {
+  "name": "Dhwa-Kha-Shi",
+  "lat": 27.6706365,
+  "lon": 85.2790373
+ },
+ {
+  "name": "Be-kwah-tan",
+  "lat": 27.6709043,
+  "lon": 85.2776622
+ },
+ {
+  "name": "Da-thal",
+  "lat": 27.6684982,
+  "lon": 85.2760841
+ },
+ {
+  "name": "Dhwa-kha-phah",
+  "lat": 27.6688586,
+  "lon": 85.2768241
+ },
+ {
+  "name": "Pa-chhin-Dwopa",
+  "lat": 27.6717797,
+  "lon": 85.2794389
+ },
+ {
+  "name": "Yaka-Chhen",
+  "lat": 27.6701233,
+  "lon": 85.2790247
+ },
+ {
+  "name": "Kha-la-ba",
+  "lat": 27.6727182,
+  "lon": 85.2749389
+ },
+ {
+  "name": "Dhwa-kha-si",
+  "lat": 27.6727646,
+  "lon": 85.2750159
+ },
+ {
+  "name": "Dey-na-ni",
+  "lat": 27.6731887,
+  "lon": 85.2755112
+ },
+ {
+  "name": "Khi-cha-kwo",
+  "lat": 27.6733579,
+  "lon": 85.2768049
+ },
+ {
+  "name": "La-chhi",
+  "lat": 27.6731378,
+  "lon": 85.2756646
+ },
+ {
+  "name": "Kwa-thu",
+  "lat": 27.6733545,
+  "lon": 85.2760435
+ },
+ {
+  "name": "Chha-pi-cha",
+  "lat": 27.6711976,
+  "lon": 85.2731245
+ },
+ {
+  "name": "San-la",
+  "lat": 27.6732679,
+  "lon": 85.2749331
+ },
+ {
+  "name": "Tun-Jhwah",
+  "lat": 27.6760518,
+  "lon": 85.2791912
+ },
+ {
+  "name": "Chi-lan-chwa",
+  "lat": 27.6767805,
+  "lon": 85.2782834
+ },
+ {
+  "name": "Mu-gah-chhen",
+  "lat": 27.6769764,
+  "lon": 85.2765301
+ },
+ {
+  "name": "Chwa-ga-la",
+  "lat": 27.677088,
+  "lon": 85.2768734
+ },
+ {
+  "name": "Hi-ti-gah",
+  "lat": 27.6779099,
+  "lon": 85.2753367
+ },
+ {
+  "name": "Jhwah-cha",
+  "lat": 27.6782698,
+  "lon": 85.2753867
+ },
+ {
+  "name": "Chhwa-sa",
+  "lat": 27.6781714,
+  "lon": 85.2764282
+ },
+ {
+  "name": "Si-dhwa-kha",
+  "lat": 27.67982,
+  "lon": 85.2730646
+ },
+ {
+  "name": "Na-ga-chwa",
+  "lat": 27.68,
+  "lon": 85.2732726
+ },
+ {
+  "name": "Da-na",
+  "lat": 27.6680162,
+  "lon": 85.2785475
+ },
+ {
+  "name": "Tinchuli",
+  "lat": 27.727273,
+  "lon": 85.3682897
+ },
+ {
+  "name": "Tokha",
+  "lat": 27.7455698,
+  "lon": 85.326434
+ },
+ {
+  "name": "Baghbazar",
+  "lat": 27.7057749,
+  "lon": 85.3192537
+ },
+ {
+  "name": "Kumaripati",
+  "lat": 27.6705227,
+  "lon": 85.3207195
+ },
+ {
+  "name": "Narayan Chok",
+  "lat": 27.7285086,
+  "lon": 85.351849
+ },
+ {
+  "name": "Rudramati Chowk",
+  "lat": 27.7329872,
+  "lon": 85.3513449
+ },
+ {
+  "name": "Dhaugal Bazar",
+  "lat": 27.6745386,
+  "lon": 85.3235322
+ },
+ {
+  "name": "Ghattekulo",
+  "lat": 27.7023432,
+  "lon": 85.3312243
+ },
+ {
+  "name": "Hakha Tol",
+  "lat": 27.6713738,
+  "lon": 85.3262306
+ },
+ {
+  "name": "Deepjyoti",
+  "lat": 27.7382748,
+  "lon": 85.3097478
+ },
+ {
+  "name": "Loktantrik Chowk",
+  "lat": 27.7438382,
+  "lon": 85.3105723
+ },
+ {
+  "name": "Teku",
+  "lat": 27.6952374,
+  "lon": 85.3034044
+ },
+ {
+  "name": "Bakhundol",
+  "lat": 27.6894617,
+  "lon": 85.3100729
+ },
+ {
+  "name": "Kamalpokhari",
+  "lat": 27.7101558,
+  "lon": 85.3239957
+ },
+ {
+  "name": "Kimdol",
+  "lat": 27.712486,
+  "lon": 85.2875176
+ },
+ {
+  "name": "Mudkhu",
+  "lat": 27.7587699,
+  "lon": 85.2705237
+ },
+ {
+  "name": "Makalbari",
+  "lat": 27.7307781,
+  "lon": 85.3853349
+ },
+ {
+  "name": "Dhumbarahi",
+  "lat": 27.7250256,
+  "lon": 85.34074
+ },
+ {
+  "name": "Tengal",
+  "lat": 27.7097809,
+  "lon": 85.3067732
+ },
+ {
+  "name": "Ba-dey-gah-dhwa-kha",
+  "lat": 27.6755454,
+  "lon": 85.2769793
+ },
+ {
+  "name": "Namuna Chok",
+  "lat": 27.7205996,
+  "lon": 85.3871887
+ },
+ {
+  "name": "Dallu",
+  "lat": 27.7108961,
+  "lon": 85.2959955
+ },
+ {
+  "name": "Chochen",
+  "lat": 27.6743575,
+  "lon": 85.3270345
+ },
+ {
+  "name": "Basnetgaun",
+  "lat": 27.6741446,
+  "lon": 85.300342
+ },
+ {
+  "name": "Baluwakhani Chok",
+  "lat": 27.7432876,
+  "lon": 85.3554198
+ },
+ {
+  "name": "Aakashedhara",
+  "lat": 27.7353493,
+  "lon": 85.3551735
+ },
+ {
+  "name": "Panchakumari Chok",
+  "lat": 27.7337134,
+  "lon": 85.3528489
+ },
+ {
+  "name": "Shivapuri Chok",
+  "lat": 27.731109,
+  "lon": 85.3514756
+ },
+ {
+  "name": "Bibek Chok",
+  "lat": 27.7302935,
+  "lon": 85.3514233
+ },
+ {
+  "name": "Sat Talle Chok",
+  "lat": 27.7269292,
+  "lon": 85.3505114
+ },
+ {
+  "name": "Thapathali",
+  "lat": 27.6915948,
+  "lon": 85.3201449
+ },
+ {
+  "name": "Lainchaur",
+  "lat": 27.7194096,
+  "lon": 85.315162
+ },
+ {
+  "name": "Patan Dhoka",
+  "lat": 27.6779943,
+  "lon": 85.3223096
+ },
+ {
+  "name": "Madhyapur Thimi",
+  "lat": 27.6800062,
+  "lon": 85.3857303
+ },
+ {
+  "name": "Gokarneshwar",
+  "lat": 27.7262875,
+  "lon": 85.3759059
+ },
+ {
+  "name": "Bhimsensthan",
+  "lat": 27.7025131,
+  "lon": 85.304323
+ },
+ {
+  "name": "Danfe Tole",
+  "lat": 27.6752738,
+  "lon": 85.3695837
+ },
+ {
+  "name": "Inaya Tole",
+  "lat": 27.6779475,
+  "lon": 85.3856845
+ },
+ {
+  "name": "Balkumari",
+  "lat": 27.6742358,
+  "lon": 85.3862766
+ },
+ {
+  "name": "siwa tole",
+  "lat": 27.6777444,
+  "lon": 85.386689
+ },
+ {
+  "name": "Nigu Pukhu",
+  "lat": 27.6783691,
+  "lon": 85.3857958
+ },
+ {
+  "name": "Maru Tole",
+  "lat": 27.676432,
+  "lon": 85.3855853
+ },
+ {
+  "name": "Yama",
+  "lat": 27.6764594,
+  "lon": 85.3847578
+ },
+ {
+  "name": "Inaya Tole",
+  "lat": 27.6789082,
+  "lon": 85.3860587
+ },
+ {
+  "name": "Bhajangal",
+  "lat": 27.6718107,
+  "lon": 85.2849253
+ },
+ {
+  "name": "Bensigaun",
+  "lat": 27.7251963,
+  "lon": 85.3762445
+ },
+ {
+  "name": "Nayabasti",
+  "lat": 27.7171566,
+  "lon": 85.3699779
+ },
+ {
+  "name": "Araniko Basti",
+  "lat": 27.673041,
+  "lon": 85.3733254
+ },
+ {
+  "name": "Lachhi",
+  "lat": 27.6695194,
+  "lon": 85.2774988
+ },
+ {
+  "name": "Nayabazar",
+  "lat": 27.6762248,
+  "lon": 85.2808347
+ },
+ {
+  "name": "Nayabazar",
+  "lat": 27.6745349,
+  "lon": 85.2802426
+ },
+ {
+  "name": "Dev Dhoka",
+  "lat": 27.6816227,
+  "lon": 85.2731434
+ },
+ {
+  "name": "Pulchowk",
+  "lat": 27.6760817,
+  "lon": 85.3157065
+ },
+ {
+  "name": "Karki Gaon",
+  "lat": 27.6695923,
+  "lon": 85.2790045
+ },
+ {
+  "name": "Dhushi",
+  "lat": 27.668896,
+  "lon": 85.2783767
+ },
+ {
+  "name": "Basundhara Chauki",
+  "lat": 27.7380222,
+  "lon": 85.3252161
+ },
+ {
+  "name": "Hanuman Ghat",
+  "lat": 27.6730147,
+  "lon": 85.2801366
+ },
+ {
+  "name": "Gatthaghar",
+  "lat": 27.6739136,
+  "lon": 85.3739132
+ },
+ {
+  "name": "Magar Gaun",
+  "lat": 27.6878371,
+  "lon": 85.3748878
+ },
+ {
+  "name": "Purbeli Tol",
+  "lat": 27.6698335,
+  "lon": 85.3701894
+ },
+ {
+  "name": "dibya darshan tol",
+  "lat": 27.6720926,
+  "lon": 85.3729094
+ },
+ {
+  "name": "Sagbari",
+  "lat": 27.6714384,
+  "lon": 85.3687981
+ },
+ {
+  "name": "sachet marga tole",
+  "lat": 27.6750747,
+  "lon": 85.3623901
+ },
+ {
+  "name": "Babarmahal",
+  "lat": 27.6932347,
+  "lon": 85.3247236
+ },
+ {
+  "name": "Nirwachan Chowk",
+  "lat": 27.6727971,
+  "lon": 85.3564089
+ },
+ {
+  "name": "Nagdesh",
+  "lat": 27.6861262,
+  "lon": 85.3839411
+ },
+ {
+  "name": "Goldhunga",
+  "lat": 27.7511006,
+  "lon": 85.2946008
+ },
+ {
+  "name": "Singha Durbar",
+  "lat": 27.6971779,
+  "lon": 85.3247876
+ },
+ {
+  "name": "Kalikasthan",
+  "lat": 27.7028771,
+  "lon": 85.3262885
+ },
+ {
+  "name": "Basantapur Durbar",
+  "lat": 27.7044225,
+  "lon": 85.3075075
+ },
+ {
+  "name": "adarsha sagbari tole",
+  "lat": 27.6732911,
+  "lon": 85.3680983
+ },
+ {
+  "name": "Shree Colony",
+  "lat": 27.7139787,
+  "lon": 85.2735519
+ }
+]

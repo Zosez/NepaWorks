@@ -3,7 +3,7 @@
 Uses the scoring rules from the brief. No evidence means no points: we never guess a room count.
 Output: data/hotel_leads.csv and web/src/data/hotels.json
 """
-import csv, json, math, re
+import argparse, csv, json, math, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,7 +43,15 @@ def name_key(n):
 
 
 def main():
-    raw = json.loads((ROOT / "data/hotels_raw.json").read_text(encoding="utf-8"))
+    # With no options this behaves as before. The server passes its own files.
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--raw", type=Path, default=ROOT / "data/hotels_raw.json")
+    ap.add_argument("--csv", type=Path, default=ROOT / "data/hotel_leads.csv")
+    ap.add_argument("--json", type=Path, default=ROOT / "web/src/data/hotels.json")
+    args = ap.parse_args()
+    raw = json.loads(args.raw.read_text(encoding="utf-8"))
+    places_file = ROOT / "data/places.json"
+    places = json.loads(places_file.read_text(encoding="utf-8")) if places_file.exists() else []
     rows = []
     for h in sorted(raw["hotels"], key=lambda h: (h["type"], h["id"])):
         t = h["tags"]
@@ -70,6 +78,7 @@ def main():
         rows.append({
             "name": t.get("name:en") or t["name"], "hint": "Hotel", "categories": cats, "demand": demand, "rooms": rooms,
             "x": x, "y": y, "lat": round(c["lat"], 6), "lon": round(c["lon"], 6), "opens": hrs[0], "closes": hrs[1],
+            "location": min(places, key=lambda p: math.dist((p["lat"] * 110.57, p["lon"] * 98.5), (c["lat"] * 110.57, c["lon"] * 98.5)))["name"] if places else "Kathmandu",
             "score": score, "band": "High" if score >= 7 else "Medium" if score >= 4 else "Low",
             "phone": t.get("phone") or t.get("contact:phone") or t.get("mobile") or "",
             "email": t.get("email") or t.get("contact:email") or next(iter(site.get("emails", [])), ""),
@@ -90,8 +99,8 @@ def main():
             removed.append({"id": r["id"], "keptId": twin["id"], "name": r["name"], "keptName": twin["name"]})
         else:
             kept.append(r)
-    cols = ["id", "site", "name", "hint", "categories", "demand", "x", "y", "opens", "closes", "rooms", "score", "band", "lat", "lon", "phone", "email", "website", "source"]
-    with open(ROOT / "data/hotel_leads.csv", "w", newline="", encoding="utf-8-sig") as f:
+    cols = ["id", "site", "name", "hint", "categories", "demand", "x", "y", "opens", "closes", "location", "rooms", "score", "band", "lat", "lon", "phone", "email", "website", "source"]
+    with open(args.csv, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, cols, extrasaction="ignore")
         w.writeheader()
         for r in kept:
@@ -99,8 +108,7 @@ def main():
     out = [{k: v for k, v in r.items() if not k.startswith("_")} for r in kept]
     sites = [h.get("site_scrape") for h in raw["hotels"] if h.get("site_scrape")]
     meta = {"scraped_at": raw["scraped_at"], "found": len(rows), "websites_read": len({s["pages"][0] for s in sites if s["pages"]}), "with_rooms": sum(bool(r["rooms"]) for r in kept)}
-    p = ROOT / "web/src/data/hotels.json"
-    p.write_text(json.dumps({"meta": meta, "depot": DEPOT, "removed": removed, "leads": out}, ensure_ascii=False), encoding="utf-8")
+    args.json.write_text(json.dumps({"meta": meta, "depot": DEPOT, "removed": removed, "leads": out}, ensure_ascii=False), encoding="utf-8")
     bands = {b: sum(r["band"] == b for r in kept) for b in ("High", "Medium", "Low")}
     print(meta, "| kept", len(kept), "| duplicates", len(removed), "|", bands)
     for d in removed:

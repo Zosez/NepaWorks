@@ -1,5 +1,5 @@
 // Checks run both by `npm test` and by the "Tests" tab in the app.
-import { V, dV, T_STAR, bestDuration, schedule, solve, exact, heuristic, eligible, better, toClock, pointsCeiling } from './solver.js'
+import { V, dV, T_STAR, bestDuration, schedule, solve, exact, heuristic, eligible, better, toClock, pointsCeiling, solveFrom, onTimeChance, safePlan, whyNot, TRAFFIC } from './solver.js'
 import { parseSample, scoreParts, siteKey } from './sample.js'
 
 const BRIEF = { start: 540, end: 720, maxStops: 5, visit: 20, delay: 0 }
@@ -21,7 +21,7 @@ function bruteForce(leads, opt) {
   return best
 }
 
-export function runChecks(csv, hotels) {
+export function runChecks(csv, hotels, road) {
   const all = parseSample(csv)
   const ten = parseSample(csv.split(/\r?\n/).slice(0, 11).join('\n'))
   const out = []
@@ -50,7 +50,30 @@ export function runChecks(csv, hotels) {
   const re = solve(shut, BRIEF)
   check('L05 closes at 10:00: new route is feasible without L05', 'true, false', `${schedule(re.stops, BRIEF).feasible}, ${re.stops.some((s) => s.id === 'L05')}`)
 
+  const fixedSpread = { drive: [1, 1, 1], visit: [20, 20, 20] }
+  check('On-time chance with no random delays', 1, onTimeChance(best.stops, BRIEF, fixedSpread))
+  check('On-time chance if every drive takes 10% longer', 0, onTimeChance(best.stops, BRIEF, { ...fixedSpread, drive: [1.1, 1.1, 1.1] }))
+  const jam = { ...BRIEF, minPerKm: TRAFFIC.jam }
+  check('Traffic jam: L01 leg takes 3 km x 12 = 36 min', '09:36', toClock(schedule(pick(all.leads, ['L01']), jam).rows[0].arrive))
+  check('Traffic jam: solver matches brute force (10 rows)', ids(bruteForce(ten.leads, jam)?.stops || []), ids(solve(ten.leads, jam).stops))
+  const done = best.stops.slice(0, 2)
+  const rest = solveFrom(all.leads.filter((l) => l.id !== 'L05'), BRIEF, done)
+  check('Replanning mid-day keeps visits already made', 'L01 > L02, true', `${ids(rest.stops.slice(0, 2))}, ${schedule(rest.stops, BRIEF).feasible}`)
+  const why = whyNot(all.leads.find((l) => l.id === 'L09'), best.stops, BRIEF)
+  check('"Why not L09?": no swap beats the best route', true, why.kind !== 'swap' || why.points < 0 || (why.points === 0 && why.km >= 0))
+
   if (hotels) {
+    const n = road.length
+    let bad = 0
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) for (let k = 0; k < n; k++) if (road[i][k] + road[k][j] < road[i][j]) bad++
+    check('Road table: no detour is shorter than the direct entry', 0, bad)
+    const onRoads = { ...BRIEF, road }
+    const few = eligible(hotels).filter((_, i) => i % 11 === 0)
+    check(`Real roads: solver matches brute force (${few.length} hotels)`, ids(bruteForce(few, onRoads).stops), ids(solve(few, onRoads).stops))
+    check('Real roads, morning: search finished (proven best)', 'exact', solve(hotels, onRoads).method)
+    const real = { ...BRIEF, end: 1020, maxStops: 12, road }
+    const safe = safePlan(hotels, real)
+    check('Real roads, full day: plan with room for delays works 80%+ of days', 'true, true', `${safe.chance >= 0.8}, ${schedule(safe.stops, real).feasible}`)
     const ex = solve(hotels, BRIEF)
     check('Hotels, morning: search finished (proven best)', 'exact', ex.method)
     const h = heuristic(hotels, BRIEF)

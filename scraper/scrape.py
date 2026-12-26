@@ -4,7 +4,7 @@ Source A: OpenStreetMap through the public Overpass API (ODbL licence).
 Source B: each hotel's own website, only where its robots.txt allows it.
 Output:   data/hotels_raw.json
 """
-import json, re, sys, time
+import argparse, json, re, sys, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -41,8 +41,8 @@ def is_room_count(text, m):
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]*[a-z]", re.I)
 
 
-def fetch_osm():
-    q = f'[out:json][timeout:60];nwr["tourism"="hotel"]["name"]({BBOX});out center tags;'
+def fetch_osm(bbox):
+    q = f'[out:json][timeout:60];nwr["tourism"="hotel"]["name"]({bbox});out center tags;'
     for url in OVERPASS:
         try:
             r = requests.post(url, data={"data": q}, headers={"User-Agent": UA}, timeout=80)
@@ -138,8 +138,13 @@ def crawl(url):
 
 
 def main():
+    # With no options this behaves as before. The server passes its own output file.
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--bbox", default=BBOX)
+    ap.add_argument("--out", type=Path, default=OUT)
+    args = ap.parse_args()
     t0 = time.time()
-    hotels = fetch_osm()
+    hotels = fetch_osm(args.bbox)
     print(f"OpenStreetMap: {len(hotels)} named hotels")
     sites = {}
     for h in hotels:
@@ -156,15 +161,15 @@ def main():
     for h in hotels:
         w = h["tags"].get("website") or h["tags"].get("contact:website")
         h["site_scrape"] = sites.get(w.split(";")[0].strip()) if w else None
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(json.dumps({"scraped_at": time.strftime("%Y-%m-%d %H:%M"), "bbox": BBOX, "hotels": hotels}, ensure_ascii=False, indent=1), encoding="utf-8")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps({"scraped_at": time.strftime("%Y-%m-%d %H:%M"), "bbox": args.bbox, "hotels": hotels}, ensure_ascii=False, indent=1), encoding="utf-8")
     tally = {}
     for v in sites.values():
         k = v["status"]
         tally[k] = tally.get(k, 0) + 1
     print("Websites:", len(sites), tally)
     print("Room counts found on websites:", sum(1 for v in sites.values() if v["rooms"]))
-    print(f"Saved {OUT} in {time.time() - t0:.0f}s")
+    print(f"Saved {args.out} in {time.time() - t0:.0f}s")
 
 
 if __name__ == "__main__":

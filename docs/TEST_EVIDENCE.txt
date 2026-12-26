@@ -12,12 +12,57 @@ PASS | 210-row file: same answer without the head start | expected L01 > L02 > L
 PASS | Early arrival at L09 (09:15): waits until 10:30 | expected 09:15, 75, 10:30 | got 09:15, 75, 10:30
 PASS | L05 closes at 10:00: old route is rejected | expected false | got false
 PASS | L05 closes at 10:00: new route is feasible without L05 | expected true, false | got true, false
+PASS | On-time chance with no random delays | expected 1 | got 1
+PASS | On-time chance if every drive takes 10% longer | expected 0 | got 0
+PASS | Traffic jam: L01 leg takes 3 km x 12 = 36 min | expected 09:36 | got 09:36
+PASS | Traffic jam: solver matches brute force (10 rows) | expected L01 > L09 | got L01 > L09
+PASS | Replanning mid-day keeps visits already made | expected L01 > L02, true | got L01 > L02, true
+PASS | "Why not L09?": no swap beats the best route | expected true | got true
+PASS | Road table: no detour is shorter than the direct entry | expected 0 | got 0
+PASS | Real roads: solver matches brute force (10 hotels) | expected H211 > H139 > H224 > H386 > H453 | got H211 > H139 > H224 > H386 > H453
+PASS | Real roads, morning: search finished (proven best) | expected exact | got exact
+PASS | Real roads, full day: plan with room for delays works 80%+ of days | expected true, true | got true, true
 PASS | Hotels, morning: search finished (proven best) | expected exact | got exact
 PASS | Hotels, morning: shortcut method matches the proof (points, km) | expected 43, 12.8 | got 43, 12.8
 PASS | Hotels, full day: reaches the highest possible points | expected 98 | got 98
 PASS | Hotels, full day: feasible with no repeats | expected true, 12 | got true, 12
-18 of 18 passed
-morning ours exact 108ms 43 pts 12.8 km 11:52 Traditional Comfort- A Boutique Hotel:7 > Grand Hotel:9 > Soaltee Hotel:9 > Potala Guesthouse:9 > Yak & Yeti:9
-morning nearest exact 108ms 22 pts 4.4 km 11:13 Shiva Shankhar Hotel:4 > Hotel Shivam Plaza Pvt. Ltd.:4 > Hotel Narayana:6 > Hotel Ananda Pashupati P Ltd:4 > Black Mountain:4
-full day ours heuristic 566ms 98 pts 21 km 15:13 Traditional Comfort- A Boutique Hotel:7 > Yak & Yeti:9 > The Central Courtyard:7 > Potala Guesthouse:9 > Dom Himalaya Hotel:7 > Timber House:7 > Hotel Moonlight:7 > Soaltee Hotel:9 > Grand Hotel:9 > Hotel Himalaya:9 > The Everest Hotel Kathmandu:9 > Mercure Kathmandu:9
-full day nearest heuristic 566ms 57 pts 10.8 km 14:05 Shiva Shankhar Hotel:4 > Hotel Shivam Plaza Pvt. Ltd.:4 > Hotel Narayana:6 > Hotel Ananda Pashupati P Ltd:4 > Black Mountain:4 > Airport Hotel:4 > Readers Inn:4 > Mirage Lords Inn:4 > The Everest Hotel Kathmandu:9 > Hotel Prince Plaza Pvt. Ltd.:4 > Hotel Crown Plaza:4 > Hilton Kathmandu:6
+28 of 28 passed
+full day | normal | with room for delays | 98 pts | 12 visits | 28.9 km | back 15:31 | works 88% | margin 60 min, 522 ms
+full day | normal | most points | 98 pts | 12 visits | 24.9 km | back 15:49 | works 7% | 
+full day | normal | nearest first | 62 pts | 12 visits | 17.0 km | back 14:33 | works 100% | 
+full day | busy | with room for delays | 94 pts | 12 visits | 20.5 km | back 15:34 | works 84% | margin 60 min, 509 ms
+full day | busy | most points | 98 pts | 12 visits | 26.5 km | back 17:00 | works 0% | 
+full day | busy | nearest first | 62 pts | 12 visits | 17.0 km | back 15:10 | works 100% | 
+full day | jam | with room for delays | 88 pts | 12 visits | 11.3 km | back 15:15 | works 100% | margin 45 min, 591 ms
+full day | jam | most points | 92 pts | 12 visits | 17.3 km | back 16:27 | works 4% | 
+full day | jam | nearest first | 62 pts | 12 visits | 17.0 km | back 16:24 | works 4% | 
+morning | normal | with room for delays | 39 pts | 5 visits | 8.8 km | back 11:24 | works 96% | margin 30 min, 126 ms
+morning | normal | most points | 41 pts | 5 visits | 12.8 km | back 11:44 | works 19% | 
+morning | normal | nearest first | 22 pts | 5 visits | 4.8 km | back 11:12 | works 100% | 
+morning | busy | with room for delays | 32 pts | 4 visits | 8.7 km | back 11:25 | works 82% | margin 30 min, 1244 ms
+morning | busy | most points | 39 pts | 5 visits | 8.6 km | back 11:55 | works 7% | 
+morning | busy | nearest first | 22 pts | 5 visits | 4.8 km | back 11:18 | works 100% | 
+morning | jam | with room for delays | 20 pts | 4 visits | 4.5 km | back 11:14 | works 99% | margin 45 min, 1160 ms
+morning | jam | most points | 31 pts | 4 visits | 8.1 km | back 11:57 | works 1% | 
+morning | jam | nearest first | 22 pts | 5 visits | 4.8 km | back 11:38 | works 45% | 
+
+SERVER TESTS (npm test)
+✔ login: wrong password fails, cookie is protected, guessing is limited (677.6743ms)
+✔ every admin address refuses visitors and representatives (134.4061ms)
+✔ leads appear only after a route is confirmed, at most 8, and never shared (334.4252ms)
+✔ remarks and priority: rep adds, admin edits, both persist; default is Low (242.2768ms)
+✔ manual assignment: limit of 8, moving a lead, waiting for a route (289.5799ms)
+✔ no leads on the route: scrapes again, then alerts the admin, and recovers when leads appear (195.4762ms)
+✔ finishing a visit frees a slot but keeps the lead with the rep (148.0097ms)
+✔ deleted leads stay deleted after scraping; a disabled rep is logged out and loses leads (201.344ms)
+✔ signup: only ever creates a rep, logs in, and rejects bad input (271.2549ms)
+✔ profile: edit details and change password; other devices are logged out (631.9917ms)
+✔ rep changes priority and undoes a result, on own leads only (254.5082ms)
+✔ unavailable rep keeps leads but gets no new ones (232.8761ms)
+✔ starter admin: created once, and a changed password is never reset (97.5762ms)
+✔ schedule: checks input and works out the next run (96.5547ms)
+✔ the database itself refuses a 9th lead and a second owner (15.6709ms)
+✔ race: 6 separate processes confirm the same route at the same moment (1597.9533ms)
+✔ stop order matches a full brute force; corridor distance is right (1.2943ms)
+ℹ pass 17
+ℹ fail 0
